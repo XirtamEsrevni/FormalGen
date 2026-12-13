@@ -1,10 +1,11 @@
-<img alt="The FormalGen pipeline" width="80%" src="figures/pipeline.png">
-
 # FormalGen
+
+https://github.com/user-attachments/assets/fbac51c2-5c54-4096-a57f-c09a6744c1c2
 
 FormalGen is a Python toolkit that turns the physical mechanisms in papers into compositions of mathematical maps, checks them with Lean, mutates them, and tests their predictions by simulation.
 
 * **Paper** <https://arxiv.org/abs/2611.41809>
+* **Paper data** [Mechanism graphs and benchmark results](data/README.md), [simulations of the sunflower and bamboo worked example](data/simulation/README.md)
 * **Documentation** [workflow](docs/workflow.md), [verification](docs/verification.md), [discovery](docs/discovery.md), [testing](docs/testing.md), [diagrams](docs/diagrams.md)
 * **Worked example** [sunflower and bamboo](examples/sunflower_bamboo/README.md)
 
@@ -83,15 +84,14 @@ The paper used Python 3.11, Lean 4.12.0 with mathlib, `gpt-6-astra`, CalculiX 2.
 | Draw | [diagram.py](formalgen/diagram.py), [draw_diagram.py](scripts/draw_diagram.py) | | [diagrams](docs/diagrams.md) |
 | Registry | [library.py](formalgen/library.py), [registry.json](examples/registry.json) | | |
 | Examples | [examples/](examples) | All three | [sunflower and bamboo](examples/sunflower_bamboo/README.md) |
-| Benchmarks | [benchmark/](benchmark) | | [case format](benchmark/cases/README.md) |
+| Benchmarks | [benchmark/](benchmark) | | [case format](benchmark/cases/README.md), [results](benchmark/results/README.md) |
+| Paper data | [data/](data) | | [contents](data/README.md) |
 
 ## Benchmarks
 
-[mutation_benchmark.py](benchmark/mutation_benchmark.py) is a fault-detection benchmark for mutated models. For each case it keeps the original, makes an equivalent rewrite, introduces one fault at a time, and reports which checks detect it. Put your cases in `benchmark/cases/`, whose [note](benchmark/cases/README.md) gives the format. [benchmark/example](benchmark/example) holds one complete case, the mutation of the worked example. Run it with `python benchmark/mutation_benchmark.py benchmark/example results/example`.
+[mutation_benchmark.py](benchmark/mutation_benchmark.py) runs the [five fault-detection cases](benchmark/cases/README.md) with `python benchmark/mutation_benchmark.py`. Run the [worked example](benchmark/example) with `python benchmark/mutation_benchmark.py benchmark/example results/example`.
 
-[connection_screen.py](benchmark/connection_screen.py) builds a knowledge graph, its typed links, and the compositional graph from recorded interfaces. The records in `benchmark/interfaces/` are the two parents of the worked example. It is the only script that uses Z3. Install it with `python -m pip install -e '.[benchmark]'`.
-
-Both follow the paper's Supplementary Methods, section 4.
+[connection_screen.py](benchmark/connection_screen.py) builds the knowledge graph and compositional graph for the 32 source mechanisms. Install Z3 with `python -m pip install -e '.[benchmark]'` and run `python benchmark/connection_screen.py`. See the [saved results](benchmark/results/README.md).
 
 ## Citation
 

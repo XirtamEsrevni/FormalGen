@@ -1,0 +1,866 @@
+{
+ "searched": [
+  "bamboo_radial_gradient:local_quadratic_profile|hierarchical_tape_adhesion:BaseControls",
+  "bouligand_crack_twisting:CriticalEnergy|bone_damping:EndGapTransfer",
+  "bouligand_crack_twisting:NormalizedDrivingForce|bone_damping:EndGapTransfer",
+  "electric_balloon:force_ports|salvinia_wetting:IntrinsicYoungProduct",
+  "electric_balloon:geometry_ports|salvinia_wetting:IntrinsicYoungProduct",
+  "electric_balloon:geometry_ports|salvinia_wetting:MicroWenzelProduct",
+  "electric_balloon:physical_outputs|terfenol_magnetostriction:ConstitutiveResponsePorts",
+  "electrostatic_muscle:GravityCases|healing_fiber_bundle:ForceContributionProduct",
+  "electrostatic_muscle:SpatialPhase|terfenol_magnetostriction:BranchFactorPorts",
+  "fluidic_paper_actuator:EquilibratedWetSection|thermal_cell:VerticalStrainPort",
+  "fluidic_paper_actuator:PreparedMaterialsAndPartition|pnipam_bilayer:LongitudinalFreeStrainPair",
+  "gecko_adhesion:ElasticityAndStability|bone_damping:EndGapTransfer",
+  "gecko_adhesion:ElasticityAndStability|bone_damping:LocalTransferCompliance",
+  "gecko_adhesion:ElasticityAndStability|fluidic_paper_actuator:StaticWetFront",
+  "gecko_adhesion:ElasticityAndStability|fluidic_paper_actuator:WetArcLocalPose",
+  "gecko_adhesion:ElasticityAndStability|hierarchical_tape_adhesion:BaseControls",
+  "gecko_adhesion:ElasticityAndStability|turtle_bending:CoreHomogenizedProduct",
+  "gecko_adhesion:ElasticityAndStability|turtle_bending:PureBendingSectionProduct",
+  "gecko_adhesion:FractureAndStrengthBounds|fluidic_paper_actuator:StaticWetFront",
+  "gecko_adhesion:FractureAndStrengthBounds|fluidic_paper_actuator:WetArcLocalPose",
+  "gecko_adhesion:FractureAndStrengthBounds|hierarchical_tape_adhesion:BaseControls",
+  "gecko_adhesion:FractureAndStrengthBounds|turtle_bending:PureBendingSectionProduct",
+  "healing_fiber_bundle:CommonDisplacementProduct|electrostatic_muscle:DrivenConductors",
+  "healing_fiber_bundle:FibreConstitutiveProduct|terfenol_magnetostriction:ConstitutiveResponsePorts",
+  "healing_fiber_bundle:ForceContributionProduct|salvinia_wetting:IntrinsicYoungProduct",
+  "hierarchical_slip_flow:TransportReadouts|magnetorheological_damper:SuppliedInputs",
+  "lce_rheostat:geometry_ports|terfenol_magnetostriction:DimensionlessLoading",
+  "lce_rheostat:thermal_ports|terfenol_magnetostriction:ConstitutiveResponsePorts",
+  "magnetic_microswimmer:vector_field|healing_fiber_bundle:CommonDisplacementProduct",
+  "nanoporous_gold:EnergyStabilityInterface|bone_damping:LocalTransferCompliance",
+  "nanoporous_gold:NetworkActuationInterface|terfenol_magnetostriction:ConstitutiveResponsePorts",
+  "pnipam_bilayer:ConditionedNominalBilayer|healing_fiber_bundle:DamageExponentPort",
+  "pnipam_bilayer:ConditionedNominalBilayer|terfenol_magnetostriction:BranchFactorPorts",
+  "pnipam_bilayer:EndTangentDeflection|magnetic_microswimmer:state_input",
+  "salvinia_wetting:ApparentAngleReadout|magnetic_microswimmer:state_input",
+  "salvinia_wetting:ApparentAngleReadout|spider_double_peeling:InitialAngleControl",
+  "salvinia_wetting:MicroGeometryProduct|healing_fiber_bundle:DamageExponentPort",
+  "salvinia_wetting:MicroGeometryProduct|healing_fiber_bundle:RepairExponentProduct",
+  "salvinia_wetting:MicroGeometryProduct|terfenol_magnetostriction:BranchFactorPorts",
+  "spider_double_peeling:CriticalReadouts|magnetic_microswimmer:state_input",
+  "spider_double_peeling:PreparedSymmetricPair|bone_damping:EndGapTransfer",
+  "spider_double_peeling:PreparedSymmetricPair|fluidic_paper_actuator:StaticWetFront",
+  "spider_double_peeling:PreparedSymmetricPair|fluidic_paper_actuator:WetArcLocalPose",
+  "spider_double_peeling:PreparedSymmetricPair|hierarchical_tape_adhesion:BaseControls",
+  "spider_double_peeling:PreparedSymmetricPair|lce_rotor:ThermalGeometryInput",
+  "spider_double_peeling:PreparedSymmetricPair|salvinia_wetting:IntrinsicYoungProduct",
+  "spider_double_peeling:PreparedSymmetricPair|salvinia_wetting:MicroWenzelProduct",
+  "spider_double_peeling:PreparedSymmetricPair|thermal_cell:RawCellInputs",
+  "spider_double_peeling:PreparedSymmetricPair|turtle_bending:PureBendingSectionProduct",
+  "suture_stiffness:MinorEffectiveInterface|bone_damping:LocalTransferCompliance",
+  "terfenol_magnetostriction:BranchFactorPorts|healing_fiber_bundle:DamageExponentPort",
+  "terfenol_magnetostriction:BranchFactorPorts|healing_fiber_bundle:RepairExponentProduct",
+  "terfenol_magnetostriction:ConstitutiveResponsePorts|healing_fiber_bundle:ExpectedPopulationProduct",
+  "terfenol_magnetostriction:ConstitutiveResponsePorts|healing_fiber_bundle:TensileControls",
+  "terfenol_magnetostriction:DimensionlessLoading|bone_damping:EndGapTransfer",
+  "terfenol_magnetostriction:DimensionlessLoading|healing_fiber_bundle:DamageExponentPort",
+  "terfenol_magnetostriction:ReferencedResponsePorts|healing_fiber_bundle:ExpectedPopulationProduct",
+  "terfenol_magnetostriction:ReferencedResponsePorts|healing_fiber_bundle:TensileControls",
+  "terfenol_magnetostriction:TensorReadouts|healing_fiber_bundle:ExpectedPopulationProduct",
+  "terfenol_magnetostriction:TensorReadouts|healing_fiber_bundle:TensileControls",
+  "terfenol_magnetostriction:TensorReadouts|pnipam_bilayer:LongitudinalFreeStrainPair",
+  "thermal_cell:LocalConstitutiveMembers|pnipam_bilayer:LongitudinalFreeStrainPair",
+  "thermal_cell:RequestedRVEReadouts|bone_damping:EndGapTransfer",
+  "thermal_cell:RequestedRVEReadouts|electrostatic_muscle:DrivenConductors",
+  "turtle_bending:OrientedLayerGeometryProduct|fluidic_paper_actuator:StaticWetFront"
+ ],
+ "found": {
+  "bamboo_radial_gradient:local_quadratic_profile|hierarchical_tape_adhesion:BaseControls": {
+   "start": "bamboo_radial_gradient:design_controls",
+   "bindings": [
+    {
+     "L0": "b",
+     "b0": "a",
+     "ell0": "b",
+     "w0": "h"
+    }
+   ],
+   "values": {
+    "bamboo_radial_gradient": {
+     "ell": "489/1000000000",
+     "c2": "157/50000",
+     "n": "2",
+     "r_i": "87/250000",
+     "r_w": "13100",
+     "r_o": "1100000",
+     "E_i": "903/10000000000",
+     "E_o": "229/500"
+    },
+    "hierarchical_tape_adhesion": {
+     "n_levels": "3",
+     "N1": "40",
+     "N2": "30",
+     "E": "1",
+     "G0": "1"
+    }
+   }
+  },
+  "electrostatic_muscle:SpatialPhase|terfenol_magnetostriction:BranchFactorPorts": {
+   "start": "electrostatic_muscle:InputControls",
+   "bindings": [
+    {
+     "a_m": "c_x",
+     "a_mu": "c_x",
+     "c_m": "c_x",
+     "c_mu": "c_x"
+    }
+   ],
+   "values": {
+    "electrostatic_muscle": {
+     "p": "1",
+     "h0": "1",
+     "x_lo": "0",
+     "x_hi": "1",
+     "m0": "1",
+     "g": "1",
+     "mu1": "0",
+     "mu2": "0",
+     "N_film": "4",
+     "N_interface": "3",
+     "x": "0",
+     "phi": "0",
+     "V": "1",
+     "a0": "2",
+     "a1": "1",
+     "b0": "2",
+     "b1": "1",
+     "d0": "2",
+     "d1": "1"
+    },
+    "terfenol_magnetostriction": {
+     "Ms": "73/2500000",
+     "lambda_s": "939/100000",
+     "kappa_m": "2030000",
+     "kappa_mu": "4980000",
+     "alpha_m": "11400",
+     "alpha_mu": "4670",
+     "s_m": "0"
+    }
+   }
+  },
+  "fluidic_paper_actuator:EquilibratedWetSection|thermal_cell:VerticalStrainPort": {
+   "start": "fluidic_paper_actuator:StaticWetFront",
+   "bindings": [
+    {
+     "epsilon_y": "eps_p_elastic",
+     "h_RVE": "rho"
+    }
+   ],
+   "values": {
+    "fluidic_paper_actuator": {
+     "E_p": "239/1000000",
+     "E_t": "971/1000000000",
+     "b": "149/10000000000",
+     "h_p": "359/5",
+     "h_t": "1600",
+     "L": "19/50000",
+     "ell_0": "9/20",
+     "ell_sat": "459/1000",
+     "eps_h": "1/50",
+     "Lw": "0"
+    },
+    "thermal_cell": {
+     "kappa_s": "6/5",
+     "M_f": "24091/10839",
+     "a_y": "24091/10839",
+     "DeltaT": "53913496424321081424/112784421147730553467075",
+     "u_E8": "640322945362/10758158385"
+    }
+   }
+  },
+  "fluidic_paper_actuator:PreparedMaterialsAndPartition|pnipam_bilayer:LongitudinalFreeStrainPair": {
+   "start": "fluidic_paper_actuator:StaticWetFront",
+   "bindings": [
+    {
+     "eps_h": "eps_t_star",
+     "eps_l": "eps_p_dry"
+    }
+   ],
+   "values": {
+    "fluidic_paper_actuator": {
+     "E_p": "624000",
+     "E_t": "4/78125",
+     "b": "853",
+     "h_p": "47300",
+     "h_t": "72900",
+     "L": "272000",
+     "ell_0": "283/10000",
+     "ell_sat": "1890",
+     "eps_h": "18899717/283",
+     "Lw": "301/5000000"
+    },
+    "pnipam_bilayer": {
+     "T_ref": "5883/20",
+     "ell": "1/25000",
+     "h_l": "11/2000000",
+     "h_h": "11/2000000",
+     "b": "3/250000",
+     "E_l": "150300",
+     "E_h": "207300",
+     "a_l": "-57/10000",
+     "a_h": "-9/5000",
+     "T": "5883/20",
+     "delta_T": "0",
+     "d_total": "11/1000000",
+     "r_h": "1",
+     "r_E": "501/691"
+    }
+   }
+  },
+  "nanoporous_gold:EnergyStabilityInterface|bone_damping:LocalTransferCompliance": {
+   "start": "nanoporous_gold:TangentControlProduct",
+   "bindings": [
+    {
+     "B": "kappa",
+     "Em": "Y_E",
+     "u": "Y_E",
+     "v": "Y_E"
+    }
+   ],
+   "values": {
+    "nanoporous_gold": {
+     "K_s": "1",
+     "Y_Q": "1",
+     "c_s": "1",
+     "alpha_s": "1",
+     "phi": "1/2",
+     "V_ref": "1",
+     "a_ref": "1",
+     "Theta": "1",
+     "zeta": "-1",
+     "E_0": "3/20",
+     "T_0": "0",
+     "Psi_0": "0",
+     "x": "0",
+     "eta": "0",
+     "q_gamma": "0",
+     "e_gamma": "0",
+     "eta_Q": "0",
+     "eta_E": "0",
+     "x_T": "0"
+    },
+    "bone_damping": {
+     "phi": "33/20000",
+     "rho": "1770",
+     "nu_c": "3795491/14179491"
+    }
+   }
+  },
+  "nanoporous_gold:NetworkActuationInterface|terfenol_magnetostriction:ConstitutiveResponsePorts": {
+   "start": "nanoporous_gold:TangentControlProduct",
+   "bindings": [
+    {
+     "lambda_0": "eta_act",
+     "lambda_abs": "eta_act"
+    }
+   ],
+   "values": {
+    "nanoporous_gold": {
+     "K_s": "119000000",
+     "Y_Q": "319/10000000000",
+     "c_s": "53/1250",
+     "alpha_s": "111/500000000",
+     "phi": "221/1000",
+     "V_ref": "279/100000000000",
+     "a_ref": "6030",
+     "Theta": "169/100",
+     "zeta": "-29/10000",
+     "E_0": "39/200",
+     "T_0": "151",
+     "Psi_0": "3040000",
+     "x": "-57/125000",
+     "eta": "79/50000000",
+     "q_gamma": "-113/1000",
+     "e_gamma": "41/25000000",
+     "eta_Q": "-23/10",
+     "eta_E": "117/2500",
+     "x_T": "7/62500"
+    },
+    "terfenol_magnetostriction": {
+     "Ms": "15900000",
+     "lambda_s": "12600000",
+     "kappa_m": "17/2000000",
+     "kappa_mu": "142",
+     "alpha_m": "205000",
+     "alpha_mu": "81/100000",
+     "M": "26000"
+    }
+   }
+  },
+  "pnipam_bilayer:ConditionedNominalBilayer|healing_fiber_bundle:DamageExponentPort": {
+   "start": "pnipam_bilayer:BathTemperature",
+   "bindings": [
+    {
+     "eta_star": "r_h",
+     "q": "r_h"
+    }
+   ],
+   "values": {
+    "pnipam_bilayer": {
+     "T_ref": "5883/20",
+     "ell": "1/25000",
+     "h_l": "11/2000000",
+     "h_h": "11/2000000",
+     "b": "3/250000",
+     "E_l": "150300",
+     "E_h": "207300",
+     "a_l": "-57/10000",
+     "a_h": "-9/5000",
+     "T": "298"
+    },
+    "healing_fiber_bundle": {
+     "E": "1",
+     "eps0": "1",
+     "N0": "1",
+     "L": "1",
+     "a_f": "1",
+     "m_shape": "2",
+     "bundle_levels": "1",
+     "eps": "1"
+    }
+   }
+  },
+  "pnipam_bilayer:ConditionedNominalBilayer|terfenol_magnetostriction:BranchFactorPorts": {
+   "start": "pnipam_bilayer:BathTemperature",
+   "bindings": [
+    {
+     "a_m": "r_h",
+     "a_mu": "r_E",
+     "c_m": "r_h",
+     "c_mu": "r_h"
+    }
+   ],
+   "values": {
+    "pnipam_bilayer": {
+     "T_ref": "5883/20",
+     "ell": "1/25000",
+     "h_l": "11/2000000",
+     "h_h": "11/2000000",
+     "b": "3/250000",
+     "E_l": "150300",
+     "E_h": "207300",
+     "a_l": "-57/10000",
+     "a_h": "-9/5000",
+     "T": "5883/20"
+    },
+    "terfenol_magnetostriction": {
+     "Ms": "253/10000000000",
+     "lambda_s": "468000000",
+     "kappa_m": "1030",
+     "kappa_mu": "173/250",
+     "alpha_m": "273/100000000000",
+     "alpha_mu": "141/1000000",
+     "s_m": "0"
+    }
+   }
+  },
+  "salvinia_wetting:MicroGeometryProduct|healing_fiber_bundle:DamageExponentPort": {
+   "start": "salvinia_wetting:WettingInputs",
+   "bindings": [
+    {
+     "eta_star": "R_m",
+     "q": "R_m"
+    }
+   ],
+   "values": {
+    "salvinia_wetting": {
+     "n_surface_levels": "2",
+     "gamma_SA": "1",
+     "gamma_SL": "0",
+     "gamma_LA": "2",
+     "p": "2",
+     "A_s": "1",
+     "A_m": "1"
+    },
+    "healing_fiber_bundle": {
+     "E": "1",
+     "eps0": "1",
+     "N0": "1",
+     "L": "1",
+     "a_f": "1",
+     "m_shape": "2",
+     "bundle_levels": "1",
+     "eps": "1"
+    }
+   }
+  },
+  "salvinia_wetting:MicroGeometryProduct|healing_fiber_bundle:RepairExponentProduct": {
+   "start": "salvinia_wetting:WettingInputs",
+   "bindings": [
+    {
+     "q": "R_m",
+     "qh": "R_m"
+    }
+   ],
+   "values": {
+    "salvinia_wetting": {
+     "n_surface_levels": "2",
+     "gamma_SA": "1",
+     "gamma_SL": "0",
+     "gamma_LA": "2",
+     "p": "2",
+     "A_s": "1",
+     "A_m": "1"
+    },
+    "healing_fiber_bundle": {
+     "E": "1",
+     "eps0": "1",
+     "N0": "1",
+     "L": "1",
+     "a_f": "1",
+     "m_shape": "2",
+     "bundle_levels": "1",
+     "eps": "1",
+     "eta_star": "0"
+    }
+   }
+  },
+  "salvinia_wetting:MicroGeometryProduct|terfenol_magnetostriction:BranchFactorPorts": {
+   "start": "salvinia_wetting:WettingInputs",
+   "bindings": [
+    {
+     "a_m": "R_m",
+     "a_mu": "R_m",
+     "c_m": "R_m",
+     "c_mu": "R_m"
+    }
+   ],
+   "values": {
+    "salvinia_wetting": {
+     "n_surface_levels": "2",
+     "gamma_SA": "1",
+     "gamma_SL": "0",
+     "gamma_LA": "2",
+     "p": "2",
+     "A_s": "1",
+     "A_m": "1"
+    },
+    "terfenol_magnetostriction": {
+     "Ms": "12400",
+     "lambda_s": "326000000",
+     "kappa_m": "77/1000",
+     "kappa_mu": "27/25000000000",
+     "alpha_m": "23600",
+     "alpha_mu": "27/4",
+     "s_m": "0"
+    }
+   }
+  },
+  "spider_double_peeling:PreparedSymmetricPair|salvinia_wetting:IntrinsicYoungProduct": {
+   "start": "spider_double_peeling:InitialAngleControl",
+   "bindings": [
+    {
+     "A_m": "A",
+     "A_s": "A"
+    }
+   ],
+   "values": {
+    "spider_double_peeling": {
+     "b": "263/1000000000",
+     "t": "33/25000",
+     "Y": "1/4000000",
+     "L0": "70800",
+     "R": "177000000",
+     "theta0_fraction": "0"
+    },
+    "salvinia_wetting": {
+     "n_surface_levels": "2",
+     "gamma_SA": "1",
+     "gamma_SL": "0",
+     "gamma_LA": "2",
+     "p": "2",
+     "d_gamma_Y": "1",
+     "c_Y": "1/2"
+    }
+   }
+  },
+  "suture_stiffness:MinorEffectiveInterface|bone_damping:LocalTransferCompliance": {
+   "start": "suture_stiffness:TriangularControls",
+   "bindings": [
+    {
+     "B": "C_b",
+     "Em": "G_mu",
+     "u": "G_mu",
+     "v": "G_mu"
+    }
+   ],
+   "values": {
+    "suture_stiffness": {
+     "N_hier": "2",
+     "E_s": "630000",
+     "E_t": "2000000000",
+     "nu_s": "0",
+     "nu_t": "0",
+     "t_z": "1",
+     "A_ref": "1",
+     "L_ref": "1",
+     "E_s_ref": "630000",
+     "E_s_spread": "20000",
+     "E_t_ref": "2000000000",
+     "E_t_spread": "90000000",
+     "f_v_ref": "23/25",
+     "theta_deg_ref": "109/5",
+     "w_report": "1/2000",
+     "strain_rate_ref": "1/20",
+     "n_rep": "3",
+     "E_J_exp": "311790000",
+     "E_J_exp_sd": "23370000",
+     "f": "4/5",
+     "s": "3/5",
+     "c": "4/5",
+     "h_2": "1"
+    },
+    "bone_damping": {
+     "phi": "1/2",
+     "rho": "27/250",
+     "nu_c": "37722038897/79722794897"
+    }
+   }
+  },
+  "terfenol_magnetostriction:DimensionlessLoading|bone_damping:EndGapTransfer": {
+   "start": "terfenol_magnetostriction:PreparedLoading",
+   "bindings": [
+    {
+     "alpha": "q_m"
+    }
+   ],
+   "values": {
+    "terfenol_magnetostriction": {
+     "Ms": "141/10",
+     "lambda_s": "335000",
+     "kappa_m": "7/5",
+     "kappa_mu": "127/10000000000",
+     "alpha_m": "857/10",
+     "alpha_mu": "71/50000000",
+     "H": "722000000",
+     "sigma": "-28000000"
+    },
+    "bone_damping": {
+     "phi": "649/1000",
+     "rho": "7/400000000",
+     "nu_c": "1392064395457/4592064395457",
+     "Em": "27/25",
+     "u": "19/12500000000",
+     "v": "189/2500"
+    }
+   }
+  },
+  "terfenol_magnetostriction:DimensionlessLoading|healing_fiber_bundle:DamageExponentPort": {
+   "start": "terfenol_magnetostriction:PreparedLoading",
+   "bindings": [
+    {
+     "eta_star": "q_m",
+     "q": "q_m"
+    }
+   ],
+   "values": {
+    "terfenol_magnetostriction": {
+     "Ms": "1",
+     "lambda_s": "1",
+     "kappa_m": "1",
+     "kappa_mu": "1",
+     "alpha_m": "1",
+     "alpha_mu": "1",
+     "H": "1",
+     "sigma": "-45000000"
+    },
+    "healing_fiber_bundle": {
+     "E": "1",
+     "eps0": "1",
+     "N0": "1",
+     "L": "1",
+     "a_f": "1",
+     "m_shape": "2",
+     "bundle_levels": "1",
+     "eps": "1"
+    }
+   }
+  },
+  "thermal_cell:LocalConstitutiveMembers|pnipam_bilayer:LongitudinalFreeStrainPair": {
+   "start": "thermal_cell:RawCellInputs",
+   "bindings": [
+    {
+     "eps_h": "eta_1",
+     "eps_l": "eta_1"
+    }
+   ],
+   "values": {
+    "thermal_cell": {
+     "kappa_s": "6/5",
+     "L_2": "10",
+     "t_1": "1",
+     "t_2": "1",
+     "w_1": "1",
+     "w_2": "1",
+     "E_1": "1",
+     "E_2": "1",
+     "nu_2": "0",
+     "a_1": "0",
+     "a_2": "1",
+     "DeltaT": "1",
+     "s_phi": "3/5",
+     "c_phi": "4/5"
+    },
+    "pnipam_bilayer": {
+     "T_ref": "5883/20",
+     "ell": "1/25000",
+     "h_l": "11/2000000",
+     "h_h": "11/2000000",
+     "b": "3/250000",
+     "E_l": "150300",
+     "E_h": "207300",
+     "a_l": "-57/10000",
+     "a_h": "-9/5000",
+     "T": "5883/20",
+     "delta_T": "0",
+     "d_total": "11/1000000",
+     "r_h": "1",
+     "r_E": "501/691"
+    }
+   }
+  },
+  "thermal_cell:RequestedRVEReadouts|bone_damping:EndGapTransfer": {
+   "start": "thermal_cell:RawCellInputs",
+   "bindings": [
+    {
+     "alpha": "M_f"
+    }
+   ],
+   "values": {
+    "thermal_cell": {
+     "kappa_s": "6/5",
+     "L_2": "109",
+     "t_1": "23/1000000",
+     "t_2": "27/62500000",
+     "w_1": "1/40000000",
+     "w_2": "571/1000000",
+     "E_1": "152",
+     "E_2": "1/39062500",
+     "nu_2": "393/1000",
+     "a_1": "0",
+     "a_2": "609/10",
+     "DeltaT": "33/100",
+     "s_phi": "4959/15041",
+     "c_phi": "14200/15041"
+    },
+    "bone_damping": {
+     "phi": "1/2",
+     "rho": "473/100",
+     "nu_c": "-20832537494390454873095691923812439678193771074347/114898381369872227170200734444876927326252573953125",
+     "Em": "1",
+     "u": "1",
+     "v": "1"
+    }
+   }
+  },
+  "thermal_cell:RequestedRVEReadouts|electrostatic_muscle:DrivenConductors": {
+   "start": "thermal_cell:RawCellInputs",
+   "bindings": [
+    {
+     "x": "u_y_RVE"
+    }
+   ],
+   "values": {
+    "thermal_cell": {
+     "kappa_s": "6/5",
+     "L_2": "10",
+     "t_1": "1",
+     "t_2": "1",
+     "w_1": "1",
+     "w_2": "1",
+     "E_1": "1",
+     "E_2": "1",
+     "nu_2": "0",
+     "a_1": "0",
+     "a_2": "1",
+     "DeltaT": "1",
+     "s_phi": "3/5",
+     "c_phi": "4/5"
+    },
+    "electrostatic_muscle": {
+     "p": "1",
+     "h0": "1",
+     "x_lo": "0",
+     "x_hi": "151000",
+     "m0": "1",
+     "g": "259/1000000000",
+     "mu1": "0",
+     "mu2": "229/1000",
+     "N_film": "4",
+     "N_interface": "3",
+     "V": "1",
+     "a0": "2",
+     "a1": "1",
+     "b0": "2",
+     "b1": "1",
+     "d0": "2",
+     "d1": "1",
+     "v1": "0",
+     "v2": "1",
+     "v3": "0",
+     "v4": "-1",
+     "v5": "0",
+     "v6": "1",
+     "v7": "0",
+     "v8": "-1"
+    }
+   }
+  },
+  "turtle_bending:OrientedLayerGeometryProduct|fluidic_paper_actuator:StaticWetFront": {
+   "start": "turtle_bending:DryRibControls",
+   "bindings": [
+    {
+     "Lw": "z_U"
+    }
+   ],
+   "values": {
+    "turtle_bending": {
+     "layer_count": "4",
+     "orientation_count": "2",
+     "phi": "983/1000",
+     "E_s": "235",
+     "E_DC": "537/1000",
+     "E_U_par": "33/25000",
+     "E_U_per": "487/10000",
+     "E_L_par": "91/25000",
+     "E_L_per": "1180000",
+     "b": "1480000",
+     "d_DC": "243/100000",
+     "d_CI": "29/1000000000",
+     "d_U": "127/100",
+     "d_L": "27/125"
+    },
+    "fluidic_paper_actuator": {
+     "E_p": "1",
+     "E_t": "1",
+     "b": "1",
+     "h_p": "1",
+     "h_t": "1",
+     "L": "1",
+     "ell_0": "1",
+     "ell_sat": "2",
+     "eps_h": "1"
+    }
+   }
+  },
+  "lce_rheostat:thermal_ports|terfenol_magnetostriction:ConstitutiveResponsePorts": {
+   "start": "lce_rheostat:boundary",
+   "bindings": [
+    {
+     "lambda_0": "epsilon",
+     "lambda_abs": "epsilon"
+    }
+   ],
+   "values": {
+    "lce_rheostat": {
+     "a": "247/500000",
+     "b": "2360000",
+     "q0": "11/125000",
+     "tau": "22600",
+     "j": "31/20",
+     "c1": "2520000",
+     "c2": "771000000",
+     "ell_a": "66/25",
+     "ell_s": "18100",
+     "t_s": "59/500000000",
+     "m": "423/5000000",
+     "k": "266/5",
+     "L_i": "187/50",
+     "T_ext": "161/10",
+     "R": "341/1000",
+     "h": "9/20",
+     "kappa": "41/10000000000",
+     "u": "-39/250000",
+     "v": "41/100",
+     "theta": "39/200"
+    },
+    "terfenol_magnetostriction": {
+     "Ms": "121/100000000000",
+     "lambda_s": "68200",
+     "kappa_m": "9990",
+     "kappa_mu": "53/2000000",
+     "alpha_m": "133/250",
+     "alpha_mu": "47/500000",
+     "M": "0"
+    }
+   }
+  },
+  "magnetic_microswimmer:vector_field|healing_fiber_bundle:CommonDisplacementProduct": {
+   "start": "magnetic_microswimmer:state_input",
+   "bindings": [
+    {
+     "u": "longitudinal_position"
+    }
+   ],
+   "values": {
+    "magnetic_microswimmer": {
+     "B0": "227/1000000000",
+     "m0": "1/625000",
+     "gamma": "113/500",
+     "zeta": "173/25000000",
+     "X0": "-156000000",
+     "Y0": "-53/2500",
+     "Z0": "531000000",
+     "delta0": "-717000",
+     "phi": "131/100",
+     "delta": "32800000",
+     "X": "173/100000000000",
+     "omega": "481/10000000"
+    },
+    "healing_fiber_bundle": {
+     "E": "18700",
+     "eps0": "11/1000",
+     "N0": "1810000",
+     "L": "11/500000",
+     "a_f": "113/5",
+     "m_shape": "2",
+     "bundle_levels": "1",
+     "eps": "173/2200000",
+     "eta_star": "1",
+     "p0": "169/10000",
+     "ph": "969/1000",
+     "Ns0": "30589",
+     "Nsh": "1753890",
+     "Nhealed": "1723301"
+    }
+   }
+  },
+  "pnipam_bilayer:EndTangentDeflection|magnetic_microswimmer:state_input": {
+   "start": "pnipam_bilayer:BathTemperature",
+   "bindings": [
+    {
+     "delta": "theta_end",
+     "phi": "theta_end"
+    }
+   ],
+   "values": {
+    "pnipam_bilayer": {
+     "T_ref": "5883/20",
+     "ell": "1/25000",
+     "h_l": "11/2000000",
+     "h_h": "11/2000000",
+     "b": "3/250000",
+     "E_l": "150300",
+     "E_h": "207300",
+     "a_l": "-57/10000",
+     "a_h": "-9/5000",
+     "T": "5883/20"
+    },
+    "magnetic_microswimmer": {
+     "B0": "7390",
+     "m0": "57/5",
+     "gamma": "111/2000000000",
+     "zeta": "23/2000",
+     "X0": "81/12500",
+     "Y0": "7/62500000",
+     "Z0": "649/10000000000",
+     "delta0": "-301/100000000000",
+     "X": "131/2500",
+     "omega": "122000"
+    }
+   }
+  }
+ }
+}

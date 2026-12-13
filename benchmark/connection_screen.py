@@ -4,7 +4,7 @@ It proposes a link when a donor output and a recipient input name the same quant
 keeps the links with equal quantity, dimension, and carrier, and then checks that every recipient input is bound
 and that the linear domains of the two objects can hold together. This is the connection screen of the
 FormalGen paper (Methods, "Graph construction and comparison", and Supplementary Methods, section 4.1).
-The records in benchmark/interfaces are the two parents of the worked example. Add your own records there.
+The 32 source mechanisms supply candidate endpoints. The five mutations also supply relations.
 
 Needs z3-solver 5.1.0. Run from the checkout root with `python benchmark/connection_screen.py`.
 Results go to results/connection_screen.
@@ -96,7 +96,8 @@ for a, b in relations:
 two = {a: neighbors[a] | {c for b in neighbors[a] for c in neighbors[b]} for a in list(neighbors)}
 records, totals = [], Counter()
 parent_pairs = {stage: set() for stage in ['kg', 'typed']}
-for a, b in itertools.product(sorted(d['nodes']), repeat=2):
+source_objects = sorted(key for key, node in d['nodes'].items() if not node['mutation'])
+for a, b in itertools.product(source_objects, repeat=2):
     if d['nodes'][a]['owner'] == d['nodes'][b]['owner'] or not d['outgoing'][a] or not d['incoming'][b]:
         continue
     proposed, typed, same = [], [], []
@@ -311,11 +312,9 @@ for name,data in [('screen',screen),('object_pairs',objects),('field_pairs',fiel
     (OUT/(name+'.json')).write_text(json.dumps(data,indent=1)+'\n')
 
 # Fate of every proposed link between objects of the source compositions. Mutations contribute relations only.
-own={n for n,v in d['nodes'].items() if not v['mutation']}
-between=[p for p in objects if p['source'] in own and p['target'] in own]
-fate=Counter(p['status'] for p in between)
-checked=Counter(p['status'] for p in joint if p['source'] in own and p['target'] in own)
-tally={'mechanisms':len({d['nodes'][n]['owner'] for n in own}),'objects':len(own),'proposed_object_pairs':len(between),
+fate=Counter(p['status'] for p in objects)
+checked=Counter(p['status'] for p in joint)
+tally={'mechanisms':len({d['nodes'][n]['owner'] for n in source_objects}),'objects':len(source_objects),'proposed_object_pairs':len(objects),
        'no_matching_field_signature':fate['no_typed_match'],'unbound_recipient_inputs':fate['partial_input_coverage'],
        'excluded_by_individual_bounds':checked['marginal_domain_exclusion'],'excluded_by_joint_constraints':checked['joint_linear_exclusion'],
        'no_declared_domain':checked['domain_not_exposed'],'compositional_graph_links':checked['linear_relaxation_feasible']}

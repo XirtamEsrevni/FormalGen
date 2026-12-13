@@ -1,0 +1,3 @@
+These runs accompany the [sunflower and bamboo worked example](../../examples/sunflower_bamboo). The [FormalGen simulation workflow](../../docs/testing.md) prepares numerical tests and generates scripts to run them. CalculiX 2.23 solves the beam, wall, and stem models. JAX solves the bonded-strip model.
+
+The [archive list](../README.md) gives the input decks, saved solver outputs, and extraction paths. Start with the saved [illumination](stem/light.json), [whole-member](stem/whole_coarse_fibre.json), or [bonded-strip](strip/h0.05_history.json) results. After extracting `whole.tar.xz`, run `python data/simulation/stem/whole_analyze.py coarse_fibre` from the repository root to recompute the whole-member readout with NumPy.

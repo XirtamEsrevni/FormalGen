@@ -1,1 +1,4 @@
-{}
+{
+ "other: current density": "current_density",
+ "other: polarization rate, current density": "current_density"
+}

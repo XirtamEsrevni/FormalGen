@@ -1,0 +1,3482 @@
+[
+  {
+    "case": "bone_kelvin_voigt",
+    "control": "original",
+    "methods": {
+      "kg": true,
+      "typed": true,
+      "composition": true,
+      "kg_contracts": true
+    },
+    "checks": {
+      "dimensions": true,
+      "parent_laws": true,
+      "domains": true,
+      "physical_balance": true,
+      "parent_recovery": true,
+      "target_behavior": true
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 178,
+    "unit_errors": [],
+    "retention_errors": [],
+    "screen_contract_failures": [],
+    "evaluation_contract_failures": [],
+    "independent_residuals": {
+      "cycle_work": 1.339384000032752e-16,
+      "added_work": 1.7255613506203976e-16,
+      "force_balance": 0.0
+    },
+    "removal_relative_error": 1.0354834794203149e-16,
+    "all_checks_pass": true
+  },
+  {
+    "case": "bone_kelvin_voigt",
+    "control": "equivalent_rewrite",
+    "methods": {
+      "kg": true,
+      "typed": true,
+      "composition": true,
+      "kg_contracts": true
+    },
+    "checks": {
+      "dimensions": true,
+      "parent_laws": true,
+      "domains": true,
+      "physical_balance": true,
+      "parent_recovery": true,
+      "target_behavior": true
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 178,
+    "unit_errors": [],
+    "retention_errors": [],
+    "screen_contract_failures": [],
+    "evaluation_contract_failures": [],
+    "independent_residuals": {
+      "cycle_work": 1.339384000032752e-16,
+      "added_work": 1.7255613506203976e-16,
+      "force_balance": 0.0
+    },
+    "removal_relative_error": 1.0354834794203149e-16,
+    "all_checks_pass": true
+  },
+  {
+    "case": "bone_kelvin_voigt",
+    "control": "unit_error",
+    "methods": {
+      "kg": true,
+      "typed": false,
+      "composition": false,
+      "kg_contracts": false
+    },
+    "checks": {
+      "dimensions": false,
+      "parent_laws": true,
+      "domains": false,
+      "physical_balance": false,
+      "parent_recovery": false,
+      "target_behavior": true
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 178,
+    "unit_errors": [
+      "assembly_cycle_work_readout/W_total"
+    ],
+    "retention_errors": [],
+    "screen_contract_failures": [
+      [
+        "assembly_cycle_work_readout",
+        "W_total>=Delta_W"
+      ],
+      [
+        "assembly_cycle_work_readout",
+        "Delta_W*(A_b*loss+A_a*omega*xi_a)==W_total*A_a*omega*xi_a"
+      ]
+    ],
+    "evaluation_contract_failures": [
+      [
+        "assembly_cycle_work_readout",
+        "W_total>=Delta_W"
+      ],
+      [
+        "assembly_cycle_work_readout",
+        "Delta_W*(A_b*loss+A_a*omega*xi_a)==W_total*A_a*omega*xi_a"
+      ]
+    ],
+    "independent_residuals": {
+      "cycle_work": 0.6402758645530207,
+      "added_work": 1.7255613506203976e-16,
+      "force_balance": 0.0
+    },
+    "removal_relative_error": 84.14789630259241,
+    "all_checks_pass": false
+  },
+  {
+    "case": "bone_kelvin_voigt",
+    "control": "parent_law_change",
+    "methods": {
+      "kg": true,
+      "typed": true,
+      "composition": false,
+      "kg_contracts": false
+    },
+    "checks": {
+      "dimensions": true,
+      "parent_laws": false,
+      "domains": false,
+      "physical_balance": true,
+      "parent_recovery": true,
+      "target_behavior": true
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 178,
+    "unit_errors": [],
+    "retention_errors": [
+      "end_gap_tension_correction/alpha"
+    ],
+    "screen_contract_failures": [
+      [
+        "end_gap_tension_correction",
+        "alpha*((1-nu_c)*phi*rho)==((1-nu_c)*phi*rho+8)"
+      ],
+      [
+        "overlap_shear_compliance",
+        "B*((1-nu_c)*phi*rho+8)*rho*phi==4*(1-phi)*(1-nu_c)"
+      ],
+      [
+        "level1_platelet_balance",
+        "B*((1-nu_c)*phi*rho+8)*rho*phi==4*(1-phi)*(1-nu_c)"
+      ]
+    ],
+    "evaluation_contract_failures": [
+      [
+        "end_gap_tension_correction",
+        "alpha*((1-nu_c)*phi*rho)==((1-nu_c)*phi*rho+8)"
+      ],
+      [
+        "overlap_shear_compliance",
+        "B*((1-nu_c)*phi*rho+8)*rho*phi==4*(1-phi)*(1-nu_c)"
+      ],
+      [
+        "level1_platelet_balance",
+        "B*((1-nu_c)*phi*rho+8)*rho*phi==4*(1-phi)*(1-nu_c)"
+      ]
+    ],
+    "independent_residuals": {
+      "cycle_work": 1.992247472060096e-16,
+      "added_work": 1.7255613506203976e-16,
+      "force_balance": 0.0
+    },
+    "removal_relative_error": 0.0,
+    "all_checks_pass": false
+  },
+  {
+    "case": "bone_kelvin_voigt",
+    "control": "constitutive_sign",
+    "methods": {
+      "kg": true,
+      "typed": true,
+      "composition": false,
+      "kg_contracts": false
+    },
+    "checks": {
+      "dimensions": true,
+      "parent_laws": true,
+      "domains": false,
+      "physical_balance": false,
+      "parent_recovery": true,
+      "target_behavior": false
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 178,
+    "unit_errors": [],
+    "retention_errors": [],
+    "screen_contract_failures": [
+      [
+        "axial_branch_constitutive_response",
+        "sigma_a_imag==xi_a*strain_rate_imag"
+      ],
+      [
+        "axial_branch_constitutive_response",
+        "sigma_a_imag==added_loss*epsilon"
+      ],
+      [
+        "axial_branch_constitutive_response",
+        "sigma_a_imag >= (0)"
+      ],
+      [
+        "axial_branch_traction_forces",
+        "F_a_imag==A_a*added_loss*epsilon"
+      ],
+      [
+        "axial_branch_traction_forces",
+        "F_a_imag >= (0)"
+      ],
+      [
+        "axial_branch_energy_balance",
+        "F_a_imag==A_a*added_loss*epsilon"
+      ],
+      [
+        "axial_branch_energy_balance",
+        "F_a_imag >= (0)"
+      ],
+      [
+        "axial_branch_energy_balance",
+        "D_a_ss >= (0)"
+      ],
+      [
+        "axial_branch_energy_balance",
+        "Q_a >= (0)"
+      ],
+      [
+        "parallel_plate_assembly",
+        "F_total_imag==x_amplitude*K_total_loss"
+      ],
+      [
+        "parallel_plate_assembly",
+        "Q_a==A_a*L*added_loss*epsilon**2"
+      ],
+      [
+        "parallel_plate_assembly",
+        "Q_a >= (0)"
+      ],
+      [
+        "assembly_cycle_work_readout",
+        "F_total_imag==L*epsilon*K_total_loss"
+      ],
+      [
+        "assembly_cycle_work_readout",
+        "Delta_W>=0"
+      ],
+      [
+        "assembly_cycle_work_readout",
+        "Delta_W*(A_b*loss+A_a*omega*xi_a)==W_total*A_a*omega*xi_a"
+      ],
+      [
+        "assembly_cycle_work_readout",
+        "Delta_W >= (0)"
+      ]
+    ],
+    "evaluation_contract_failures": [
+      [
+        "axial_branch_constitutive_response",
+        "sigma_a_imag==xi_a*strain_rate_imag"
+      ],
+      [
+        "axial_branch_constitutive_response",
+        "sigma_a_imag==added_loss*epsilon"
+      ],
+      [
+        "axial_branch_constitutive_response",
+        "sigma_a_imag >= (0)"
+      ],
+      [
+        "axial_branch_traction_forces",
+        "F_a_imag==A_a*added_loss*epsilon"
+      ],
+      [
+        "axial_branch_traction_forces",
+        "F_a_imag >= (0)"
+      ],
+      [
+        "axial_branch_energy_balance",
+        "F_a_imag==A_a*added_loss*epsilon"
+      ],
+      [
+        "axial_branch_energy_balance",
+        "F_a_imag >= (0)"
+      ],
+      [
+        "axial_branch_energy_balance",
+        "D_a_ss >= (0)"
+      ],
+      [
+        "axial_branch_energy_balance",
+        "Q_a >= (0)"
+      ],
+      [
+        "parallel_plate_assembly",
+        "F_total_imag==x_amplitude*K_total_loss"
+      ],
+      [
+        "parallel_plate_assembly",
+        "Q_a==A_a*L*added_loss*epsilon**2"
+      ],
+      [
+        "parallel_plate_assembly",
+        "Q_a >= (0)"
+      ],
+      [
+        "assembly_cycle_work_readout",
+        "F_total_imag==L*epsilon*K_total_loss"
+      ],
+      [
+        "assembly_cycle_work_readout",
+        "Delta_W>=0"
+      ],
+      [
+        "assembly_cycle_work_readout",
+        "Delta_W*(A_b*loss+A_a*omega*xi_a)==W_total*A_a*omega*xi_a"
+      ],
+      [
+        "assembly_cycle_work_readout",
+        "Delta_W >= (0)"
+      ]
+    ],
+    "independent_residuals": {
+      "cycle_work": 0.19405047516148843,
+      "added_work": 2.0,
+      "force_balance": 0.0
+    },
+    "removal_relative_error": 1.240134690831171e-16,
+    "all_checks_pass": false
+  },
+  {
+    "case": "bone_kelvin_voigt",
+    "control": "balance_error",
+    "methods": {
+      "kg": true,
+      "typed": true,
+      "composition": false,
+      "kg_contracts": false
+    },
+    "checks": {
+      "dimensions": true,
+      "parent_laws": true,
+      "domains": false,
+      "physical_balance": false,
+      "parent_recovery": true,
+      "target_behavior": true
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 178,
+    "unit_errors": [],
+    "retention_errors": [],
+    "screen_contract_failures": [
+      [
+        "parallel_plate_assembly",
+        "F_total_imag==x_amplitude*K_total_loss"
+      ],
+      [
+        "parallel_plate_assembly",
+        "Q_total==x_amplitude*F_total_imag"
+      ],
+      [
+        "assembly_cycle_work_readout",
+        "F_total_imag==L*epsilon*K_total_loss"
+      ]
+    ],
+    "evaluation_contract_failures": [
+      [
+        "parallel_plate_assembly",
+        "F_total_imag==x_amplitude*K_total_loss"
+      ],
+      [
+        "parallel_plate_assembly",
+        "Q_total==x_amplitude*F_total_imag"
+      ],
+      [
+        "assembly_cycle_work_readout",
+        "F_total_imag==L*epsilon*K_total_loss"
+      ]
+    ],
+    "independent_residuals": {
+      "cycle_work": 1.339384000032752e-16,
+      "added_work": 1.7255613506203976e-16,
+      "force_balance": 0.010000000000000052
+    },
+    "removal_relative_error": 1.0354834794203149e-16,
+    "all_checks_pass": false
+  },
+  {
+    "case": "bone_kelvin_voigt",
+    "control": "removal_error",
+    "methods": {
+      "kg": true,
+      "typed": true,
+      "composition": false,
+      "kg_contracts": false
+    },
+    "checks": {
+      "dimensions": true,
+      "parent_laws": true,
+      "domains": false,
+      "physical_balance": false,
+      "parent_recovery": false,
+      "target_behavior": true
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 178,
+    "unit_errors": [],
+    "retention_errors": [],
+    "screen_contract_failures": [
+      [
+        "axial_geometry_and_drive",
+        "V_a==A_a*L"
+      ],
+      [
+        "axial_branch_constitutive_response",
+        "V_a==A_a*L"
+      ],
+      [
+        "axial_branch_traction_forces",
+        "V_a==A_a*L"
+      ],
+      [
+        "axial_branch_traction_forces",
+        "F_a_real==A_a*E_a*epsilon"
+      ],
+      [
+        "axial_branch_traction_forces",
+        "F_a_imag==A_a*added_loss*epsilon"
+      ],
+      [
+        "axial_branch_energy_balance",
+        "F_a_real==A_a*E_a*epsilon"
+      ],
+      [
+        "axial_branch_energy_balance",
+        "F_a_imag==A_a*added_loss*epsilon"
+      ],
+      [
+        "axial_branch_energy_balance",
+        "2*U_a_peak==A_a*L*E_a*epsilon**2"
+      ],
+      [
+        "parallel_plate_assembly",
+        "L*K_total_storage==A_b*storage+A_a*E_a"
+      ],
+      [
+        "parallel_plate_assembly",
+        "L*K_total_loss==A_b*loss+A_a*added_loss"
+      ],
+      [
+        "parallel_plate_assembly",
+        "Q_a==A_a*L*added_loss*epsilon**2"
+      ],
+      [
+        "assembly_cycle_work_readout",
+        "L*K_total_storage==A_b*storage+A_a*E_a"
+      ],
+      [
+        "assembly_cycle_work_readout",
+        "L*K_total_loss==A_b*loss+A_a*omega*xi_a"
+      ],
+      [
+        "assembly_cycle_work_readout",
+        "Delta_W*(A_b*loss+A_a*omega*xi_a)==W_total*A_a*omega*xi_a"
+      ]
+    ],
+    "evaluation_contract_failures": [
+      [
+        "axial_geometry_and_drive",
+        "V_a==A_a*L"
+      ],
+      [
+        "axial_branch_constitutive_response",
+        "V_a==A_a*L"
+      ],
+      [
+        "axial_branch_traction_forces",
+        "V_a==A_a*L"
+      ],
+      [
+        "axial_branch_traction_forces",
+        "F_a_real==A_a*E_a*epsilon"
+      ],
+      [
+        "axial_branch_traction_forces",
+        "F_a_imag==A_a*added_loss*epsilon"
+      ],
+      [
+        "axial_branch_energy_balance",
+        "F_a_real==A_a*E_a*epsilon"
+      ],
+      [
+        "axial_branch_energy_balance",
+        "F_a_imag==A_a*added_loss*epsilon"
+      ],
+      [
+        "axial_branch_energy_balance",
+        "2*U_a_peak==A_a*L*E_a*epsilon**2"
+      ],
+      [
+        "parallel_plate_assembly",
+        "L*K_total_storage==A_b*storage+A_a*E_a"
+      ],
+      [
+        "parallel_plate_assembly",
+        "L*K_total_loss==A_b*loss+A_a*added_loss"
+      ],
+      [
+        "parallel_plate_assembly",
+        "Q_a==A_a*L*added_loss*epsilon**2"
+      ],
+      [
+        "assembly_cycle_work_readout",
+        "L*K_total_storage==A_b*storage+A_a*E_a"
+      ],
+      [
+        "assembly_cycle_work_readout",
+        "L*K_total_loss==A_b*loss+A_a*omega*xi_a"
+      ],
+      [
+        "assembly_cycle_work_readout",
+        "Delta_W*(A_b*loss+A_a*omega*xi_a)==W_total*A_a*omega*xi_a"
+      ]
+    ],
+    "independent_residuals": {
+      "cycle_work": 0.009702523758074663,
+      "added_work": 0.10000000000000021,
+      "force_balance": 0.0
+    },
+    "removal_relative_error": 0.014780387723485484,
+    "all_checks_pass": false
+  },
+  {
+    "case": "bone_kelvin_voigt",
+    "control": "binding_error",
+    "methods": {
+      "kg": true,
+      "typed": true,
+      "composition": false,
+      "kg_contracts": false
+    },
+    "checks": {
+      "dimensions": true,
+      "parent_laws": true,
+      "domains": false,
+      "physical_balance": false,
+      "parent_recovery": true,
+      "target_behavior": true
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 178,
+    "unit_errors": [],
+    "retention_errors": [],
+    "screen_contract_failures": [
+      [
+        "assembly_cycle_work_readout",
+        "Delta_W*(A_b*loss+A_a*omega*xi_a)==W_total*A_a*omega*xi_a"
+      ]
+    ],
+    "evaluation_contract_failures": [
+      [
+        "assembly_cycle_work_readout",
+        "Delta_W*(A_b*loss+A_a*omega*xi_a)==W_total*A_a*omega*xi_a"
+      ]
+    ],
+    "independent_residuals": {
+      "cycle_work": 0.09702523758074422,
+      "added_work": 1.7255613506203976e-16,
+      "force_balance": 0.0
+    },
+    "removal_relative_error": 1.2182463135380007e-16,
+    "all_checks_pass": false
+  },
+  {
+    "case": "bone_kelvin_voigt",
+    "control": "feature_off",
+    "methods": {
+      "kg": true,
+      "typed": true,
+      "composition": true,
+      "kg_contracts": true
+    },
+    "checks": {
+      "dimensions": true,
+      "parent_laws": true,
+      "domains": true,
+      "physical_balance": true,
+      "parent_recovery": true,
+      "target_behavior": false
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 178,
+    "unit_errors": [],
+    "retention_errors": [],
+    "screen_contract_failures": [],
+    "evaluation_contract_failures": [],
+    "independent_residuals": {
+      "cycle_work": 0.0,
+      "added_work": 0.0,
+      "force_balance": 0.0
+    },
+    "removal_relative_error": 1.2182463135380007e-16,
+    "all_checks_pass": false
+  },
+  {
+    "case": "bone_maxwell",
+    "control": "original",
+    "methods": {
+      "kg": true,
+      "typed": true,
+      "composition": true,
+      "kg_contracts": true
+    },
+    "checks": {
+      "dimensions": true,
+      "parent_laws": true,
+      "domains": true,
+      "physical_balance": true,
+      "parent_recovery": true,
+      "target_behavior": true
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 115,
+    "unit_errors": [],
+    "retention_errors": [],
+    "screen_contract_failures": [],
+    "evaluation_contract_failures": [],
+    "independent_residuals": {
+      "cycle_work": 2.1179600508346285e-16,
+      "added_work": 1.7255613506203976e-16,
+      "complex_stiffness": 0.0
+    },
+    "removal_relative_error": 0.0,
+    "all_checks_pass": true
+  },
+  {
+    "case": "bone_maxwell",
+    "control": "equivalent_rewrite",
+    "methods": {
+      "kg": true,
+      "typed": true,
+      "composition": true,
+      "kg_contracts": true
+    },
+    "checks": {
+      "dimensions": true,
+      "parent_laws": true,
+      "domains": true,
+      "physical_balance": true,
+      "parent_recovery": true,
+      "target_behavior": true
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 115,
+    "unit_errors": [],
+    "retention_errors": [],
+    "screen_contract_failures": [],
+    "evaluation_contract_failures": [],
+    "independent_residuals": {
+      "cycle_work": 2.1179600508346285e-16,
+      "added_work": 1.7255613506203976e-16,
+      "complex_stiffness": 0.0
+    },
+    "removal_relative_error": 0.0,
+    "all_checks_pass": true
+  },
+  {
+    "case": "bone_maxwell",
+    "control": "unit_error",
+    "methods": {
+      "kg": true,
+      "typed": false,
+      "composition": false,
+      "kg_contracts": false
+    },
+    "checks": {
+      "dimensions": false,
+      "parent_laws": true,
+      "domains": false,
+      "physical_balance": false,
+      "parent_recovery": false,
+      "target_behavior": true
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 115,
+    "unit_errors": [
+      "parallel_maxwell_ligament/W_total"
+    ],
+    "retention_errors": [],
+    "screen_contract_failures": [
+      [
+        "parallel_maxwell_ligament",
+        "W_total>W_bone"
+      ],
+      [
+        "parallel_maxwell_ligament",
+        "W_total==W_bone+W_added"
+      ]
+    ],
+    "evaluation_contract_failures": [
+      [
+        "parallel_maxwell_ligament",
+        "W_total>W_bone"
+      ],
+      [
+        "parallel_maxwell_ligament",
+        "W_total==W_bone+W_added"
+      ]
+    ],
+    "independent_residuals": {
+      "cycle_work": 0.6243459142075485,
+      "added_work": 1.7255613506203976e-16,
+      "complex_stiffness": 0.0
+    },
+    "removal_relative_error": 90.97174362508615,
+    "all_checks_pass": false
+  },
+  {
+    "case": "bone_maxwell",
+    "control": "parent_law_change",
+    "methods": {
+      "kg": true,
+      "typed": true,
+      "composition": false,
+      "kg_contracts": false
+    },
+    "checks": {
+      "dimensions": true,
+      "parent_laws": false,
+      "domains": false,
+      "physical_balance": true,
+      "parent_recovery": true,
+      "target_behavior": true
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 115,
+    "unit_errors": [],
+    "retention_errors": [
+      "end_gap_tension_correction/alpha"
+    ],
+    "screen_contract_failures": [
+      [
+        "end_gap_tension_correction",
+        "alpha*((1-nu_c)*phi*rho)==((1-nu_c)*phi*rho+8)"
+      ],
+      [
+        "overlap_shear_compliance",
+        "B*((1-nu_c)*phi*rho+8)*rho*phi==4*(1-phi)*(1-nu_c)"
+      ],
+      [
+        "level1_platelet_balance",
+        "B*((1-nu_c)*phi*rho+8)*rho*phi==4*(1-phi)*(1-nu_c)"
+      ]
+    ],
+    "evaluation_contract_failures": [
+      [
+        "end_gap_tension_correction",
+        "alpha*((1-nu_c)*phi*rho)==((1-nu_c)*phi*rho+8)"
+      ],
+      [
+        "overlap_shear_compliance",
+        "B*((1-nu_c)*phi*rho+8)*rho*phi==4*(1-phi)*(1-nu_c)"
+      ],
+      [
+        "level1_platelet_balance",
+        "B*((1-nu_c)*phi*rho+8)*rho*phi==4*(1-phi)*(1-nu_c)"
+      ]
+    ],
+    "independent_residuals": {
+      "cycle_work": 1.399495446966662e-16,
+      "added_work": 1.7255613506203976e-16,
+      "complex_stiffness": 0.0
+    },
+    "removal_relative_error": 0.0,
+    "all_checks_pass": false
+  },
+  {
+    "case": "bone_maxwell",
+    "control": "constitutive_sign",
+    "methods": {
+      "kg": true,
+      "typed": true,
+      "composition": false,
+      "kg_contracts": false
+    },
+    "checks": {
+      "dimensions": true,
+      "parent_laws": true,
+      "domains": false,
+      "physical_balance": false,
+      "parent_recovery": true,
+      "target_behavior": true
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 115,
+    "unit_errors": [],
+    "retention_errors": [],
+    "screen_contract_failures": [
+      [
+        "parallel_maxwell_ligament",
+        "K_loss>0"
+      ],
+      [
+        "parallel_maxwell_ligament",
+        "K_loss >= (0)"
+      ]
+    ],
+    "evaluation_contract_failures": [
+      [
+        "parallel_maxwell_ligament",
+        "K_loss>0"
+      ],
+      [
+        "parallel_maxwell_ligament",
+        "K_loss >= (0)"
+      ]
+    ],
+    "independent_residuals": {
+      "cycle_work": 2.1179600508346285e-16,
+      "added_work": 1.7255613506203976e-16,
+      "complex_stiffness": 2.0
+    },
+    "removal_relative_error": 0.0,
+    "all_checks_pass": false
+  },
+  {
+    "case": "bone_maxwell",
+    "control": "balance_error",
+    "methods": {
+      "kg": true,
+      "typed": true,
+      "composition": false,
+      "kg_contracts": false
+    },
+    "checks": {
+      "dimensions": true,
+      "parent_laws": true,
+      "domains": false,
+      "physical_balance": false,
+      "parent_recovery": false,
+      "target_behavior": true
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 115,
+    "unit_errors": [],
+    "retention_errors": [],
+    "screen_contract_failures": [
+      [
+        "parallel_maxwell_ligament",
+        "W_total==W_bone+W_added"
+      ]
+    ],
+    "evaluation_contract_failures": [
+      [
+        "parallel_maxwell_ligament",
+        "W_total==W_bone+W_added"
+      ]
+    ],
+    "independent_residuals": {
+      "cycle_work": 0.0063065243859347486,
+      "added_work": 1.7255613506203976e-16,
+      "complex_stiffness": 0.0
+    },
+    "removal_relative_error": 0.0090980841709257,
+    "all_checks_pass": false
+  },
+  {
+    "case": "bone_maxwell",
+    "control": "removal_error",
+    "methods": {
+      "kg": true,
+      "typed": true,
+      "composition": true,
+      "kg_contracts": true
+    },
+    "checks": {
+      "dimensions": true,
+      "parent_laws": true,
+      "domains": true,
+      "physical_balance": false,
+      "parent_recovery": false,
+      "target_behavior": true
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 115,
+    "unit_errors": [],
+    "retention_errors": [],
+    "screen_contract_failures": [],
+    "evaluation_contract_failures": [],
+    "independent_residuals": {
+      "cycle_work": 0.005114181273225408,
+      "added_work": 0.10000000000000021,
+      "complex_stiffness": 0.00804411731194324
+    },
+    "removal_relative_error": 0.008044117311943098,
+    "all_checks_pass": false
+  },
+  {
+    "case": "bone_maxwell",
+    "control": "binding_error",
+    "methods": {
+      "kg": true,
+      "typed": true,
+      "composition": false,
+      "kg_contracts": false
+    },
+    "checks": {
+      "dimensions": true,
+      "parent_laws": true,
+      "domains": false,
+      "physical_balance": false,
+      "parent_recovery": true,
+      "target_behavior": true
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 115,
+    "unit_errors": [],
+    "retention_errors": [],
+    "screen_contract_failures": [
+      [
+        "parallel_maxwell_ligament",
+        "W_total>W_bone"
+      ],
+      [
+        "parallel_maxwell_ligament",
+        "W_total==W_bone+W_added"
+      ]
+    ],
+    "evaluation_contract_failures": [
+      [
+        "parallel_maxwell_ligament",
+        "W_total>W_bone"
+      ],
+      [
+        "parallel_maxwell_ligament",
+        "W_total==W_bone+W_added"
+      ]
+    ],
+    "independent_residuals": {
+      "cycle_work": 0.051141812732253586,
+      "added_work": 1.7255613506203976e-16,
+      "complex_stiffness": 0.0
+    },
+    "removal_relative_error": 0.0,
+    "all_checks_pass": false
+  },
+  {
+    "case": "lce_return",
+    "control": "original",
+    "methods": {
+      "kg": true,
+      "typed": true,
+      "composition": true,
+      "kg_contracts": true
+    },
+    "checks": {
+      "dimensions": true,
+      "parent_laws": true,
+      "domains": true,
+      "physical_balance": true,
+      "parent_recovery": true,
+      "target_behavior": true
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 175,
+    "unit_errors": [],
+    "retention_errors": [],
+    "screen_contract_failures": [],
+    "evaluation_contract_failures": [],
+    "independent_residuals": {
+      "equilibrium": 1.4469523096827902e-16,
+      "force_law": 1.446850018225148e-16,
+      "spring_energy": 0.0
+    },
+    "removal_relative_error": 1.3223300369408446e-16,
+    "all_checks_pass": true
+  },
+  {
+    "case": "lce_return",
+    "control": "equivalent_rewrite",
+    "methods": {
+      "kg": true,
+      "typed": true,
+      "composition": true,
+      "kg_contracts": true
+    },
+    "checks": {
+      "dimensions": true,
+      "parent_laws": true,
+      "domains": true,
+      "physical_balance": true,
+      "parent_recovery": true,
+      "target_behavior": true
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 175,
+    "unit_errors": [],
+    "retention_errors": [],
+    "screen_contract_failures": [],
+    "evaluation_contract_failures": [],
+    "independent_residuals": {
+      "equilibrium": 1.4469523096827902e-16,
+      "force_law": 1.446850018225148e-16,
+      "spring_energy": 0.0
+    },
+    "removal_relative_error": 1.3223300369408446e-16,
+    "all_checks_pass": true
+  },
+  {
+    "case": "lce_return",
+    "control": "unit_error",
+    "methods": {
+      "kg": true,
+      "typed": false,
+      "composition": false,
+      "kg_contracts": false
+    },
+    "checks": {
+      "dimensions": false,
+      "parent_laws": true,
+      "domains": true,
+      "physical_balance": false,
+      "parent_recovery": false,
+      "target_behavior": false
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 175,
+    "unit_errors": [
+      "read_loaded_angle/theta"
+    ],
+    "retention_errors": [],
+    "screen_contract_failures": [],
+    "evaluation_contract_failures": [],
+    "independent_residuals": {
+      "equilibrium": 999999.0000000002,
+      "force_law": 999091.0830287298,
+      "spring_energy": 999999999998.9999
+    },
+    "removal_relative_error": 999998.9999999999,
+    "all_checks_pass": false
+  },
+  {
+    "case": "lce_return",
+    "control": "parent_law_change",
+    "methods": {
+      "kg": true,
+      "typed": true,
+      "composition": false,
+      "kg_contracts": false
+    },
+    "checks": {
+      "dimensions": true,
+      "parent_laws": false,
+      "domains": false,
+      "physical_balance": true,
+      "parent_recovery": false,
+      "target_behavior": true
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 175,
+    "unit_errors": [],
+    "retention_errors": [
+      "prepare_reference/r"
+    ],
+    "screen_contract_failures": [
+      [
+        "prepare_reference",
+        "L_ref_sq == R**2 + r**2 + 2*R*r*s_beta"
+      ],
+      [
+        "prepare_reference",
+        "L_ref_sq*D0_xy == (R + r*s_beta)*r*c_beta"
+      ],
+      [
+        "prepare_reference",
+        "L_ref_sq*D0_yy == r**2*c_beta**2"
+      ],
+      [
+        "equilibrated_order",
+        "L_ref_sq == R**2 + r**2 + 2*R*r*s_beta"
+      ],
+      [
+        "equilibrated_order",
+        "L_ref_sq*D0_xy == (R + r*s_beta)*r*c_beta"
+      ],
+      [
+        "equilibrated_order",
+        "L_ref_sq*D0_yy == r**2*c_beta**2"
+      ],
+      [
+        "longitudinal_anisotropy",
+        "L_ref_sq == R**2 + r**2 + 2*R*r*s_beta"
+      ],
+      [
+        "longitudinal_anisotropy",
+        "L_ref_sq*D0_xy == (R + r*s_beta)*r*c_beta"
+      ],
+      [
+        "longitudinal_anisotropy",
+        "L_ref_sq*D0_yy == r**2*c_beta**2"
+      ],
+      [
+        "reference_free_span",
+        "L_ref_sq == R**2 + r**2 + 2*R*r*s_beta"
+      ],
+      [
+        "reference_free_span",
+        "L_ref_sq*D0_xy == (R + r*s_beta)*r*c_beta"
+      ],
+      [
+        "reference_free_span",
+        "L_ref_sq*D0_yy == r**2*c_beta**2"
+      ],
+      [
+        "four_strip_zero_load_balance",
+        "L_ref_sq == R**2 + r**2 + 2*R*r*s_beta"
+      ],
+      [
+        "four_strip_zero_load_balance",
+        "L_ref_sq*D0_xy == (R + r*s_beta)*r*c_beta"
+      ],
+      [
+        "four_strip_zero_load_balance",
+        "L_ref_sq*D0_yy == r**2*c_beta**2"
+      ],
+      [
+        "joint_metric_compatibility",
+        "L_ref_sq == R**2 + r**2 + 2*R*r*s_beta"
+      ],
+      [
+        "joint_metric_compatibility",
+        "L_ref_sq*D0_xy == (R + r*s_beta)*r*c_beta"
+      ],
+      [
+        "joint_metric_compatibility",
+        "L_ref_sq*D0_yy == r**2*c_beta**2"
+      ],
+      [
+        "joint_metric_compatibility",
+        "2*R*r*c_joint == R**2 + r**2 - span0_sq"
+      ],
+      [
+        "joint_metric_compatibility",
+        "arm_sq*span0_sq == R**2*r**2*(1 - c_joint**2)"
+      ],
+      [
+        "derive_joint_elastic_reference",
+        "L_ref_sq == R**2 + r**2 + 2*R*r*s_beta"
+      ],
+      [
+        "derive_joint_elastic_reference",
+        "L_ref_sq*D0_xy == (R + r*s_beta)*r*c_beta"
+      ],
+      [
+        "derive_joint_elastic_reference",
+        "L_ref_sq*D0_yy == r**2*c_beta**2"
+      ],
+      [
+        "derive_joint_elastic_reference",
+        "2*R*r*c_joint == R**2 + r**2 - span0_sq"
+      ],
+      [
+        "derive_joint_elastic_reference",
+        "arm_sq*span0_sq == R**2*r**2*(1 - c_joint**2)"
+      ]
+    ],
+    "evaluation_contract_failures": [
+      [
+        "prepare_reference",
+        "L_ref_sq == R**2 + r**2 + 2*R*r*s_beta"
+      ],
+      [
+        "prepare_reference",
+        "L_ref_sq*D0_xy == (R + r*s_beta)*r*c_beta"
+      ],
+      [
+        "prepare_reference",
+        "L_ref_sq*D0_yy == r**2*c_beta**2"
+      ],
+      [
+        "equilibrated_order",
+        "L_ref_sq == R**2 + r**2 + 2*R*r*s_beta"
+      ],
+      [
+        "equilibrated_order",
+        "L_ref_sq*D0_xy == (R + r*s_beta)*r*c_beta"
+      ],
+      [
+        "equilibrated_order",
+        "L_ref_sq*D0_yy == r**2*c_beta**2"
+      ],
+      [
+        "longitudinal_anisotropy",
+        "L_ref_sq == R**2 + r**2 + 2*R*r*s_beta"
+      ],
+      [
+        "longitudinal_anisotropy",
+        "L_ref_sq*D0_xy == (R + r*s_beta)*r*c_beta"
+      ],
+      [
+        "longitudinal_anisotropy",
+        "L_ref_sq*D0_yy == r**2*c_beta**2"
+      ],
+      [
+        "reference_free_span",
+        "L_ref_sq == R**2 + r**2 + 2*R*r*s_beta"
+      ],
+      [
+        "reference_free_span",
+        "L_ref_sq*D0_xy == (R + r*s_beta)*r*c_beta"
+      ],
+      [
+        "reference_free_span",
+        "L_ref_sq*D0_yy == r**2*c_beta**2"
+      ],
+      [
+        "four_strip_zero_load_balance",
+        "L_ref_sq == R**2 + r**2 + 2*R*r*s_beta"
+      ],
+      [
+        "four_strip_zero_load_balance",
+        "L_ref_sq*D0_xy == (R + r*s_beta)*r*c_beta"
+      ],
+      [
+        "four_strip_zero_load_balance",
+        "L_ref_sq*D0_yy == r**2*c_beta**2"
+      ],
+      [
+        "joint_metric_compatibility",
+        "L_ref_sq == R**2 + r**2 + 2*R*r*s_beta"
+      ],
+      [
+        "joint_metric_compatibility",
+        "L_ref_sq*D0_xy == (R + r*s_beta)*r*c_beta"
+      ],
+      [
+        "joint_metric_compatibility",
+        "L_ref_sq*D0_yy == r**2*c_beta**2"
+      ],
+      [
+        "joint_metric_compatibility",
+        "2*R*r*c_joint == R**2 + r**2 - span0_sq"
+      ],
+      [
+        "joint_metric_compatibility",
+        "arm_sq*span0_sq == R**2*r**2*(1 - c_joint**2)"
+      ],
+      [
+        "derive_joint_elastic_reference",
+        "L_ref_sq == R**2 + r**2 + 2*R*r*s_beta"
+      ],
+      [
+        "derive_joint_elastic_reference",
+        "L_ref_sq*D0_xy == (R + r*s_beta)*r*c_beta"
+      ],
+      [
+        "derive_joint_elastic_reference",
+        "L_ref_sq*D0_yy == r**2*c_beta**2"
+      ],
+      [
+        "derive_joint_elastic_reference",
+        "2*R*r*c_joint == R**2 + r**2 - span0_sq"
+      ],
+      [
+        "derive_joint_elastic_reference",
+        "arm_sq*span0_sq == R**2*r**2*(1 - c_joint**2)"
+      ]
+    ],
+    "independent_residuals": {
+      "equilibrium": 1.183912260170235e-16,
+      "force_law": 1.1826688587938636e-16,
+      "spring_energy": 0.0
+    },
+    "removal_relative_error": 0.009903229018184316,
+    "all_checks_pass": false
+  },
+  {
+    "case": "lce_return",
+    "control": "constitutive_sign",
+    "methods": {
+      "kg": true,
+      "typed": true,
+      "composition": false,
+      "kg_contracts": false
+    },
+    "checks": {
+      "dimensions": true,
+      "parent_laws": true,
+      "domains": false,
+      "physical_balance": false,
+      "parent_recovery": true,
+      "target_behavior": true
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 175,
+    "unit_errors": [],
+    "retention_errors": [],
+    "screen_contract_failures": [
+      [
+        "derive_joint_elastic_reference",
+        "k_l > 0"
+      ],
+      [
+        "derive_joint_elastic_reference",
+        "k_l*ell_f**2 == M*V_r"
+      ],
+      [
+        "derive_joint_elastic_reference",
+        "k_l*L_r >= M*A_r"
+      ],
+      [
+        "derive_joint_elastic_reference",
+        "K_a == 4*k_l*arm_sq"
+      ],
+      [
+        "derive_joint_elastic_reference",
+        "k_l >= (0)"
+      ],
+      [
+        "extract_reference_angle_and_size_spring",
+        "k_l > 0"
+      ],
+      [
+        "extract_reference_angle_and_size_spring",
+        "K_a == 4*k_l*a_f**2"
+      ],
+      [
+        "extract_reference_angle_and_size_spring",
+        "k_l >= (0)"
+      ],
+      [
+        "solve_static_spring_balance",
+        "k_l > 0"
+      ],
+      [
+        "solve_static_spring_balance",
+        "K_a == 4*k_l*a_f**2"
+      ],
+      [
+        "solve_static_spring_balance",
+        "tau_a == -K_a*delta_loaded"
+      ],
+      [
+        "solve_static_spring_balance",
+        "tau_a - tau_s == 0"
+      ],
+      [
+        "solve_static_spring_balance",
+        "2*U_a_2 == K_a*delta_loaded**2"
+      ],
+      [
+        "solve_static_spring_balance",
+        "Pi_eq == U_a_2 + U_s"
+      ],
+      [
+        "solve_static_spring_balance",
+        "k_l >= (0)"
+      ],
+      [
+        "solve_static_spring_balance",
+        "F_loaded0 >= (0)"
+      ],
+      [
+        "solve_static_spring_balance",
+        "F_loaded1 >= (0)"
+      ],
+      [
+        "solve_static_spring_balance",
+        "F_loaded2 >= (0)"
+      ],
+      [
+        "solve_static_spring_balance",
+        "F_loaded3 >= (0)"
+      ],
+      [
+        "solve_static_spring_balance",
+        "tau_a >= (0)"
+      ],
+      [
+        "solve_static_spring_balance",
+        "U_strip0 >= (0)"
+      ],
+      [
+        "solve_static_spring_balance",
+        "U_strip1 >= (0)"
+      ],
+      [
+        "solve_static_spring_balance",
+        "U_strip2 >= (0)"
+      ],
+      [
+        "solve_static_spring_balance",
+        "U_strip3 >= (0)"
+      ],
+      [
+        "solve_static_spring_balance",
+        "U_a_2 >= (0)"
+      ]
+    ],
+    "evaluation_contract_failures": [
+      [
+        "derive_joint_elastic_reference",
+        "k_l > 0"
+      ],
+      [
+        "derive_joint_elastic_reference",
+        "k_l*ell_f**2 == M*V_r"
+      ],
+      [
+        "derive_joint_elastic_reference",
+        "k_l*L_r >= M*A_r"
+      ],
+      [
+        "derive_joint_elastic_reference",
+        "K_a == 4*k_l*arm_sq"
+      ],
+      [
+        "derive_joint_elastic_reference",
+        "k_l >= (0)"
+      ],
+      [
+        "extract_reference_angle_and_size_spring",
+        "k_l > 0"
+      ],
+      [
+        "extract_reference_angle_and_size_spring",
+        "K_a == 4*k_l*a_f**2"
+      ],
+      [
+        "extract_reference_angle_and_size_spring",
+        "k_l >= (0)"
+      ],
+      [
+        "solve_static_spring_balance",
+        "k_l > 0"
+      ],
+      [
+        "solve_static_spring_balance",
+        "K_a == 4*k_l*a_f**2"
+      ],
+      [
+        "solve_static_spring_balance",
+        "tau_a == -K_a*delta_loaded"
+      ],
+      [
+        "solve_static_spring_balance",
+        "tau_a - tau_s == 0"
+      ],
+      [
+        "solve_static_spring_balance",
+        "2*U_a_2 == K_a*delta_loaded**2"
+      ],
+      [
+        "solve_static_spring_balance",
+        "Pi_eq == U_a_2 + U_s"
+      ],
+      [
+        "solve_static_spring_balance",
+        "k_l >= (0)"
+      ],
+      [
+        "solve_static_spring_balance",
+        "F_loaded0 >= (0)"
+      ],
+      [
+        "solve_static_spring_balance",
+        "F_loaded1 >= (0)"
+      ],
+      [
+        "solve_static_spring_balance",
+        "F_loaded2 >= (0)"
+      ],
+      [
+        "solve_static_spring_balance",
+        "F_loaded3 >= (0)"
+      ],
+      [
+        "solve_static_spring_balance",
+        "tau_a >= (0)"
+      ],
+      [
+        "solve_static_spring_balance",
+        "U_strip0 >= (0)"
+      ],
+      [
+        "solve_static_spring_balance",
+        "U_strip1 >= (0)"
+      ],
+      [
+        "solve_static_spring_balance",
+        "U_strip2 >= (0)"
+      ],
+      [
+        "solve_static_spring_balance",
+        "U_strip3 >= (0)"
+      ],
+      [
+        "solve_static_spring_balance",
+        "U_a_2 >= (0)"
+      ]
+    ],
+    "independent_residuals": {
+      "equilibrium": 0.001815835758376246,
+      "force_law": 1.446850018225148e-16,
+      "spring_energy": 0.0
+    },
+    "removal_relative_error": 1.3223300369408446e-16,
+    "all_checks_pass": false
+  },
+  {
+    "case": "lce_return",
+    "control": "balance_error",
+    "methods": {
+      "kg": true,
+      "typed": true,
+      "composition": false,
+      "kg_contracts": false
+    },
+    "checks": {
+      "dimensions": true,
+      "parent_laws": true,
+      "domains": false,
+      "physical_balance": false,
+      "parent_recovery": false,
+      "target_behavior": false
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 175,
+    "unit_errors": [],
+    "retention_errors": [],
+    "screen_contract_failures": [
+      [
+        "solve_static_spring_balance",
+        "theta_loaded <= theta_free"
+      ],
+      [
+        "solve_static_spring_balance",
+        "theta_loaded == theta_free + delta_loaded"
+      ],
+      [
+        "solve_static_spring_balance",
+        "(K_a + k_s)*theta_loaded == K_a*theta_free"
+      ],
+      [
+        "solve_static_spring_balance",
+        "K_a*(theta_free - theta_loaded) == k_s*theta_loaded"
+      ],
+      [
+        "solve_static_spring_balance",
+        "tau_s == k_s*theta_loaded"
+      ],
+      [
+        "solve_static_spring_balance",
+        "2*U_s == k_s*theta_loaded**2"
+      ]
+    ],
+    "evaluation_contract_failures": [
+      [
+        "solve_static_spring_balance",
+        "theta_loaded <= theta_free"
+      ],
+      [
+        "solve_static_spring_balance",
+        "theta_loaded == theta_free + delta_loaded"
+      ],
+      [
+        "solve_static_spring_balance",
+        "(K_a + k_s)*theta_loaded == K_a*theta_free"
+      ],
+      [
+        "solve_static_spring_balance",
+        "K_a*(theta_free - theta_loaded) == k_s*theta_loaded"
+      ],
+      [
+        "solve_static_spring_balance",
+        "tau_s == k_s*theta_loaded"
+      ],
+      [
+        "solve_static_spring_balance",
+        "2*U_s == k_s*theta_loaded**2"
+      ]
+    ],
+    "independent_residuals": {
+      "equilibrium": 0.010000000000000198,
+      "force_law": 0.009990920821208315,
+      "spring_energy": 0.020100000000000166
+    },
+    "removal_relative_error": 0.009999999999999964,
+    "all_checks_pass": false
+  },
+  {
+    "case": "lce_return",
+    "control": "removal_error",
+    "methods": {
+      "kg": true,
+      "typed": true,
+      "composition": false,
+      "kg_contracts": false
+    },
+    "checks": {
+      "dimensions": true,
+      "parent_laws": true,
+      "domains": false,
+      "physical_balance": true,
+      "parent_recovery": false,
+      "target_behavior": true
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 175,
+    "unit_errors": [],
+    "retention_errors": [],
+    "screen_contract_failures": [
+      [
+        "extract_reference_angle_and_size_spring",
+        "k_s*theta_cap == rho_s*K_star*delta_star"
+      ],
+      [
+        "solve_static_spring_balance",
+        "k_s*theta_cap == rho_s*K_star*delta_star"
+      ]
+    ],
+    "evaluation_contract_failures": [
+      [
+        "extract_reference_angle_and_size_spring",
+        "k_s*theta_cap == rho_s*K_star*delta_star"
+      ],
+      [
+        "solve_static_spring_balance",
+        "k_s*theta_cap == rho_s*K_star*delta_star"
+      ]
+    ],
+    "independent_residuals": {
+      "equilibrium": 1.6241025457280664e-16,
+      "force_law": 1.6220361825940308e-16,
+      "spring_energy": 0.0
+    },
+    "removal_relative_error": 0.00018171556208375553,
+    "all_checks_pass": false
+  },
+  {
+    "case": "lce_return",
+    "control": "binding_error",
+    "methods": {
+      "kg": true,
+      "typed": true,
+      "composition": true,
+      "kg_contracts": true
+    },
+    "checks": {
+      "dimensions": true,
+      "parent_laws": true,
+      "domains": true,
+      "physical_balance": false,
+      "parent_recovery": true,
+      "target_behavior": false
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 175,
+    "unit_errors": [],
+    "retention_errors": [],
+    "screen_contract_failures": [],
+    "evaluation_contract_failures": [],
+    "independent_residuals": {
+      "equilibrium": 0.0009087429431538706,
+      "force_law": 0.0009079178791881954,
+      "spring_energy": 0.001818311700044204
+    },
+    "removal_relative_error": 0.0,
+    "all_checks_pass": false
+  },
+  {
+    "case": "lce_return",
+    "control": "feature_off",
+    "methods": {
+      "kg": true,
+      "typed": true,
+      "composition": true,
+      "kg_contracts": true
+    },
+    "checks": {
+      "dimensions": true,
+      "parent_laws": true,
+      "domains": true,
+      "physical_balance": true,
+      "parent_recovery": true,
+      "target_behavior": false
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 175,
+    "unit_errors": [],
+    "retention_errors": [],
+    "screen_contract_failures": [],
+    "evaluation_contract_failures": [],
+    "independent_residuals": {
+      "equilibrium": 1.3103469680179326e-16,
+      "force_law": 1.3132442949942348e-16,
+      "spring_energy": 0.0
+    },
+    "removal_relative_error": 1.3223300369408446e-16,
+    "all_checks_pass": false
+  },
+  {
+    "case": "pnipam_lce",
+    "control": "original",
+    "methods": {
+      "kg": true,
+      "typed": true,
+      "composition": true,
+      "kg_contracts": true
+    },
+    "checks": {
+      "dimensions": true,
+      "parent_laws": true,
+      "domains": true,
+      "physical_balance": true,
+      "parent_recovery": true,
+      "target_behavior": true
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 211,
+    "unit_errors": [],
+    "retention_errors": [],
+    "screen_contract_failures": [],
+    "evaluation_contract_failures": [],
+    "independent_residuals": {
+      "donor_strain": 0.0,
+      "section_solution": 6.107613389405248e-16,
+      "angle_from_section": 3.106492812807845e-16
+    },
+    "removal_relative_error": 0.0,
+    "all_checks_pass": true
+  },
+  {
+    "case": "pnipam_lce",
+    "control": "equivalent_rewrite",
+    "methods": {
+      "kg": true,
+      "typed": true,
+      "composition": true,
+      "kg_contracts": true
+    },
+    "checks": {
+      "dimensions": true,
+      "parent_laws": true,
+      "domains": true,
+      "physical_balance": true,
+      "parent_recovery": true,
+      "target_behavior": true
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 211,
+    "unit_errors": [],
+    "retention_errors": [],
+    "screen_contract_failures": [],
+    "evaluation_contract_failures": [],
+    "independent_residuals": {
+      "donor_strain": 0.0,
+      "section_solution": 6.107613389405248e-16,
+      "angle_from_section": 3.106492812807845e-16
+    },
+    "removal_relative_error": 0.0,
+    "all_checks_pass": true
+  },
+  {
+    "case": "pnipam_lce",
+    "control": "unit_error",
+    "methods": {
+      "kg": true,
+      "typed": false,
+      "composition": false,
+      "kg_contracts": false
+    },
+    "checks": {
+      "dimensions": false,
+      "parent_laws": true,
+      "domains": false,
+      "physical_balance": true,
+      "parent_recovery": false,
+      "target_behavior": false
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 211,
+    "unit_errors": [
+      "enter_donor_material_block/ctx_delta_T"
+    ],
+    "retention_errors": [],
+    "screen_contract_failures": [
+      [
+        "enter_donor_material_block",
+        "ctx_delta_T == ctx_T - T_ref"
+      ],
+      [
+        "equilibrated_order",
+        "ctx_delta_T == ctx_T - T_ref"
+      ],
+      [
+        "longitudinal_anisotropy",
+        "ctx_delta_T == ctx_T - T_ref"
+      ],
+      [
+        "reference_free_span",
+        "ctx_delta_T == ctx_T - T_ref"
+      ],
+      [
+        "return_bilayer_free_strains",
+        "delta_T == T - T_ref"
+      ],
+      [
+        "local_elastic_polynomials",
+        "delta_T == T - T_ref"
+      ],
+      [
+        "integrate_rectangular_section",
+        "delta_T == T - T_ref"
+      ],
+      [
+        "solve_unloaded_section",
+        "delta_T == T - T_ref"
+      ],
+      [
+        "identify_timoshenko_kernel",
+        "delta_T == T - T_ref"
+      ],
+      [
+        "clamped_beam_kinematics",
+        "delta_T == T - T_ref"
+      ]
+    ],
+    "evaluation_contract_failures": [
+      [
+        "enter_donor_material_block",
+        "ctx_delta_T == ctx_T - T_ref"
+      ],
+      [
+        "equilibrated_order",
+        "ctx_delta_T == ctx_T - T_ref"
+      ],
+      [
+        "longitudinal_anisotropy",
+        "ctx_delta_T == ctx_T - T_ref"
+      ],
+      [
+        "reference_free_span",
+        "ctx_delta_T == ctx_T - T_ref"
+      ],
+      [
+        "return_bilayer_free_strains",
+        "delta_T == T - T_ref"
+      ],
+      [
+        "local_elastic_polynomials",
+        "delta_T == T - T_ref"
+      ],
+      [
+        "integrate_rectangular_section",
+        "delta_T == T - T_ref"
+      ],
+      [
+        "solve_unloaded_section",
+        "delta_T == T - T_ref"
+      ],
+      [
+        "identify_timoshenko_kernel",
+        "delta_T == T - T_ref"
+      ],
+      [
+        "clamped_beam_kinematics",
+        "delta_T == T - T_ref"
+      ]
+    ],
+    "independent_residuals": {
+      "donor_strain": 0.0,
+      "section_solution": 6.852560275707265e-16,
+      "angle_from_section": 3.9210664419406503e-16
+    },
+    "removal_relative_error": 0.99996,
+    "all_checks_pass": false
+  },
+  {
+    "case": "pnipam_lce",
+    "control": "parent_law_change",
+    "methods": {
+      "kg": true,
+      "typed": true,
+      "composition": false,
+      "kg_contracts": false
+    },
+    "checks": {
+      "dimensions": true,
+      "parent_laws": false,
+      "domains": false,
+      "physical_balance": true,
+      "parent_recovery": false,
+      "target_behavior": true
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 211,
+    "unit_errors": [],
+    "retention_errors": [
+      "condition_reference_and_geometry/delta_T"
+    ],
+    "screen_contract_failures": [
+      [
+        "condition_reference_and_geometry",
+        "delta_T == T - T_ref"
+      ],
+      [
+        "condition_reference_and_geometry",
+        "delta_T <= (19)"
+      ],
+      [
+        "enter_donor_material_block",
+        "ctx_delta_T <= 19"
+      ],
+      [
+        "enter_donor_material_block",
+        "ctx_delta_T == ctx_T - T_ref"
+      ],
+      [
+        "equilibrated_order",
+        "ctx_delta_T <= 19"
+      ],
+      [
+        "equilibrated_order",
+        "ctx_delta_T == ctx_T - T_ref"
+      ],
+      [
+        "longitudinal_anisotropy",
+        "ctx_delta_T <= 19"
+      ],
+      [
+        "longitudinal_anisotropy",
+        "ctx_delta_T == ctx_T - T_ref"
+      ],
+      [
+        "reference_free_span",
+        "ctx_delta_T <= 19"
+      ],
+      [
+        "reference_free_span",
+        "ctx_delta_T == ctx_T - T_ref"
+      ],
+      [
+        "return_bilayer_free_strains",
+        "delta_T == T - T_ref"
+      ],
+      [
+        "return_bilayer_free_strains",
+        "delta_T <= (19)"
+      ],
+      [
+        "local_elastic_polynomials",
+        "delta_T == T - T_ref"
+      ],
+      [
+        "local_elastic_polynomials",
+        "delta_T <= (19)"
+      ],
+      [
+        "integrate_rectangular_section",
+        "delta_T == T - T_ref"
+      ],
+      [
+        "integrate_rectangular_section",
+        "delta_T <= (19)"
+      ],
+      [
+        "solve_unloaded_section",
+        "delta_T == T - T_ref"
+      ],
+      [
+        "solve_unloaded_section",
+        "delta_T <= (19)"
+      ],
+      [
+        "identify_timoshenko_kernel",
+        "delta_T == T - T_ref"
+      ],
+      [
+        "identify_timoshenko_kernel",
+        "delta_T <= (19)"
+      ],
+      [
+        "clamped_beam_kinematics",
+        "delta_T == T - T_ref"
+      ],
+      [
+        "clamped_beam_kinematics",
+        "delta_T <= (19)"
+      ]
+    ],
+    "evaluation_contract_failures": [
+      [
+        "condition_reference_and_geometry",
+        "delta_T == T - T_ref"
+      ],
+      [
+        "condition_reference_and_geometry",
+        "delta_T <= (19)"
+      ],
+      [
+        "enter_donor_material_block",
+        "ctx_delta_T <= 19"
+      ],
+      [
+        "enter_donor_material_block",
+        "ctx_delta_T == ctx_T - T_ref"
+      ],
+      [
+        "equilibrated_order",
+        "ctx_delta_T <= 19"
+      ],
+      [
+        "equilibrated_order",
+        "ctx_delta_T == ctx_T - T_ref"
+      ],
+      [
+        "longitudinal_anisotropy",
+        "ctx_delta_T <= 19"
+      ],
+      [
+        "longitudinal_anisotropy",
+        "ctx_delta_T == ctx_T - T_ref"
+      ],
+      [
+        "reference_free_span",
+        "ctx_delta_T <= 19"
+      ],
+      [
+        "reference_free_span",
+        "ctx_delta_T == ctx_T - T_ref"
+      ],
+      [
+        "return_bilayer_free_strains",
+        "delta_T == T - T_ref"
+      ],
+      [
+        "return_bilayer_free_strains",
+        "delta_T <= (19)"
+      ],
+      [
+        "local_elastic_polynomials",
+        "delta_T == T - T_ref"
+      ],
+      [
+        "local_elastic_polynomials",
+        "delta_T <= (19)"
+      ],
+      [
+        "integrate_rectangular_section",
+        "delta_T == T - T_ref"
+      ],
+      [
+        "integrate_rectangular_section",
+        "delta_T <= (19)"
+      ],
+      [
+        "solve_unloaded_section",
+        "delta_T == T - T_ref"
+      ],
+      [
+        "solve_unloaded_section",
+        "delta_T <= (19)"
+      ],
+      [
+        "identify_timoshenko_kernel",
+        "delta_T == T - T_ref"
+      ],
+      [
+        "identify_timoshenko_kernel",
+        "delta_T <= (19)"
+      ],
+      [
+        "clamped_beam_kinematics",
+        "delta_T == T - T_ref"
+      ],
+      [
+        "clamped_beam_kinematics",
+        "delta_T <= (19)"
+      ]
+    ],
+    "independent_residuals": {
+      "donor_strain": 0.0,
+      "section_solution": 8.05988907935109e-16,
+      "angle_from_section": 4.61190552483621e-16
+    },
+    "removal_relative_error": 0.010000000000000038,
+    "all_checks_pass": false
+  },
+  {
+    "case": "pnipam_lce",
+    "control": "constitutive_sign",
+    "methods": {
+      "kg": true,
+      "typed": true,
+      "composition": false,
+      "kg_contracts": false
+    },
+    "checks": {
+      "dimensions": true,
+      "parent_laws": true,
+      "domains": false,
+      "physical_balance": false,
+      "parent_recovery": false,
+      "target_behavior": true
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 211,
+    "unit_errors": [],
+    "retention_errors": [],
+    "screen_contract_failures": [
+      [
+        "return_bilayer_free_strains",
+        "eps_l == (1-s)*a_l*delta_T+s*(sqrt((1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T-T_NI))))/(1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T_ref-T_NI)))))-1)"
+      ],
+      [
+        "return_bilayer_free_strains",
+        "eps_l <= (0)"
+      ],
+      [
+        "local_elastic_polynomials",
+        "eps_l == (1-s)*a_l*delta_T+s*(sqrt((1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T-T_NI))))/(1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T_ref-T_NI)))))-1)"
+      ],
+      [
+        "local_elastic_polynomials",
+        "eps_l <= (0)"
+      ],
+      [
+        "local_elastic_polynomials",
+        "sigma_shift_l >= (0)"
+      ],
+      [
+        "integrate_rectangular_section",
+        "eps_l == (1-s)*a_l*delta_T+s*(sqrt((1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T-T_NI))))/(1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T_ref-T_NI)))))-1)"
+      ],
+      [
+        "integrate_rectangular_section",
+        "eps_l <= (0)"
+      ],
+      [
+        "solve_unloaded_section",
+        "eps_l == (1-s)*a_l*delta_T+s*(sqrt((1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T-T_NI))))/(1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T_ref-T_NI)))))-1)"
+      ],
+      [
+        "solve_unloaded_section",
+        "eps_l <= (0)"
+      ],
+      [
+        "identify_timoshenko_kernel",
+        "eps_l == (1-s)*a_l*delta_T+s*(sqrt((1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T-T_NI))))/(1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T_ref-T_NI)))))-1)"
+      ],
+      [
+        "identify_timoshenko_kernel",
+        "eps_l <= (0)"
+      ],
+      [
+        "clamped_beam_kinematics",
+        "eps_l == (1-s)*a_l*delta_T+s*(sqrt((1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T-T_NI))))/(1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T_ref-T_NI)))))-1)"
+      ],
+      [
+        "clamped_beam_kinematics",
+        "eps_l <= (0)"
+      ]
+    ],
+    "evaluation_contract_failures": [
+      [
+        "return_bilayer_free_strains",
+        "eps_l == (1-s)*a_l*delta_T+s*(sqrt((1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T-T_NI))))/(1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T_ref-T_NI)))))-1)"
+      ],
+      [
+        "return_bilayer_free_strains",
+        "eps_l <= (0)"
+      ],
+      [
+        "local_elastic_polynomials",
+        "eps_l == (1-s)*a_l*delta_T+s*(sqrt((1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T-T_NI))))/(1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T_ref-T_NI)))))-1)"
+      ],
+      [
+        "local_elastic_polynomials",
+        "eps_l <= (0)"
+      ],
+      [
+        "local_elastic_polynomials",
+        "sigma_shift_l >= (0)"
+      ],
+      [
+        "integrate_rectangular_section",
+        "eps_l == (1-s)*a_l*delta_T+s*(sqrt((1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T-T_NI))))/(1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T_ref-T_NI)))))-1)"
+      ],
+      [
+        "integrate_rectangular_section",
+        "eps_l <= (0)"
+      ],
+      [
+        "solve_unloaded_section",
+        "eps_l == (1-s)*a_l*delta_T+s*(sqrt((1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T-T_NI))))/(1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T_ref-T_NI)))))-1)"
+      ],
+      [
+        "solve_unloaded_section",
+        "eps_l <= (0)"
+      ],
+      [
+        "identify_timoshenko_kernel",
+        "eps_l == (1-s)*a_l*delta_T+s*(sqrt((1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T-T_NI))))/(1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T_ref-T_NI)))))-1)"
+      ],
+      [
+        "identify_timoshenko_kernel",
+        "eps_l <= (0)"
+      ],
+      [
+        "clamped_beam_kinematics",
+        "eps_l == (1-s)*a_l*delta_T+s*(sqrt((1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T-T_NI))))/(1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T_ref-T_NI)))))-1)"
+      ],
+      [
+        "clamped_beam_kinematics",
+        "eps_l <= (0)"
+      ]
+    ],
+    "independent_residuals": {
+      "donor_strain": 2.0,
+      "section_solution": 5.684900771202926e-16,
+      "angle_from_section": 2.8914900569676337e-16
+    },
+    "removal_relative_error": 2.9230769230769234,
+    "all_checks_pass": false
+  },
+  {
+    "case": "pnipam_lce",
+    "control": "balance_error",
+    "methods": {
+      "kg": true,
+      "typed": true,
+      "composition": false,
+      "kg_contracts": false
+    },
+    "checks": {
+      "dimensions": true,
+      "parent_laws": false,
+      "domains": false,
+      "physical_balance": false,
+      "parent_recovery": true,
+      "target_behavior": true
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 211,
+    "unit_errors": [],
+    "retention_errors": [
+      "solve_unloaded_section/kappa"
+    ],
+    "screen_contract_failures": [
+      [
+        "solve_unloaded_section",
+        "Delta_s*kappa == B_s*N_star - A_s*M_star"
+      ],
+      [
+        "solve_unloaded_section",
+        "N_force == A_s*eps_axis - B_s*kappa - N_star"
+      ],
+      [
+        "solve_unloaded_section",
+        "M_moment == B_s*eps_axis - D_s*kappa - M_star"
+      ],
+      [
+        "identify_timoshenko_kernel",
+        "2*(E_l*h_l + E_h*h_h)*eps_axis - (E_h*h_h**2 - E_l*h_l**2)*kappa == 2*(E_l*h_l*eps_l + E_h*h_h*eps_h)"
+      ],
+      [
+        "identify_timoshenko_kernel",
+        "3*(E_h*h_h**2 - E_l*h_l**2)*eps_axis - 2*(E_h*h_h**3 + E_l*h_l**3)*kappa == 3*(E_h*h_h**2*eps_h - E_l*h_l**2*eps_l)"
+      ],
+      [
+        "identify_timoshenko_kernel",
+        "d_total*kappa == F_timo*delta_eps"
+      ],
+      [
+        "clamped_beam_kinematics",
+        "2*(E_l*h_l + E_h*h_h)*eps_axis - (E_h*h_h**2 - E_l*h_l**2)*kappa == 2*(E_l*h_l*eps_l + E_h*h_h*eps_h)"
+      ],
+      [
+        "clamped_beam_kinematics",
+        "3*(E_h*h_h**2 - E_l*h_l**2)*eps_axis - 2*(E_h*h_h**3 + E_l*h_l**3)*kappa == 3*(E_h*h_h**2*eps_h - E_l*h_l**2*eps_l)"
+      ],
+      [
+        "clamped_beam_kinematics",
+        "d_total*kappa == F_timo*delta_eps"
+      ],
+      [
+        "clamped_beam_kinematics",
+        "2*w_quad == kappa"
+      ]
+    ],
+    "evaluation_contract_failures": [
+      [
+        "solve_unloaded_section",
+        "Delta_s*kappa == B_s*N_star - A_s*M_star"
+      ],
+      [
+        "solve_unloaded_section",
+        "N_force == A_s*eps_axis - B_s*kappa - N_star"
+      ],
+      [
+        "solve_unloaded_section",
+        "M_moment == B_s*eps_axis - D_s*kappa - M_star"
+      ],
+      [
+        "identify_timoshenko_kernel",
+        "2*(E_l*h_l + E_h*h_h)*eps_axis - (E_h*h_h**2 - E_l*h_l**2)*kappa == 2*(E_l*h_l*eps_l + E_h*h_h*eps_h)"
+      ],
+      [
+        "identify_timoshenko_kernel",
+        "3*(E_h*h_h**2 - E_l*h_l**2)*eps_axis - 2*(E_h*h_h**3 + E_l*h_l**3)*kappa == 3*(E_h*h_h**2*eps_h - E_l*h_l**2*eps_l)"
+      ],
+      [
+        "identify_timoshenko_kernel",
+        "d_total*kappa == F_timo*delta_eps"
+      ],
+      [
+        "clamped_beam_kinematics",
+        "2*(E_l*h_l + E_h*h_h)*eps_axis - (E_h*h_h**2 - E_l*h_l**2)*kappa == 2*(E_l*h_l*eps_l + E_h*h_h*eps_h)"
+      ],
+      [
+        "clamped_beam_kinematics",
+        "3*(E_h*h_h**2 - E_l*h_l**2)*eps_axis - 2*(E_h*h_h**3 + E_l*h_l**3)*kappa == 3*(E_h*h_h**2*eps_h - E_l*h_l**2*eps_l)"
+      ],
+      [
+        "clamped_beam_kinematics",
+        "d_total*kappa == F_timo*delta_eps"
+      ],
+      [
+        "clamped_beam_kinematics",
+        "2*w_quad == kappa"
+      ]
+    ],
+    "independent_residuals": {
+      "donor_strain": 0.0,
+      "section_solution": 0.009999999999999346,
+      "angle_from_section": 3.106492812807845e-16
+    },
+    "removal_relative_error": 0.0,
+    "all_checks_pass": false
+  },
+  {
+    "case": "pnipam_lce",
+    "control": "removal_error",
+    "methods": {
+      "kg": true,
+      "typed": true,
+      "composition": false,
+      "kg_contracts": false
+    },
+    "checks": {
+      "dimensions": true,
+      "parent_laws": true,
+      "domains": false,
+      "physical_balance": false,
+      "parent_recovery": false,
+      "target_behavior": true
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 211,
+    "unit_errors": [],
+    "retention_errors": [],
+    "screen_contract_failures": [
+      [
+        "return_bilayer_free_strains",
+        "eps_l == (1-s)*a_l*delta_T+s*(sqrt((1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T-T_NI))))/(1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T_ref-T_NI)))))-1)"
+      ],
+      [
+        "return_bilayer_free_strains",
+        "eps_l <= (0)"
+      ],
+      [
+        "local_elastic_polynomials",
+        "eps_l == (1-s)*a_l*delta_T+s*(sqrt((1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T-T_NI))))/(1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T_ref-T_NI)))))-1)"
+      ],
+      [
+        "local_elastic_polynomials",
+        "eps_l <= (0)"
+      ],
+      [
+        "local_elastic_polynomials",
+        "sigma_shift_l >= (0)"
+      ],
+      [
+        "integrate_rectangular_section",
+        "eps_l == (1-s)*a_l*delta_T+s*(sqrt((1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T-T_NI))))/(1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T_ref-T_NI)))))-1)"
+      ],
+      [
+        "integrate_rectangular_section",
+        "eps_l <= (0)"
+      ],
+      [
+        "solve_unloaded_section",
+        "eps_l == (1-s)*a_l*delta_T+s*(sqrt((1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T-T_NI))))/(1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T_ref-T_NI)))))-1)"
+      ],
+      [
+        "solve_unloaded_section",
+        "eps_l <= (0)"
+      ],
+      [
+        "identify_timoshenko_kernel",
+        "eps_l == (1-s)*a_l*delta_T+s*(sqrt((1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T-T_NI))))/(1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T_ref-T_NI)))))-1)"
+      ],
+      [
+        "identify_timoshenko_kernel",
+        "eps_l <= (0)"
+      ],
+      [
+        "clamped_beam_kinematics",
+        "eps_l == (1-s)*a_l*delta_T+s*(sqrt((1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T-T_NI))))/(1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T_ref-T_NI)))))-1)"
+      ],
+      [
+        "clamped_beam_kinematics",
+        "eps_l <= (0)"
+      ]
+    ],
+    "evaluation_contract_failures": [
+      [
+        "return_bilayer_free_strains",
+        "eps_l == (1-s)*a_l*delta_T+s*(sqrt((1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T-T_NI))))/(1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T_ref-T_NI)))))-1)"
+      ],
+      [
+        "return_bilayer_free_strains",
+        "eps_l <= (0)"
+      ],
+      [
+        "local_elastic_polynomials",
+        "eps_l == (1-s)*a_l*delta_T+s*(sqrt((1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T-T_NI))))/(1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T_ref-T_NI)))))-1)"
+      ],
+      [
+        "local_elastic_polynomials",
+        "eps_l <= (0)"
+      ],
+      [
+        "local_elastic_polynomials",
+        "sigma_shift_l >= (0)"
+      ],
+      [
+        "integrate_rectangular_section",
+        "eps_l == (1-s)*a_l*delta_T+s*(sqrt((1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T-T_NI))))/(1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T_ref-T_NI)))))-1)"
+      ],
+      [
+        "integrate_rectangular_section",
+        "eps_l <= (0)"
+      ],
+      [
+        "solve_unloaded_section",
+        "eps_l == (1-s)*a_l*delta_T+s*(sqrt((1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T-T_NI))))/(1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T_ref-T_NI)))))-1)"
+      ],
+      [
+        "solve_unloaded_section",
+        "eps_l <= (0)"
+      ],
+      [
+        "identify_timoshenko_kernel",
+        "eps_l == (1-s)*a_l*delta_T+s*(sqrt((1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T-T_NI))))/(1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T_ref-T_NI)))))-1)"
+      ],
+      [
+        "identify_timoshenko_kernel",
+        "eps_l <= (0)"
+      ],
+      [
+        "clamped_beam_kinematics",
+        "eps_l == (1-s)*a_l*delta_T+s*(sqrt((1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T-T_NI))))/(1+2*chi*Q_A*exp(-c_Q*exp(k_Q*(T_ref-T_NI)))))-1)"
+      ],
+      [
+        "clamped_beam_kinematics",
+        "eps_l <= (0)"
+      ]
+    ],
+    "independent_residuals": {
+      "donor_strain": 8.734125100736696,
+      "section_solution": 6.147315750083024e-16,
+      "angle_from_section": 3.517522287416281e-16
+    },
+    "removal_relative_error": 0.14449942260327128,
+    "all_checks_pass": false
+  },
+  {
+    "case": "pnipam_lce",
+    "control": "binding_error",
+    "methods": {
+      "kg": true,
+      "typed": true,
+      "composition": false,
+      "kg_contracts": false
+    },
+    "checks": {
+      "dimensions": true,
+      "parent_laws": true,
+      "domains": false,
+      "physical_balance": true,
+      "parent_recovery": false,
+      "target_behavior": false
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 211,
+    "unit_errors": [],
+    "retention_errors": [],
+    "screen_contract_failures": [
+      [
+        "enter_donor_material_block",
+        "ctx_delta_T == ctx_T - T_ref"
+      ],
+      [
+        "equilibrated_order",
+        "ctx_delta_T == ctx_T - T_ref"
+      ],
+      [
+        "longitudinal_anisotropy",
+        "ctx_delta_T == ctx_T - T_ref"
+      ],
+      [
+        "reference_free_span",
+        "ctx_delta_T == ctx_T - T_ref"
+      ],
+      [
+        "return_bilayer_free_strains",
+        "delta_T == T - T_ref"
+      ],
+      [
+        "local_elastic_polynomials",
+        "delta_T == T - T_ref"
+      ],
+      [
+        "integrate_rectangular_section",
+        "delta_T == T - T_ref"
+      ],
+      [
+        "solve_unloaded_section",
+        "delta_T == T - T_ref"
+      ],
+      [
+        "identify_timoshenko_kernel",
+        "delta_T == T - T_ref"
+      ],
+      [
+        "clamped_beam_kinematics",
+        "delta_T == T - T_ref"
+      ]
+    ],
+    "evaluation_contract_failures": [
+      [
+        "enter_donor_material_block",
+        "ctx_delta_T == ctx_T - T_ref"
+      ],
+      [
+        "equilibrated_order",
+        "ctx_delta_T == ctx_T - T_ref"
+      ],
+      [
+        "longitudinal_anisotropy",
+        "ctx_delta_T == ctx_T - T_ref"
+      ],
+      [
+        "reference_free_span",
+        "ctx_delta_T == ctx_T - T_ref"
+      ],
+      [
+        "return_bilayer_free_strains",
+        "delta_T == T - T_ref"
+      ],
+      [
+        "local_elastic_polynomials",
+        "delta_T == T - T_ref"
+      ],
+      [
+        "integrate_rectangular_section",
+        "delta_T == T - T_ref"
+      ],
+      [
+        "solve_unloaded_section",
+        "delta_T == T - T_ref"
+      ],
+      [
+        "identify_timoshenko_kernel",
+        "delta_T == T - T_ref"
+      ],
+      [
+        "clamped_beam_kinematics",
+        "delta_T == T - T_ref"
+      ]
+    ],
+    "independent_residuals": {
+      "donor_strain": 0.0,
+      "section_solution": 6.844913575740622e-16,
+      "angle_from_section": 3.916690965122578e-16
+    },
+    "removal_relative_error": 1.0,
+    "all_checks_pass": false
+  },
+  {
+    "case": "pnipam_lce",
+    "control": "feature_off",
+    "methods": {
+      "kg": true,
+      "typed": true,
+      "composition": true,
+      "kg_contracts": true
+    },
+    "checks": {
+      "dimensions": true,
+      "parent_laws": true,
+      "domains": true,
+      "physical_balance": true,
+      "parent_recovery": true,
+      "target_behavior": false
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 211,
+    "unit_errors": [],
+    "retention_errors": [],
+    "screen_contract_failures": [],
+    "evaluation_contract_failures": [],
+    "independent_residuals": {
+      "donor_strain": 0.0,
+      "section_solution": 7.247607181667771e-16,
+      "angle_from_section": 4.1471140947348236e-16
+    },
+    "removal_relative_error": 0.0,
+    "all_checks_pass": false
+  },
+  {
+    "case": "suture_kelvin_voigt",
+    "control": "original",
+    "methods": {
+      "kg": true,
+      "typed": true,
+      "composition": true,
+      "kg_contracts": true
+    },
+    "checks": {
+      "dimensions": true,
+      "parent_laws": true,
+      "domains": true,
+      "physical_balance": true,
+      "parent_recovery": true,
+      "target_behavior": true
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 304,
+    "unit_errors": [],
+    "retention_errors": [],
+    "screen_contract_failures": [],
+    "evaluation_contract_failures": [],
+    "independent_residuals": {
+      "cycle_work": 1.437436184741178e-16,
+      "added_work": 1.2941710129652987e-15,
+      "force_balance": 0.0
+    },
+    "removal_relative_error": 0.0,
+    "all_checks_pass": true
+  },
+  {
+    "case": "suture_kelvin_voigt",
+    "control": "equivalent_rewrite",
+    "methods": {
+      "kg": true,
+      "typed": true,
+      "composition": true,
+      "kg_contracts": true
+    },
+    "checks": {
+      "dimensions": true,
+      "parent_laws": true,
+      "domains": true,
+      "physical_balance": true,
+      "parent_recovery": true,
+      "target_behavior": true
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 304,
+    "unit_errors": [],
+    "retention_errors": [],
+    "screen_contract_failures": [],
+    "evaluation_contract_failures": [],
+    "independent_residuals": {
+      "cycle_work": 1.437436184741178e-16,
+      "added_work": 1.2941710129652987e-15,
+      "force_balance": 0.0
+    },
+    "removal_relative_error": 0.0,
+    "all_checks_pass": true
+  },
+  {
+    "case": "suture_kelvin_voigt",
+    "control": "unit_error",
+    "methods": {
+      "kg": true,
+      "typed": false,
+      "composition": false,
+      "kg_contracts": false
+    },
+    "checks": {
+      "dimensions": false,
+      "parent_laws": true,
+      "domains": false,
+      "physical_balance": false,
+      "parent_recovery": true,
+      "target_behavior": true
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 304,
+    "unit_errors": [
+      "report_parallel_axial_cycle_response/W_tot"
+    ],
+    "retention_errors": [],
+    "screen_contract_failures": [
+      [
+        "report_parallel_axial_cycle_response",
+        "W_tot == W_s+W_a"
+      ],
+      [
+        "report_parallel_axial_cycle_response",
+        "W_added == W_tot-W_s"
+      ]
+    ],
+    "evaluation_contract_failures": [
+      [
+        "report_parallel_axial_cycle_response",
+        "W_tot == W_s+W_a"
+      ],
+      [
+        "report_parallel_axial_cycle_response",
+        "W_added == W_tot-W_s"
+      ]
+    ],
+    "independent_residuals": {
+      "cycle_work": 0.0004341642552287553,
+      "added_work": 1.2941710129652987e-15,
+      "force_balance": 0.0
+    },
+    "removal_relative_error": 0.0,
+    "all_checks_pass": false
+  },
+  {
+    "case": "suture_kelvin_voigt",
+    "control": "parent_law_change",
+    "methods": {
+      "kg": true,
+      "typed": true,
+      "composition": false,
+      "kg_contracts": false
+    },
+    "checks": {
+      "dimensions": true,
+      "parent_laws": false,
+      "domains": false,
+      "physical_balance": true,
+      "parent_recovery": true,
+      "target_behavior": true
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 304,
+    "unit_errors": [],
+    "retention_errors": [
+      "prepare_geometry_and_phases/G_0"
+    ],
+    "screen_contract_failures": [
+      [
+        "prepare_geometry_and_phases",
+        "2*(1+nu_s)*G_0 == E_s"
+      ],
+      [
+        "resolve_minor_tensile_constituents",
+        "2*(1+nu_s)*G_0 == E_s"
+      ],
+      [
+        "homogenize_minor_tension_and_form_beam_section",
+        "2*(1+nu_s)*G_0 == E_s"
+      ],
+      [
+        "assemble_minor_beam_constitution",
+        "2*(1+nu_s)*G_0 == E_s"
+      ],
+      [
+        "solve_minor_beam_and_sample_midpoint",
+        "2*(1+nu_s)*G_0 == E_s"
+      ],
+      [
+        "close_minor_seam_beam_feedback",
+        "2*(1+nu_s)*G_0 == E_s"
+      ],
+      [
+        "homogenize_minor_effective_interface",
+        "2*(1+nu_s)*G_0 == E_s"
+      ],
+      [
+        "transfer_major_tension_to_minor_modes",
+        "2*(1+nu_s)*G_0 == E_s"
+      ],
+      [
+        "assemble_major_tensile_work",
+        "2*(1+nu_s)*G_0 == E_s"
+      ],
+      [
+        "form_joint_tensile_readout",
+        "2*(1+nu_s)*G_0 == E_s"
+      ]
+    ],
+    "evaluation_contract_failures": [
+      [
+        "prepare_geometry_and_phases",
+        "2*(1+nu_s)*G_0 == E_s"
+      ],
+      [
+        "resolve_minor_tensile_constituents",
+        "2*(1+nu_s)*G_0 == E_s"
+      ],
+      [
+        "homogenize_minor_tension_and_form_beam_section",
+        "2*(1+nu_s)*G_0 == E_s"
+      ],
+      [
+        "assemble_minor_beam_constitution",
+        "2*(1+nu_s)*G_0 == E_s"
+      ],
+      [
+        "solve_minor_beam_and_sample_midpoint",
+        "2*(1+nu_s)*G_0 == E_s"
+      ],
+      [
+        "close_minor_seam_beam_feedback",
+        "2*(1+nu_s)*G_0 == E_s"
+      ],
+      [
+        "homogenize_minor_effective_interface",
+        "2*(1+nu_s)*G_0 == E_s"
+      ],
+      [
+        "transfer_major_tension_to_minor_modes",
+        "2*(1+nu_s)*G_0 == E_s"
+      ],
+      [
+        "assemble_major_tensile_work",
+        "2*(1+nu_s)*G_0 == E_s"
+      ],
+      [
+        "form_joint_tensile_readout",
+        "2*(1+nu_s)*G_0 == E_s"
+      ]
+    ],
+    "independent_residuals": {
+      "cycle_work": 1.609996006269567e-16,
+      "added_work": 1.2941710129652987e-15,
+      "force_balance": 0.0
+    },
+    "removal_relative_error": 0.0,
+    "all_checks_pass": false
+  },
+  {
+    "case": "suture_kelvin_voigt",
+    "control": "constitutive_sign",
+    "methods": {
+      "kg": true,
+      "typed": true,
+      "composition": false,
+      "kg_contracts": false
+    },
+    "checks": {
+      "dimensions": true,
+      "parent_laws": true,
+      "domains": false,
+      "physical_balance": false,
+      "parent_recovery": true,
+      "target_behavior": true
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 304,
+    "unit_errors": [],
+    "retention_errors": [],
+    "screen_contract_failures": [
+      [
+        "evaluate_parent_and_exterior_normal_laws",
+        "sigma_a_sin == sigma_a_vis_sin"
+      ],
+      [
+        "evaluate_parent_and_exterior_normal_laws",
+        "sigma_a_sin <= (0)"
+      ],
+      [
+        "form_work_conjugate_axial_branch_ports",
+        "F_added_sin == K_a*Delta_sin+B_a*v_sin"
+      ],
+      [
+        "form_work_conjugate_axial_branch_ports",
+        "F_added_sin <= (0)"
+      ],
+      [
+        "balance_parallel_axial_branches",
+        "F_added_sin == K_a*Delta_sin+B_a*v_sin"
+      ],
+      [
+        "balance_parallel_axial_branches",
+        "F_added_sin <= (0)"
+      ],
+      [
+        "balance_parallel_axial_branches",
+        "F_total_sin <= (0)"
+      ],
+      [
+        "resolve_axial_storage_and_power",
+        "F_added_sin == K_a*Delta_sin+B_a*v_sin"
+      ],
+      [
+        "resolve_axial_storage_and_power",
+        "P_added_mean == D_added_mean"
+      ],
+      [
+        "resolve_axial_storage_and_power",
+        "P_added_cos2 == D_added_cos2"
+      ],
+      [
+        "resolve_axial_storage_and_power",
+        "F_added_sin <= (0)"
+      ],
+      [
+        "resolve_axial_storage_and_power",
+        "F_total_sin <= (0)"
+      ],
+      [
+        "resolve_axial_storage_and_power",
+        "P_added_mean >= (0)"
+      ],
+      [
+        "resolve_axial_storage_and_power",
+        "P_added_cos2 <= (0)"
+      ],
+      [
+        "resolve_axial_storage_and_power",
+        "P_total_mean >= (0)"
+      ],
+      [
+        "resolve_axial_storage_and_power",
+        "P_total_cos2 <= (0)"
+      ],
+      [
+        "integrate_axial_cycle_work",
+        "F_added_sin == K_a*Delta_sin+B_a*v_sin"
+      ],
+      [
+        "integrate_axial_cycle_work",
+        "w_tie_pi == V_added*xi_a*rate_square_cycle_over_pi"
+      ],
+      [
+        "integrate_axial_cycle_work",
+        "w_added_pi == w_total_pi-w_parent_pi"
+      ],
+      [
+        "integrate_axial_cycle_work",
+        "F_added_sin <= (0)"
+      ],
+      [
+        "integrate_axial_cycle_work",
+        "F_total_sin <= (0)"
+      ],
+      [
+        "integrate_axial_cycle_work",
+        "w_tie_pi >= (0)"
+      ],
+      [
+        "integrate_axial_cycle_work",
+        "w_total_pi >= (0)"
+      ],
+      [
+        "report_parallel_axial_cycle_response",
+        "L_ref*F_added_sin == -A_a*omega*xi_a*Delta_cos"
+      ],
+      [
+        "report_parallel_axial_cycle_response",
+        "W_added == W_tot-W_s"
+      ],
+      [
+        "report_parallel_axial_cycle_response",
+        "F_added_sin <= (0)"
+      ],
+      [
+        "report_parallel_axial_cycle_response",
+        "F_total_sin <= (0)"
+      ],
+      [
+        "report_parallel_axial_cycle_response",
+        "W_a >= (0)"
+      ],
+      [
+        "report_parallel_axial_cycle_response",
+        "W_tot >= (0)"
+      ]
+    ],
+    "evaluation_contract_failures": [
+      [
+        "evaluate_parent_and_exterior_normal_laws",
+        "sigma_a_sin == sigma_a_vis_sin"
+      ],
+      [
+        "evaluate_parent_and_exterior_normal_laws",
+        "sigma_a_sin <= (0)"
+      ],
+      [
+        "form_work_conjugate_axial_branch_ports",
+        "F_added_sin == K_a*Delta_sin+B_a*v_sin"
+      ],
+      [
+        "form_work_conjugate_axial_branch_ports",
+        "F_added_sin <= (0)"
+      ],
+      [
+        "balance_parallel_axial_branches",
+        "F_added_sin == K_a*Delta_sin+B_a*v_sin"
+      ],
+      [
+        "balance_parallel_axial_branches",
+        "F_added_sin <= (0)"
+      ],
+      [
+        "balance_parallel_axial_branches",
+        "F_total_sin <= (0)"
+      ],
+      [
+        "resolve_axial_storage_and_power",
+        "F_added_sin == K_a*Delta_sin+B_a*v_sin"
+      ],
+      [
+        "resolve_axial_storage_and_power",
+        "P_added_mean == D_added_mean"
+      ],
+      [
+        "resolve_axial_storage_and_power",
+        "P_added_cos2 == D_added_cos2"
+      ],
+      [
+        "resolve_axial_storage_and_power",
+        "F_added_sin <= (0)"
+      ],
+      [
+        "resolve_axial_storage_and_power",
+        "F_total_sin <= (0)"
+      ],
+      [
+        "resolve_axial_storage_and_power",
+        "P_added_mean >= (0)"
+      ],
+      [
+        "resolve_axial_storage_and_power",
+        "P_added_cos2 <= (0)"
+      ],
+      [
+        "resolve_axial_storage_and_power",
+        "P_total_mean >= (0)"
+      ],
+      [
+        "resolve_axial_storage_and_power",
+        "P_total_cos2 <= (0)"
+      ],
+      [
+        "integrate_axial_cycle_work",
+        "F_added_sin == K_a*Delta_sin+B_a*v_sin"
+      ],
+      [
+        "integrate_axial_cycle_work",
+        "w_tie_pi == V_added*xi_a*rate_square_cycle_over_pi"
+      ],
+      [
+        "integrate_axial_cycle_work",
+        "w_added_pi == w_total_pi-w_parent_pi"
+      ],
+      [
+        "integrate_axial_cycle_work",
+        "F_added_sin <= (0)"
+      ],
+      [
+        "integrate_axial_cycle_work",
+        "F_total_sin <= (0)"
+      ],
+      [
+        "integrate_axial_cycle_work",
+        "w_tie_pi >= (0)"
+      ],
+      [
+        "integrate_axial_cycle_work",
+        "w_total_pi >= (0)"
+      ],
+      [
+        "report_parallel_axial_cycle_response",
+        "L_ref*F_added_sin == -A_a*omega*xi_a*Delta_cos"
+      ],
+      [
+        "report_parallel_axial_cycle_response",
+        "W_added == W_tot-W_s"
+      ],
+      [
+        "report_parallel_axial_cycle_response",
+        "F_added_sin <= (0)"
+      ],
+      [
+        "report_parallel_axial_cycle_response",
+        "F_total_sin <= (0)"
+      ],
+      [
+        "report_parallel_axial_cycle_response",
+        "W_a >= (0)"
+      ],
+      [
+        "report_parallel_axial_cycle_response",
+        "W_tot >= (0)"
+      ]
+    ],
+    "independent_residuals": {
+      "cycle_work": 0.0008770995055126965,
+      "added_work": 1.2941710129652987e-15,
+      "force_balance": 0.0
+    },
+    "removal_relative_error": 0.0,
+    "all_checks_pass": false
+  },
+  {
+    "case": "suture_kelvin_voigt",
+    "control": "balance_error",
+    "methods": {
+      "kg": true,
+      "typed": true,
+      "composition": false,
+      "kg_contracts": false
+    },
+    "checks": {
+      "dimensions": true,
+      "parent_laws": true,
+      "domains": false,
+      "physical_balance": false,
+      "parent_recovery": true,
+      "target_behavior": true
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 304,
+    "unit_errors": [],
+    "retention_errors": [],
+    "screen_contract_failures": [
+      [
+        "balance_parallel_axial_branches",
+        "F_total_sin == F_parent_sin+F_added_sin"
+      ],
+      [
+        "resolve_axial_storage_and_power",
+        "F_total_sin == F_parent_sin+F_added_sin"
+      ],
+      [
+        "resolve_axial_storage_and_power",
+        "P_total_mean == P_added_mean"
+      ],
+      [
+        "resolve_axial_storage_and_power",
+        "P_total_cos2 == P_added_cos2"
+      ],
+      [
+        "integrate_axial_cycle_work",
+        "F_total_sin == F_parent_sin+F_added_sin"
+      ],
+      [
+        "integrate_axial_cycle_work",
+        "w_total_pi == w_parent_pi+w_tie_pi"
+      ],
+      [
+        "integrate_axial_cycle_work",
+        "w_added_pi == w_total_pi-w_parent_pi"
+      ],
+      [
+        "report_parallel_axial_cycle_response",
+        "F_total_sin == F_parent_sin+F_added_sin"
+      ],
+      [
+        "report_parallel_axial_cycle_response",
+        "W_tot == W_s+W_a"
+      ],
+      [
+        "report_parallel_axial_cycle_response",
+        "W_added == W_tot-W_s"
+      ]
+    ],
+    "evaluation_contract_failures": [
+      [
+        "balance_parallel_axial_branches",
+        "F_total_sin == F_parent_sin+F_added_sin"
+      ],
+      [
+        "resolve_axial_storage_and_power",
+        "F_total_sin == F_parent_sin+F_added_sin"
+      ],
+      [
+        "resolve_axial_storage_and_power",
+        "P_total_mean == P_added_mean"
+      ],
+      [
+        "resolve_axial_storage_and_power",
+        "P_total_cos2 == P_added_cos2"
+      ],
+      [
+        "integrate_axial_cycle_work",
+        "F_total_sin == F_parent_sin+F_added_sin"
+      ],
+      [
+        "integrate_axial_cycle_work",
+        "w_total_pi == w_parent_pi+w_tie_pi"
+      ],
+      [
+        "integrate_axial_cycle_work",
+        "w_added_pi == w_total_pi-w_parent_pi"
+      ],
+      [
+        "report_parallel_axial_cycle_response",
+        "F_total_sin == F_parent_sin+F_added_sin"
+      ],
+      [
+        "report_parallel_axial_cycle_response",
+        "W_tot == W_s+W_a"
+      ],
+      [
+        "report_parallel_axial_cycle_response",
+        "W_added == W_tot-W_s"
+      ]
+    ],
+    "independent_residuals": {
+      "cycle_work": 4.385497527622045e-06,
+      "added_work": 1.2941710129652987e-15,
+      "force_balance": 0.010000000000000009
+    },
+    "removal_relative_error": 0.0,
+    "all_checks_pass": false
+  },
+  {
+    "case": "suture_kelvin_voigt",
+    "control": "removal_error",
+    "methods": {
+      "kg": true,
+      "typed": true,
+      "composition": false,
+      "kg_contracts": false
+    },
+    "checks": {
+      "dimensions": true,
+      "parent_laws": true,
+      "domains": false,
+      "physical_balance": false,
+      "parent_recovery": false,
+      "target_behavior": true
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 304,
+    "unit_errors": [],
+    "retention_errors": [],
+    "screen_contract_failures": [
+      [
+        "form_work_conjugate_axial_branch_ports",
+        "V_added == A_a*L_ref"
+      ],
+      [
+        "form_work_conjugate_axial_branch_ports",
+        "L_ref*K_a == A_a*E_a"
+      ],
+      [
+        "form_work_conjugate_axial_branch_ports",
+        "L_ref*B_a == A_a*xi_a"
+      ],
+      [
+        "balance_parallel_axial_branches",
+        "V_added == A_a*L_ref"
+      ],
+      [
+        "balance_parallel_axial_branches",
+        "L_ref*K_a == A_a*E_a"
+      ],
+      [
+        "balance_parallel_axial_branches",
+        "L_ref*B_a == A_a*xi_a"
+      ],
+      [
+        "resolve_axial_storage_and_power",
+        "V_added == A_a*L_ref"
+      ],
+      [
+        "resolve_axial_storage_and_power",
+        "L_ref*K_a == A_a*E_a"
+      ],
+      [
+        "resolve_axial_storage_and_power",
+        "L_ref*B_a == A_a*xi_a"
+      ],
+      [
+        "integrate_axial_cycle_work",
+        "V_added == A_a*L_ref"
+      ],
+      [
+        "integrate_axial_cycle_work",
+        "L_ref*K_a == A_a*E_a"
+      ],
+      [
+        "integrate_axial_cycle_work",
+        "L_ref*B_a == A_a*xi_a"
+      ],
+      [
+        "report_parallel_axial_cycle_response",
+        "L_ref*K_a == A_a*E_a"
+      ],
+      [
+        "report_parallel_axial_cycle_response",
+        "L_ref*K_tot_star_im == omega*A_a*xi_a"
+      ],
+      [
+        "report_parallel_axial_cycle_response",
+        "L_ref*F_added_mean == A_a*E_a*Delta_mean"
+      ],
+      [
+        "report_parallel_axial_cycle_response",
+        "L_ref*F_added_cos == A_a*E_a*Delta_cos"
+      ],
+      [
+        "report_parallel_axial_cycle_response",
+        "L_ref*F_added_sin == -A_a*omega*xi_a*Delta_cos"
+      ]
+    ],
+    "evaluation_contract_failures": [
+      [
+        "form_work_conjugate_axial_branch_ports",
+        "V_added == A_a*L_ref"
+      ],
+      [
+        "form_work_conjugate_axial_branch_ports",
+        "L_ref*K_a == A_a*E_a"
+      ],
+      [
+        "form_work_conjugate_axial_branch_ports",
+        "L_ref*B_a == A_a*xi_a"
+      ],
+      [
+        "balance_parallel_axial_branches",
+        "V_added == A_a*L_ref"
+      ],
+      [
+        "balance_parallel_axial_branches",
+        "L_ref*K_a == A_a*E_a"
+      ],
+      [
+        "balance_parallel_axial_branches",
+        "L_ref*B_a == A_a*xi_a"
+      ],
+      [
+        "resolve_axial_storage_and_power",
+        "V_added == A_a*L_ref"
+      ],
+      [
+        "resolve_axial_storage_and_power",
+        "L_ref*K_a == A_a*E_a"
+      ],
+      [
+        "resolve_axial_storage_and_power",
+        "L_ref*B_a == A_a*xi_a"
+      ],
+      [
+        "integrate_axial_cycle_work",
+        "V_added == A_a*L_ref"
+      ],
+      [
+        "integrate_axial_cycle_work",
+        "L_ref*K_a == A_a*E_a"
+      ],
+      [
+        "integrate_axial_cycle_work",
+        "L_ref*B_a == A_a*xi_a"
+      ],
+      [
+        "report_parallel_axial_cycle_response",
+        "L_ref*K_a == A_a*E_a"
+      ],
+      [
+        "report_parallel_axial_cycle_response",
+        "L_ref*K_tot_star_im == omega*A_a*xi_a"
+      ],
+      [
+        "report_parallel_axial_cycle_response",
+        "L_ref*F_added_mean == A_a*E_a*Delta_mean"
+      ],
+      [
+        "report_parallel_axial_cycle_response",
+        "L_ref*F_added_cos == A_a*E_a*Delta_cos"
+      ],
+      [
+        "report_parallel_axial_cycle_response",
+        "L_ref*F_added_sin == -A_a*omega*xi_a*Delta_cos"
+      ]
+    ],
+    "independent_residuals": {
+      "cycle_work": 4.385497527578149e-05,
+      "added_work": 0.10000000000000085,
+      "force_balance": 0.0
+    },
+    "removal_relative_error": 0.09090909090909091,
+    "all_checks_pass": false
+  },
+  {
+    "case": "suture_kelvin_voigt",
+    "control": "binding_error",
+    "methods": {
+      "kg": true,
+      "typed": true,
+      "composition": false,
+      "kg_contracts": false
+    },
+    "checks": {
+      "dimensions": true,
+      "parent_laws": true,
+      "domains": false,
+      "physical_balance": false,
+      "parent_recovery": true,
+      "target_behavior": true
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 304,
+    "unit_errors": [],
+    "retention_errors": [],
+    "screen_contract_failures": [
+      [
+        "report_parallel_axial_cycle_response",
+        "W_tot == W_s+W_a"
+      ],
+      [
+        "report_parallel_axial_cycle_response",
+        "W_added == W_tot-W_s"
+      ]
+    ],
+    "evaluation_contract_failures": [
+      [
+        "report_parallel_axial_cycle_response",
+        "W_tot == W_s+W_a"
+      ],
+      [
+        "report_parallel_axial_cycle_response",
+        "W_added == W_tot-W_s"
+      ]
+    ],
+    "independent_residuals": {
+      "cycle_work": 0.0004385497527563191,
+      "added_work": 1.2941710129652987e-15,
+      "force_balance": 0.0
+    },
+    "removal_relative_error": 0.0,
+    "all_checks_pass": false
+  },
+  {
+    "case": "suture_kelvin_voigt",
+    "control": "feature_off",
+    "methods": {
+      "kg": true,
+      "typed": true,
+      "composition": true,
+      "kg_contracts": true
+    },
+    "checks": {
+      "dimensions": true,
+      "parent_laws": true,
+      "domains": true,
+      "physical_balance": true,
+      "parent_recovery": true,
+      "target_behavior": false
+    },
+    "lossless_kg_roundtrip": true,
+    "contract_kg_facts": 304,
+    "unit_errors": [],
+    "retention_errors": [],
+    "screen_contract_failures": [],
+    "evaluation_contract_failures": [],
+    "independent_residuals": {
+      "cycle_work": 0.0,
+      "added_work": 0.0,
+      "force_balance": 0.0
+    },
+    "removal_relative_error": 0.0,
+    "all_checks_pass": false
+  }
+]

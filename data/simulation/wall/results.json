@@ -1,0 +1,31 @@
+{
+  "flax": {
+    "prediction": {
+      "diagonal": 6049030815.019778,
+      "aligned": 14882378898.524347
+    },
+    "fem": {
+      "coarse": {
+        "B_diagonal": 6049500000.0,
+        "B_aligned": 14840984000.0
+      },
+      "medium": {
+        "B_diagonal": 6078896000.0,
+        "B_aligned": 14887360000.0
+      },
+      "fine": {
+        "B_diagonal": 6090248000.000001,
+        "B_aligned": 14903384000.0
+      }
+    },
+    "error_percent": {
+      "diagonal": 0.6813849398465743,
+      "aligned": 0.14114075188433883,
+      "ratio": -0.5365879584245059
+    },
+    "mesh_change_percent": 0.18674443517376904,
+    "ratio_fem": 2.447089839362863,
+    "ratio_prediction": 2.4602914671175613,
+    "accepted": true
+  }
+}

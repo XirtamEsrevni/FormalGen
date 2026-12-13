@@ -1,0 +1,238 @@
+{
+ "models": [
+  {
+   "kind": "graded",
+   "state": "diagonal",
+   "tag": "L200",
+   "L_mm": 200.0,
+   "input": "graded_diagonal_L200.inp",
+   "S_law_N_per_mm": 2268.3865556324167,
+   "S_fem_N_per_mm": 2080.202628377625,
+   "ratio": 0.9170406266129862
+  },
+  {
+   "kind": "homog",
+   "state": "diagonal",
+   "tag": "L200",
+   "L_mm": 200.0,
+   "input": "homog_diagonal_L200.inp",
+   "S_law_N_per_mm": 2055.3068142161314,
+   "S_fem_N_per_mm": 1816.105184453631,
+   "ratio": 0.883617556216915
+  },
+  {
+   "kind": "graded",
+   "state": "aligned",
+   "tag": "L200",
+   "L_mm": 200.0,
+   "input": "graded_aligned_L200.inp",
+   "S_law_N_per_mm": 5580.892086946629,
+   "S_fem_N_per_mm": 4047.150927161806,
+   "ratio": 0.7251799289629428
+  },
+  {
+   "kind": "homog",
+   "state": "aligned",
+   "tag": "L200",
+   "L_mm": 200.0,
+   "input": "homog_aligned_L200.inp",
+   "S_law_N_per_mm": 4783.565688942583,
+   "S_fem_N_per_mm": 4226.8428189321985,
+   "ratio": 0.8836175969534038
+  },
+  {
+   "kind": "graded",
+   "state": "diagonal",
+   "tag": "L400",
+   "L_mm": 400.0,
+   "input": "graded_diagonal_L400.inp",
+   "S_law_N_per_mm": 283.5483194540521,
+   "S_fem_N_per_mm": 278.2120203729098,
+   "ratio": 0.9811802831650815
+  },
+  {
+   "kind": "homog",
+   "state": "diagonal",
+   "tag": "L400",
+   "L_mm": 400.0,
+   "input": "homog_diagonal_L400.inp",
+   "S_law_N_per_mm": 256.91335177701643,
+   "S_fem_N_per_mm": 249.9373282149501,
+   "ratio": 0.9728467846695603
+  },
+  {
+   "kind": "graded",
+   "state": "aligned",
+   "tag": "L400",
+   "L_mm": 400.0,
+   "input": "graded_aligned_L400.inp",
+   "S_law_N_per_mm": 697.6115108683287,
+   "S_fem_N_per_mm": 636.1719750976843,
+   "ratio": 0.9119287242061566
+  },
+  {
+   "kind": "homog",
+   "state": "aligned",
+   "tag": "L400",
+   "L_mm": 400.0,
+   "input": "homog_aligned_L400.inp",
+   "S_law_N_per_mm": 597.9457111178228,
+   "S_fem_N_per_mm": 581.7095396292532,
+   "ratio": 0.9728467464743293
+  },
+  {
+   "kind": "graded",
+   "state": "diagonal",
+   "tag": "L800",
+   "L_mm": 800.0,
+   "input": "graded_diagonal_L800.inp",
+   "S_law_N_per_mm": 35.44353993175651,
+   "S_fem_N_per_mm": 35.29575370905428,
+   "ratio": 0.9958303763397567
+  },
+  {
+   "kind": "homog",
+   "state": "diagonal",
+   "tag": "L800",
+   "L_mm": 800.0,
+   "input": "homog_diagonal_L800.inp",
+   "S_law_N_per_mm": 32.114168972127054,
+   "S_fem_N_per_mm": 31.97914448113518,
+   "ratio": 0.9957954854410505
+  },
+  {
+   "kind": "graded",
+   "state": "aligned",
+   "tag": "L800",
+   "L_mm": 800.0,
+   "input": "graded_aligned_L800.inp",
+   "S_law_N_per_mm": 87.20143885854108,
+   "S_fem_N_per_mm": 85.05643494458575,
+   "ratio": 0.975401737149831
+  },
+  {
+   "kind": "homog",
+   "state": "aligned",
+   "tag": "L800",
+   "L_mm": 800.0,
+   "input": "homog_aligned_L800.inp",
+   "S_law_N_per_mm": 74.74321388972785,
+   "S_fem_N_per_mm": 74.42896239327817,
+   "ratio": 0.9957955849087073
+  },
+  {
+   "kind": "graded",
+   "state": "diagonal",
+   "tag": "L1600",
+   "L_mm": 1600.0,
+   "input": "graded_diagonal_L1600.inp",
+   "S_law_N_per_mm": 4.430442491469564,
+   "S_fem_N_per_mm": 4.421890835896556,
+   "ratio": 0.9980697965069012
+  },
+  {
+   "kind": "homog",
+   "state": "diagonal",
+   "tag": "L1600",
+   "L_mm": 1600.0,
+   "input": "homog_diagonal_L1600.inp",
+   "S_law_N_per_mm": 4.014271121515882,
+   "S_fem_N_per_mm": 4.015682041508499,
+   "ratio": 1.0003514760089458
+  },
+  {
+   "kind": "graded",
+   "state": "aligned",
+   "tag": "L1600",
+   "L_mm": 1600.0,
+   "input": "graded_aligned_L1600.inp",
+   "S_law_N_per_mm": 10.900179857317635,
+   "S_fem_N_per_mm": 10.817076529302053,
+   "ratio": 0.9923759672681187
+  },
+  {
+   "kind": "homog",
+   "state": "aligned",
+   "tag": "L1600",
+   "L_mm": 1600.0,
+   "input": "homog_aligned_L1600.inp",
+   "S_law_N_per_mm": 9.342901736215982,
+   "S_fem_N_per_mm": 9.346187456481815,
+   "ratio": 1.000351680918691
+  },
+  {
+   "kind": "graded",
+   "state": "diagonal",
+   "tag": "L800fine",
+   "L_mm": 800.0,
+   "input": "graded_diagonal_L800fine.inp",
+   "S_law_N_per_mm": 35.44353993175651
+  },
+  {
+   "kind": "homog",
+   "state": "diagonal",
+   "tag": "L800fine",
+   "L_mm": 800.0,
+   "input": "homog_diagonal_L800fine.inp",
+   "S_law_N_per_mm": 32.114168972127054
+  },
+  {
+   "kind": "graded",
+   "state": "aligned",
+   "tag": "L800fine",
+   "L_mm": 800.0,
+   "input": "graded_aligned_L800fine.inp",
+   "S_law_N_per_mm": 87.20143885854108,
+   "S_fem_N_per_mm": 85.14645616192131,
+   "ratio": 0.9764340735253992
+  },
+  {
+   "kind": "homog",
+   "state": "aligned",
+   "tag": "L800fine",
+   "L_mm": 800.0,
+   "input": "homog_aligned_L800fine.inp",
+   "S_law_N_per_mm": 74.74321388972785
+  }
+ ],
+ "law": {
+  "B_g_D": 6049.030815019778,
+  "B_g_A": 14882.378898524348,
+  "B_h_D": 5480.818171243018,
+  "B_h_A": 12756.175170513556,
+  "E_bar_D": 2907664347.1373615,
+  "E_bar_A": 6767361111.111111,
+  "chi_D": 1.1036729601354194,
+  "chi_A": 1.1666803488968702
+ },
+ "chi_fem": {
+  "L200": {
+   "diagonal": 1.1454196850406806,
+   "aligned": 0.9574879172309069
+  },
+  "L400": {
+   "diagonal": 1.1131271281480732,
+   "aligned": 1.0936247934031513
+  },
+  "L800": {
+   "diagonal": 1.1037116308685369,
+   "aligned": 1.1427867890345247
+  },
+  "L1600": {
+   "diagonal": 1.1011556169510532,
+   "aligned": 1.1573785117909379
+  }
+ },
+ "switch_fem": {
+  "L200": 1.9455561068674487,
+  "L400": 2.2866444600235893,
+  "L800": 2.409820615978702,
+  "L1600": 2.446255896117989
+ },
+ "verdict": {
+  "rule1": true,
+  "rule2": true,
+  "mesh_change": 0.001058370450092383,
+  "rule3": true
+ }
+}

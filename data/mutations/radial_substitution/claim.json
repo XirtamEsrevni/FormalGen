@@ -1,0 +1,3756 @@
+{
+  "candidate": {
+    "maps": [
+      {
+        "name": "f_profile",
+        "src": "design_controls",
+        "dst": "local_quadratic_profile",
+        "assignments": {
+          "r_i": "r_i",
+          "r_w": "r_w",
+          "r_o": "r_o",
+          "E_i": "E_i",
+          "E_o": "E_o",
+          "a": "r_w-r_i",
+          "b": "r_o-r_w",
+          "h": "r_o-r_i",
+          "Delta": "E_o-E_i",
+          "E_w": "((r_o-r_w)*E_i+(r_w-r_i)*E_o)/(r_o-r_i)",
+          "q_i": "(E_o-E_i)/((r_w-r_i)*(r_o-r_i))",
+          "q_o": "(E_o-E_i)/((r_o-r_w)*(r_o-r_i))",
+          "W_i0": "E_i/2",
+          "W_i2": "(E_o-E_i)/(2*(r_w-r_i)*(r_o-r_i))",
+          "W_o0": "E_o/2",
+          "W_o2": "(E_o-E_i)/(2*(r_o-r_w)*(r_o-r_i))",
+          "D2": "r_o**2-r_i**2",
+          "t_w": "(r_w**2-r_i**2)/(r_o**2-r_i**2)",
+          "K2": "-lambda_r*(E_o-E_i)/2",
+          "K3": "2*lambda_r*(E_o-E_i)",
+          "K4": "-5*lambda_r*(E_o-E_i)/2",
+          "K5": "lambda_r*(E_o-E_i)",
+          "W_a2": "-lambda_r*(E_o-E_i)/4",
+          "W_a3": "lambda_r*(E_o-E_i)",
+          "W_a4": "-5*lambda_r*(E_o-E_i)/4",
+          "W_a5": "lambda_r*(E_o-E_i)/2",
+          "A_0": "0",
+          "A_1": "0",
+          "B_0": "0",
+          "B_1": "1/840",
+          "A_w": "-((r_w**2-r_i**2)*(r_o**2-r_w**2))**3/(6*(r_o**2-r_i**2)**6)",
+          "B_w": "((r_w**2-r_i**2)/(r_o**2-r_i**2))**4*(-1/8+2*((r_w**2-r_i**2)/(r_o**2-r_i**2))/5-5*((r_w**2-r_i**2)/(r_o**2-r_i**2))**2/12+((r_w**2-r_i**2)/(r_o**2-r_i**2))**3/7)",
+          "c_alloc": "lambda_r*(E_o-E_i)*(r_o**2-r_i**2)/2",
+          "v_i": "(E_i-E_m)/(E_f-E_m)",
+          "v_o": "(E_o-E_m)/(E_f-E_m)",
+          "gamma_v": "lambda_r*(E_o-E_i)/(E_f-E_m)"
+        },
+        "evidence": [
+          "ev_profile",
+          "ev_matching",
+          "ev_local_elasticity",
+          "ev_anatomy",
+          "ev_scale_separation",
+          "ev_dimensions",
+          "ev_realization"
+        ]
+      },
+      {
+        "name": "f_region_integrals",
+        "src": "local_quadratic_profile",
+        "dst": "parallel_radial_contributions",
+        "assignments": {
+          "r_i": "r_i",
+          "r_w": "r_w",
+          "r_o": "r_o",
+          "E_i": "E_i",
+          "E_o": "E_o",
+          "a": "a",
+          "b": "b",
+          "h": "h",
+          "Delta": "Delta",
+          "E_w": "E_w",
+          "q_i": "q_i",
+          "q_o": "q_o",
+          "W_i0": "W_i0",
+          "W_i2": "W_i2",
+          "W_o0": "W_o0",
+          "W_o2": "W_o2",
+          "J1_i": "E_i*(r_i*a+a**2/2)+q_i*(r_i*a**3/3+a**4/4)+c_alloc*A_w",
+          "J1_o": "E_w*(r_w*b+b**2/2)+q_o*(2*r_w*b**3/3+5*b**4/12)-c_alloc*A_w",
+          "J3_i": "E_i*(r_i**3*a+3*r_i**2*a**2/2+r_i*a**3+a**4/4)+q_i*(r_i**3*a**3/3+3*r_i**2*a**4/4+3*r_i*a**5/5+a**6/6)+c_alloc*(r_i**2*A_w+D2*B_w)",
+          "J3_o": "E_w*(r_w**3*b+3*r_w**2*b**2/2+r_w*b**3+b**4/4)+q_o*(2*r_w**3*b**3/3+5*r_w**2*b**4/4+9*r_w*b**5/10+7*b**6/30)+c_alloc*(-r_i**2*A_w+D2*(B_1-B_w))",
+          "H_i_over_pi": "W_i0*(r_i**3*a+3*r_i**2*a**2/2+r_i*a**3+a**4/4)+W_i2*(r_i**3*a**3/3+3*r_i**2*a**4/4+3*r_i*a**5/5+a**6/6)+c_alloc*(r_i**2*A_w+D2*B_w)/2",
+          "H_o_over_pi": "(W_o0-W_o2*b**2)*(r_w**3*b+3*r_w**2*b**2/2+r_w*b**3+b**4/4)+W_o2*(2*r_w**3*b**3/3+5*r_w**2*b**4/4+9*r_w*b**5/10+7*b**6/30)+c_alloc*(-r_i**2*A_w+D2*(B_1-B_w))/2",
+          "D2": "D2",
+          "t_w": "t_w",
+          "K2": "K2",
+          "K3": "K3",
+          "K4": "K4",
+          "K5": "K5",
+          "W_a2": "W_a2",
+          "W_a3": "W_a3",
+          "W_a4": "W_a4",
+          "W_a5": "W_a5",
+          "A_0": "A_0",
+          "A_1": "A_1",
+          "B_0": "B_0",
+          "B_1": "B_1",
+          "A_w": "A_w",
+          "B_w": "B_w",
+          "c_alloc": "c_alloc",
+          "v_i": "v_i",
+          "v_o": "v_o",
+          "gamma_v": "gamma_v",
+          "J1_ip": "E_i*(r_i*a+a**2/2)+q_i*(r_i*a**3/3+a**4/4)",
+          "J1_op": "E_w*(r_w*b+b**2/2)+q_o*(2*r_w*b**3/3+5*b**4/12)",
+          "J3_ip": "E_i*(r_i**3*a+3*r_i**2*a**2/2+r_i*a**3+a**4/4)+q_i*(r_i**3*a**3/3+3*r_i**2*a**4/4+3*r_i*a**5/5+a**6/6)",
+          "J3_op": "E_w*(r_w**3*b+3*r_w**2*b**2/2+r_w*b**3+b**4/4)+q_o*(2*r_w**3*b**3/3+5*r_w**2*b**4/4+9*r_w*b**5/10+7*b**6/30)",
+          "H_ip_over_pi": "W_i0*(r_i**3*a+3*r_i**2*a**2/2+r_i*a**3+a**4/4)+W_i2*(r_i**3*a**3/3+3*r_i**2*a**4/4+3*r_i*a**5/5+a**6/6)",
+          "H_op_over_pi": "(W_o0-W_o2*b**2)*(r_w**3*b+3*r_w**2*b**2/2+r_w*b**3+b**4/4)+W_o2*(2*r_w**3*b**3/3+5*r_w**2*b**4/4+9*r_w*b**5/10+7*b**6/30)"
+        },
+        "evidence": [
+          "ev_moment_evaluation",
+          "ev_integral_definition",
+          "ev_local_elasticity",
+          "ev_model_properties",
+          "ev_dimensions"
+        ]
+      },
+      {
+        "name": "f_radial_assembly",
+        "src": "parallel_radial_contributions",
+        "dst": "integrated_radial_moments",
+        "assignments": {
+          "r_i": "r_i",
+          "r_w": "r_w",
+          "r_o": "r_o",
+          "E_i": "E_i",
+          "E_o": "E_o",
+          "a": "a",
+          "b": "b",
+          "h": "h",
+          "Delta": "Delta",
+          "P1": "r_i*a**2/3+a**3/4-r_o*b**2/3+b**3/4",
+          "P3": "r_i**3*a**2/3+3*r_i**2*a**3/4+3*r_i*a**4/5+a**5/6-r_o**3*b**2/3+3*r_o**2*b**3/4-3*r_o*b**4/5+b**5/6",
+          "J1": "J1_i+J1_o",
+          "J3": "J3_i+J3_o",
+          "H_g_over_pi": "H_i_over_pi+H_o_over_pi",
+          "Q_gain": "20*r_i**2*(a**3+4*a**2*b+4*a*b**2+b**3)+r_i*(22*a**4+110*a**3*b+160*a**2*b**2+90*a*b**3+18*b**4)+5*a**5+30*a**4*b+55*a**3*b**2+45*a**2*b**3+18*a*b**4+3*b**5",
+          "J1_p": "J1_ip+J1_op",
+          "J3_p": "J3_ip+J3_op",
+          "H_gp_over_pi": "H_ip_over_pi+H_op_over_pi",
+          "delta_J3": "lambda_r*Delta*(r_o**2-r_i**2)**2/1680",
+          "Q_gain_child": "20*r_i**2*(a**3+4*a**2*b+4*a*b**2+b**3)+r_i*(22*a**4+110*a**3*b+160*a**2*b**2+90*a*b**3+18*b**4)+5*a**5+30*a**4*b+55*a**3*b**2+45*a**2*b**3+18*a*b**4+3*b**5+lambda_r*h*(r_o**2-r_i**2)**2/14",
+          "A_f_over_pi": "(2*(J1_i+J1_o)-E_m*(r_o**2-r_i**2))/(E_f-E_m)",
+          "A_fp_over_pi": "(2*(J1_ip+J1_op)-E_m*(r_o**2-r_i**2))/(E_f-E_m)",
+          "A_m_over_pi": "(E_f*(r_o**2-r_i**2)-2*(J1_i+J1_o))/(E_f-E_m)",
+          "A_mp_over_pi": "(E_f*(r_o**2-r_i**2)-2*(J1_ip+J1_op))/(E_f-E_m)"
+        },
+        "evidence": [
+          "ev_moment_evaluation",
+          "ev_local_elasticity",
+          "ev_model_properties",
+          "ev_dimensions"
+        ]
+      },
+      {
+        "name": "f_section_pair",
+        "src": "integrated_radial_moments",
+        "dst": "matched_section_pair",
+        "assignments": {
+          "r_i": "r_i",
+          "r_w": "r_w",
+          "r_o": "r_o",
+          "E_i": "E_i",
+          "E_o": "E_o",
+          "a": "a",
+          "b": "b",
+          "h": "h",
+          "Delta": "Delta",
+          "P1": "P1",
+          "P3": "P3",
+          "J1": "J1",
+          "J3": "J3",
+          "H_g_over_pi": "H_g_over_pi",
+          "Q_gain": "Q_gain",
+          "D2": "h*(r_o+r_i)",
+          "D4": "h*(r_o+r_i)*(r_o**2+r_i**2)",
+          "R": "r_o**2+r_i**2",
+          "E_bar": "2*J1/(h*(r_o+r_i))",
+          "I_over_pi": "h*(r_o+r_i)*(r_o**2+r_i**2)/4",
+          "A_E_over_pi": "2*J1",
+          "C_E_over_pi": "0*r_o*J1",
+          "B_h_over_pi": "(r_o**2+r_i**2)*J1/2",
+          "H_h_over_pi": "(r_o**2+r_i**2)*J1/4"
+        },
+        "evidence": [
+          "ev_local_elasticity",
+          "ev_integral_definition",
+          "ev_comparator",
+          "ev_moment_evaluation",
+          "ev_model_properties",
+          "ev_dimensions"
+        ]
+      },
+      {
+        "name": "f_static_test",
+        "src": "matched_section_pair",
+        "dst": "matched_static_test",
+        "assignments": {
+          "r_i": "r_i",
+          "r_w": "r_w",
+          "r_o": "r_o",
+          "E_i": "E_i",
+          "E_o": "E_o",
+          "a": "a",
+          "b": "b",
+          "h": "h",
+          "Delta": "Delta",
+          "P1": "P1",
+          "P3": "P3",
+          "J1": "J1",
+          "J3": "J3",
+          "H_g_over_pi": "H_g_over_pi",
+          "Q_gain": "Q_gain",
+          "D2": "D2",
+          "D4": "D4",
+          "R": "R",
+          "E_bar": "E_bar",
+          "I_over_pi": "I_over_pi",
+          "A_E_over_pi": "A_E_over_pi",
+          "C_E_over_pi": "C_E_over_pi",
+          "B_h_over_pi": "B_h_over_pi",
+          "H_h_over_pi": "H_h_over_pi",
+          "K_BC": "1/c2",
+          "C_g_times_pi": "ell**3/(c2*J3)",
+          "C_h_times_pi": "ell**3/(c2*B_h_over_pi)",
+          "H_Fg_times_pi": "ell**3/(2*c2*J3)",
+          "H_Fh_times_pi": "ell**3/(2*c2*B_h_over_pi)",
+          "S_g_over_pi": "c2*J3/ell**3",
+          "S_h_over_pi": "c2*B_h_over_pi/ell**3",
+          "chi": "2*J3/(R*J1)"
+        },
+        "evidence": [
+          "ev_beam_source",
+          "ev_beam_completion",
+          "ev_comparator",
+          "ev_model_properties",
+          "ev_dimensions"
+        ]
+      },
+      {
+        "name": "f_readout",
+        "src": "matched_static_test",
+        "dst": "bending_readouts",
+        "assignments": {
+          "E_bar": "E_bar",
+          "J3": "J3",
+          "B_g": "pi*J3",
+          "B_h": "pi*B_h_over_pi",
+          "chi": "chi",
+          "S_g": "pi*S_g_over_pi"
+        },
+        "evidence": [
+          "ev_integral_definition",
+          "ev_comparator",
+          "ev_beam_source",
+          "ev_equation22_inconsistency",
+          "ev_dimensions",
+          "ev_category"
+        ]
+      }
+    ],
+    "routes": [],
+    "path": [
+      "f_profile",
+      "f_region_integrals",
+      "f_radial_assembly",
+      "f_section_pair",
+      "f_static_test",
+      "f_readout"
+    ],
+    "physical_diagram": {
+      "components": [
+        {
+          "id": "fibre_constituent",
+          "name": "Fixed longitudinal reinforcing-fibre constituent",
+          "scale_ids": [
+            "s_constituents"
+          ],
+          "relation_ids": [
+            "r_domain",
+            "r_constituent_bridge",
+            "r_nonempty_domain_and_units"
+          ]
+        },
+        {
+          "id": "matrix_constituent",
+          "name": "Fixed longitudinal matrix constituent, including its retained axial stress and energy contribution",
+          "scale_ids": [
+            "s_constituents"
+          ],
+          "relation_ids": [
+            "r_domain",
+            "r_constituent_bridge",
+            "r_nonempty_domain_and_units"
+          ]
+        },
+        {
+          "id": "child_inner_region",
+          "name": "Inner radial region with the retained quadratic baseline and actual allocation correction",
+          "scale_ids": [
+            "s_constituents",
+            "s_local",
+            "s_section"
+          ],
+          "relation_ids": [
+            "r_profile",
+            "r_guards_and_regularity",
+            "r_local_bending",
+            "r_primitive_values",
+            "r_branch_moments"
+          ]
+        },
+        {
+          "id": "child_outer_region",
+          "name": "Outer radial region with the retained quadratic baseline and the same global allocation correction",
+          "scale_ids": [
+            "s_constituents",
+            "s_local",
+            "s_section"
+          ],
+          "relation_ids": [
+            "r_profile",
+            "r_guards_and_regularity",
+            "r_local_bending",
+            "r_primitive_values",
+            "r_branch_moments"
+          ]
+        },
+        {
+          "id": "parent_section",
+          "name": "Actual archived graded-parent section containing both original radial regions",
+          "scale_ids": [
+            "s_local",
+            "s_section"
+          ],
+          "relation_ids": [
+            "r_profile",
+            "r_local_bending",
+            "r_radial_semantics",
+            "r_branch_moments",
+            "r_independent_reference"
+          ]
+        },
+        {
+          "id": "child_section",
+          "name": "Coherent child section with additive radial resultants, energy and constituent inventories",
+          "scale_ids": [
+            "s_local",
+            "s_section"
+          ],
+          "relation_ids": [
+            "r_local_bending",
+            "r_radial_semantics",
+            "r_assembly",
+            "r_resource_conservation",
+            "r_section_pair"
+          ]
+        },
+        {
+          "id": "homogeneous_section",
+          "name": "Separate, unchanged equal-mean-modulus homogeneous diagnostic section",
+          "scale_ids": [
+            "s_section"
+          ],
+          "relation_ids": [
+            "r_radial_semantics",
+            "r_section_pair"
+          ]
+        },
+        {
+          "id": "parent_beam",
+          "name": "Complete archived graded-parent prismatic beam",
+          "scale_ids": [
+            "s_section",
+            "s_beam"
+          ],
+          "relation_ids": [
+            "r_local_bending",
+            "r_beam_closure",
+            "r_independent_reference"
+          ]
+        },
+        {
+          "id": "child_beam",
+          "name": "Child prismatic beam with the redistributed reinforcement allocation",
+          "scale_ids": [
+            "s_section",
+            "s_beam"
+          ],
+          "relation_ids": [
+            "r_local_bending",
+            "r_beam_closure",
+            "r_static_test_and_readouts",
+            "r_child_gain"
+          ]
+        },
+        {
+          "id": "homogeneous_beam",
+          "name": "Separate homogeneous diagnostic beam",
+          "scale_ids": [
+            "s_section",
+            "s_beam"
+          ],
+          "relation_ids": [
+            "r_section_pair",
+            "r_beam_closure",
+            "r_static_test_and_readouts"
+          ]
+        },
+        {
+          "id": "shared_test",
+          "name": "Shared ideal support, load-amplitude and work-conjugate displacement specification",
+          "scale_ids": [
+            "s_beam"
+          ],
+          "relation_ids": [
+            "r_domain",
+            "r_beam_closure",
+            "r_nonempty_domain_and_units"
+          ]
+        }
+      ],
+      "connections": [
+        {
+          "source": "fibre_constituent",
+          "target": "child_inner_region",
+          "relation_ids": [
+            "r_constituent_bridge",
+            "r_profile",
+            "r_local_bending"
+          ],
+          "meaning": "Perfect bonding imposes the common longitudinal strain epsilon. The fibre contribution is v_c*E_f*epsilon to axial stress and v_c*E_f*epsilon**2/2 to energy density. On this branch v_c=v_i+q_i*u**2/(E_f-E_m)+gamma_v*p(t), with u=r-r_i and t=u*(2*r_i+u)/D2."
+        },
+        {
+          "source": "matrix_constituent",
+          "target": "child_inner_region",
+          "relation_ids": [
+            "r_constituent_bridge",
+            "r_profile",
+            "r_local_bending"
+          ],
+          "meaning": "The matrix contributes (1-v_c)*E_m*epsilon and (1-v_c)*E_m*epsilon**2/2 at the same strain. Adding both constituents gives the actual inner modulus E_i+q_i*u**2+K2*t**2+K3*t**3+K4*t**4+K5*t**5 and its half-sized energy kernel; the matrix contribution is not discarded."
+        },
+        {
+          "source": "fibre_constituent",
+          "target": "child_outer_region",
+          "relation_ids": [
+            "r_constituent_bridge",
+            "r_profile",
+            "r_local_bending"
+          ],
+          "meaning": "The same fibre batch contributes at common strain. Here v_c=v_o-q_o*v**2/(E_f-E_m)+gamma_v*p(t), with v=r_o-r and t=1-v*(2*r_o-v)/D2. The fraction is determined by the actual child field rather than by its section mean."
+        },
+        {
+          "source": "matrix_constituent",
+          "target": "child_outer_region",
+          "relation_ids": [
+            "r_constituent_bridge",
+            "r_profile",
+            "r_local_bending"
+          ],
+          "meaning": "The same matrix batch contributes its complementary volume fraction. Phase stress and energy averaging give E_o-q_o*v**2 plus the same allocation polynomial used in the inner region. The coefficient equalities 2*W_aj=Kj preserve local stress as the strain derivative of local energy."
+        },
+        {
+          "source": "fibre_constituent",
+          "target": "parent_section",
+          "relation_ids": [
+            "r_constituent_bridge",
+            "r_profile",
+            "r_resource_conservation"
+          ],
+          "meaning": "The archived parent uses the same E_f and fraction v_p=(E_p-E_m)/(E_f-E_m), with both original baseline branches retained. Its fibre area is pi*A_fp_over_pi, obtained from its actual first radial modulus moment J1_p."
+        },
+        {
+          "source": "matrix_constituent",
+          "target": "parent_section",
+          "relation_ids": [
+            "r_constituent_bridge",
+            "r_profile",
+            "r_resource_conservation"
+          ],
+          "meaning": "The parent retains the same matrix modulus and density convention. Its matrix area is pi*A_mp_over_pi, complementary to its fibre area. Thus the comparator is the original graded composite, not the homogeneous diagnostic."
+        },
+        {
+          "source": "child_inner_region",
+          "target": "child_outer_region",
+          "relation_ids": [
+            "r_profile",
+            "r_guards_and_regularity",
+            "r_constituent_bridge"
+          ],
+          "meaning": "Spatial matching, not a series mechanical connection: baseline slopes satisfy q_i*a=q_o*b. Adding the same global polynomial gives the common junction modulus E_w+K2*t_w**2+K3*t_w**3+K4*t_w**4+K5*t_w**5 and the same added radial derivative on both sides. Endpoint perturbations and endpoint derivative perturbations vanish. The bounded derivative correction proves E_i<=E_c<=E_o and 0<=v_c<=1."
+        },
+        {
+          "source": "child_inner_region",
+          "target": "child_section",
+          "relation_ids": [
+            "r_local_bending",
+            "r_radial_semantics",
+            "r_primitive_values",
+            "r_branch_moments"
+          ],
+          "meaning": "The inner region shares epsilon_0 and kappa with the outer region. Exact integration gives its baseline moments plus c_alloc*A_w for J1_i and c_alloc*(r_i**2*A_w+D2*B_w) for J3_i. These follow from the area-coordinate Jacobian and the polynomial primitives, not a fitted correction. Integrating the actual energy kernel gives 2*H_i_over_pi=J3_i."
+        },
+        {
+          "source": "child_outer_region",
+          "target": "child_section",
+          "relation_ids": [
+            "r_local_bending",
+            "r_radial_semantics",
+            "r_primitive_values",
+            "r_branch_moments",
+            "r_assembly"
+          ],
+          "meaning": "The outer contributions are its baseline moments minus c_alloc*A_w for J1_o and plus c_alloc*(-r_i**2*A_w+D2*(B_1-B_w)) for J3_o. Also 2*H_o_over_pi=J3_o. Both regions add spatially: J1=J1_i+J1_o, J3=J3_i+J3_o and H_g_over_pi=H_i_over_pi+H_o_over_pi."
+        },
+        {
+          "source": "parent_section",
+          "target": "child_section",
+          "relation_ids": [
+            "r_profile",
+            "r_assembly",
+            "r_resource_conservation",
+            "r_child_gain"
+          ],
+          "meaning": "Design-comparison constraint, not transfer of loads between specimens: radii, constituent properties and length are identical. A_1-A_0=0 gives J1=J1_p and equal fibre and matrix areas. B_1=1/840 gives J3-J3_p=lambda_r*Delta*D2**2/1680. Multiplying the equal phase areas by pi*ell and their respective fixed densities proves equal constituent volumes and mass."
+        },
+        {
+          "source": "child_section",
+          "target": "homogeneous_section",
+          "relation_ids": [
+            "r_radial_semantics",
+            "r_section_pair"
+          ],
+          "meaning": "Diagnostic comparison only: set the separate uniform modulus to E_bar=2*J1/D2 on the same annulus. D4=D2*R gives I_over_pi=D4/4, B_h_over_pi=R*J1/2 and H_h_over_pi=R*J1/4. Conservation of J1 leaves these values identical to the parent's homogeneous diagnostic."
+        },
+        {
+          "source": "child_section",
+          "target": "child_beam",
+          "relation_ids": [
+            "r_local_bending",
+            "r_radial_semantics",
+            "r_assembly",
+            "r_section_pair"
+          ],
+          "meaning": "Radial symmetry gives C_E_over_pi=0 and A_E_over_pi=2*J1>0. Zero axial resultant therefore sets epsilon_0=0. The actual section supplies M=pi*J3*kappa and energy per length pi*H_g_over_pi*kappa**2, with 2*H_g_over_pi=J3. The rigidity is uniform along the modeled span."
+        },
+        {
+          "source": "parent_section",
+          "target": "parent_beam",
+          "relation_ids": [
+            "r_independent_reference",
+            "r_branch_moments",
+            "r_local_bending",
+            "r_radial_semantics"
+          ],
+          "meaning": "Both archived branches contribute: J1_p=J1_ip+J1_op, J3_p=J3_ip+J3_op and H_gp_over_pi=H_ip_over_pi+H_op_over_pi=J3_p/2. The full parent section law is M_parent=pi*J3_p*kappa and energy per length pi*J3_p*kappa**2/2. No homogeneous substitution is made."
+        },
+        {
+          "source": "homogeneous_section",
+          "target": "homogeneous_beam",
+          "relation_ids": [
+            "r_section_pair",
+            "r_local_bending",
+            "r_beam_closure"
+          ],
+          "meaning": "The separate diagnostic beam receives rigidity pi*B_h_over_pi and section energy coefficient pi*H_h_over_pi. Its geometry and test convention match the graded specimens, but its uniform local modulus is not their local constitutive law."
+        },
+        {
+          "source": "shared_test",
+          "target": "child_beam",
+          "relation_ids": [
+            "r_domain",
+            "r_beam_closure",
+            "r_static_test_and_readouts",
+            "r_nonempty_domain_and_units"
+          ],
+          "meaning": "Static balance and compatibility determine the test moment distribution and K_BC=1/c2. Elastic work gives C_g_times_pi=ell**3/(c2*J3), H_Fg_times_pi=C_g_times_pi/2 and S_g_over_pi=c2*J3/ell**3. Thus delta_g=F*C_g_times_pi/pi and U_g=F**2*H_Fg_times_pi/pi. Positive ell,c2,J3 guard all reciprocals."
+        },
+        {
+          "source": "shared_test",
+          "target": "parent_beam",
+          "relation_ids": [
+            "r_independent_reference",
+            "r_beam_closure",
+            "r_child_gain"
+          ],
+          "meaning": "The same physical test is applied separately to the complete archived parent. Its normalized compliance, force-squared energy coefficient and stiffness are ell**3/(c2*J3_p), ell**3/(2*c2*J3_p) and c2*J3_p/ell**3. The archived chi is equivalent to 2*J3_p/(R*J1_p) by its unmodified gain identity."
+        },
+        {
+          "source": "shared_test",
+          "target": "homogeneous_beam",
+          "relation_ids": [
+            "r_beam_closure",
+            "r_static_test_and_readouts",
+            "r_section_pair"
+          ],
+          "meaning": "The unchanged diagnostic uses C_h_times_pi=ell**3/(c2*B_h_over_pi), H_Fh_times_pi=C_h_times_pi/2 and S_h_over_pi=c2*B_h_over_pi/ell**3. Its stiffness-compliance product is one, as is the child's."
+        },
+        {
+          "source": "parent_beam",
+          "target": "child_beam",
+          "relation_ids": [
+            "r_independent_reference",
+            "r_child_gain",
+            "r_restoration",
+            "r_exact_named_mutation",
+            "r_candidate_verification",
+            "r_category_and_physical_connections"
+          ],
+          "meaning": "External comparison, not mechanical coupling: the full child and archived-parent evaluations differ in rigidity by pi*lambda_r*Delta*D2**2/1680. The six-map child path preserves the named interfaces, the unchanged f_section_pair and f_readout, and the complete child stress-resultant and energy laws. Exact primitive evaluation proves agreement with the independent child reference. At lambda_r=0, forgetting added fields restores every archived stage and readout; for positive amplitude and contrast the two paths are not claimed equal."
+        },
+        {
+          "source": "child_beam",
+          "target": "homogeneous_beam",
+          "relation_ids": [
+            "r_assembly",
+            "r_static_test_and_readouts",
+            "r_candidate_verification"
+          ],
+          "meaning": "The retained diagnostic ratio is chi=2*J3/(R*J1)=B_g/B_h=S_g/S_h. Its corrected identity uses Q_gain+lambda_r*h*D2**2/14, not Q_gain alone. This ratio is distinct from the primary child-over-graded-parent improvement."
+        }
+      ]
+    },
+    "coverage": {
+      "r_domain": [
+        "design_controls",
+        "f_profile",
+        "matched_static_test"
+      ],
+      "r_constituent_bridge": [
+        "f_profile",
+        "local_quadratic_profile",
+        "parallel_radial_contributions",
+        "f_radial_assembly"
+      ],
+      "r_profile": [
+        "f_profile",
+        "local_quadratic_profile",
+        "parallel_radial_contributions"
+      ],
+      "r_guards_and_regularity": [
+        "f_profile",
+        "local_quadratic_profile",
+        "f_region_integrals",
+        "f_radial_assembly",
+        "f_section_pair",
+        "f_static_test"
+      ],
+      "r_local_bending": [
+        "local_quadratic_profile",
+        "f_region_integrals",
+        "f_radial_assembly",
+        "f_section_pair",
+        "matched_section_pair"
+      ],
+      "r_radial_semantics": [
+        "f_region_integrals",
+        "f_radial_assembly",
+        "f_section_pair",
+        "f_readout"
+      ],
+      "r_beam_closure": [
+        "f_static_test",
+        "matched_static_test",
+        "f_readout"
+      ],
+      "r_independent_reference": [
+        "f_profile",
+        "f_region_integrals",
+        "f_radial_assembly",
+        "f_section_pair",
+        "f_static_test",
+        "f_readout"
+      ],
+      "r_primitive_values": [
+        "f_profile",
+        "local_quadratic_profile",
+        "f_region_integrals"
+      ],
+      "r_branch_moments": [
+        "f_region_integrals",
+        "parallel_radial_contributions"
+      ],
+      "r_assembly": [
+        "f_radial_assembly",
+        "integrated_radial_moments",
+        "matched_section_pair",
+        "matched_static_test"
+      ],
+      "r_resource_conservation": [
+        "f_profile",
+        "f_region_integrals",
+        "f_radial_assembly",
+        "integrated_radial_moments"
+      ],
+      "r_section_pair": [
+        "f_section_pair",
+        "matched_section_pair"
+      ],
+      "r_static_test_and_readouts": [
+        "f_static_test",
+        "matched_static_test",
+        "f_readout",
+        "bending_readouts"
+      ],
+      "r_child_gain": [
+        "f_radial_assembly",
+        "integrated_radial_moments",
+        "f_static_test",
+        "f_readout"
+      ],
+      "r_restoration": [
+        "f_profile",
+        "f_region_integrals",
+        "f_radial_assembly",
+        "f_section_pair",
+        "f_static_test",
+        "f_readout"
+      ],
+      "r_nonempty_domain_and_units": [
+        "design_controls",
+        "local_quadratic_profile",
+        "parallel_radial_contributions",
+        "integrated_radial_moments",
+        "matched_section_pair",
+        "matched_static_test",
+        "bending_readouts"
+      ],
+      "r_exact_named_mutation": [
+        "f_profile",
+        "f_region_integrals",
+        "f_radial_assembly",
+        "f_section_pair",
+        "f_static_test",
+        "f_readout"
+      ],
+      "r_candidate_verification": [
+        "f_profile",
+        "f_region_integrals",
+        "f_radial_assembly",
+        "f_section_pair",
+        "f_static_test",
+        "f_readout"
+      ],
+      "r_category_and_physical_connections": [
+        "design_controls",
+        "local_quadratic_profile",
+        "parallel_radial_contributions",
+        "integrated_radial_moments",
+        "matched_section_pair",
+        "matched_static_test",
+        "bending_readouts"
+      ]
+    },
+    "categorical_reasoning": {
+      "requested_controls_and_observables": {
+        "root_controls": [
+          "r_i",
+          "r_w",
+          "r_o",
+          "E_i",
+          "E_o"
+        ],
+        "shared_parameters": [
+          "ell",
+          "c2",
+          "n",
+          "lambda_r",
+          "E_m",
+          "E_f"
+        ],
+        "retained_readouts": [
+          "E_bar",
+          "J3",
+          "B_g",
+          "B_h",
+          "chi",
+          "S_g"
+        ],
+        "primary_comparison": "B_child-B_parent is evaluated externally between the complete child and the supplied complete six-map graded parent at identical original controls, geometry and test parameters. It is not a seventh terminal coordinate.",
+        "secondary_comparison": "B_h and chi retain their original homogeneous-companion meanings. The homogeneous companion is not substituted for the mutation's graded-parent comparator.",
+        "intervention": "The actual radial field changes by lambda_r*Delta*p(t), with t the radial area coordinate. Endpoint controls and r_w are unchanged. For nonzero amplitude and contrast this is outside the retained two-piece quadratic family."
+      },
+      "independent_reference_before_factorization": [
+        "First fix the pointwise fields independently of the map assignments. The parent is E_i+Delta*(r-r_i)**2/(a*h) on the inner branch and E_o-Delta*(r_o-r)**2/(b*h) on the outer branch. The child adds lambda_r*Delta*(-t**2/2+2*t**3-5*t**4/2+t**5) on both branches.",
+        "For each field, define its first and third radial modulus moments by integration with weights r and r**3 over the material interval, splitting at r_w. Define its local stress and energy from the common-strain mixture and its section resultants from those local laws.",
+        "Annular integration then independently specifies E_bar=2*J1/D2, actual rigidity pi*J3, homogeneous rigidity E_bar*pi*D4/4 and their ratio. The accepted static test specifies stiffness c2 times rigidity divided by ell**3, compliance as its reciprocal, and force-controlled energy as F**2 times compliance divided by two.",
+        "These definitions constitute the reference to which the finite assignments are compared. Neither the candidate's stored delta_J3 nor its Q_gain_child equality is used as a premise for the integral calculation."
+      ],
+      "typed_category_and_interfaces": {
+        "category": "For fixed admissible shared parameters, the category is SI-typed admissible sets with total, dimensionally consistent functions and ordinary function composition.",
+        "domains": {
+          "design_controls": "Finite root quantities satisfying 0<=r_i<r_w<r_o, E_i>0, E_o>=E_i, E_m<=E_i and E_o<=E_f.",
+          "local_quadratic_profile": "The frozen graph of baseline coefficients, actual allocation and energy coefficients, constituent-fraction coefficients, and exact polynomial primitive values.",
+          "parallel_radial_contributions": "The frozen product graph of both radial regions, retaining their complete local kernels and separate parent and child resultant and energy contributions.",
+          "integrated_radial_moments": "The frozen graph of additive child and parent moments, energy coefficients, unchanged baseline diagnostics, corrected child increment and exact constituent-area quantities.",
+          "matched_section_pair": "The frozen graded/homogeneous section graph with child-valued J1 and J3 and corrected carried moment and gain identities.",
+          "matched_static_test": "The frozen shared-test graph with separate graded and homogeneous compliance, energy and stiffness coefficients and the actual rigidity ratio.",
+          "bending_readouts": "The unchanged ambient observation type for the original six readouts."
+        },
+        "shared_domain": "The original records and conditions ell>0, c2>0 and n==2 remain. The added fixed bounds are 0<=lambda_r<=1/4, E_m>=0 and E_f>=0, with exactly the added global conditions E_m>0 and E_f>E_m. The mathematical domain is not narrowed by requiring strict gain.",
+        "source_locality": "Every assignment uses only its declared source fields and shared parameters. No assignment reads another target assigned in the same map. Every target field is assigned exactly once.",
+        "totality_scope": "The proofs apply to every element of each frozen source graph, not only to values produced by an earlier map. The defining equations uniquely recover the relevant coefficients and moments from the retained controls.",
+        "expression_scope": "All assignments use permitted finite arithmetic and integer powers. There are no function calls, symbolic roots, numerical quadratures or unresolved integrals in the assignments."
+      },
+      "named_record_preservation": {
+        "unchanged": [
+          "All seven object identifiers and all six map identifiers.",
+          "The supplied f_section_pair and f_readout map records, including assignment strings and evidence lists.",
+          "The bending_readouts object.",
+          "The original ell, c2 and n parameter records and original global conditions.",
+          "All original baseline coefficient assignments in f_profile.",
+          "The P1, P3 and Q_gain assignment formulas."
+        ],
+        "declared_changes": [
+          "f_profile adds the actual allocation, energy, fraction and primitive quantities in its frozen extended target.",
+          "f_region_integrals retains parent branch evaluations and evaluates the child branch corrections and energies.",
+          "f_radial_assembly retains additive child assembly and adds parent moments, corrected diagnostics and constituent areas.",
+          "Only the chi expression changes in f_static_test; its assignment is exactly 2*J3/(R*J1)."
+        ],
+        "downstream_context": "f_section_pair intentionally does not carry added profile or parent-diagnostic fields beyond integrated_radial_moments. Its original child-valued moments, original controls and shared parameters suffice. In particular, the corrected downstream gain predicate uses lambda_r and the retained radii without changing the meaning of Q_gain.",
+        "frozen_predicates": "The supplied child graph predicates are retained, including the denominator-cleared 1680*h*J3 and 840*h gain identities. No uncorrected parent moment identity is imposed on child J3.",
+        "metadata_and_evidence": "Map evidence lists retain the archive entries. Their identifiers resolve to the supplied child reference. The added constituent, allocation, inventory and recovery arguments are explicitly supported by ev_mixture_source, ev_mixture_completion, ev_allocation, ev_inventory, ev_admissibility, ev_gain, ev_patch and ev_reference_verification."
+      },
+      "cross_paper_constitutive_composition": [
+        "Primary Equation 21 supplies the baseline allocation; primary Equations 22\u201325 and 33\u201334 supply section integration, the homogeneous diagnostic and static stiffness. Source_2 Equation 9 supplies the connecting local longitudinal mixture E=E_m+(E_f-E_m)*v_f.",
+        "Source_2's V_f becomes the present dimensionless v_f. All local and constituent moduli have units Pa. At common dimensionless longitudinal strain, the mixture output gives axial stress in Pa and energy density in J/m**3. Those local quantities enter the primary paper's section resultants and energy.",
+        "Common strain gives sigma=v_f*E_f*epsilon+(1-v_f)*E_m*epsilon and psi=[v_f*E_f+(1-v_f)*E_m]*epsilon**2/2. This retains both constituents and makes the same modulus govern stress and energy. E_f-E_m>0 justifies the fraction reconstruction used by f_profile and the inventory reconstruction used by f_radial_assembly.",
+        "No source_2 fitted modulus, optimization constraint or quadratic-allocation requirement is imported. Its mean-wall radius is (r_o+r_i)/2, not the recipient's a; its polynomial c2 is not the test coefficient c2; its normalized linear radius is not t.",
+        "Although E_m and E_f cancel from rigidity when the effective endpoint moduli and allocation are prescribed, their mixture law is essential to the fixed-inventory interpretation and pointwise fraction admissibility. This is a contributing law, not merely an additional citation."
+      ],
+      "local_kernel_and_regularities": [
+        "Parent junction matching gives h*E_w=b*E_i+a*E_o, q_i=Delta/(a*h), q_o=Delta/(b*h) and q_i*a=q_o*b. The retained W coefficients are exactly half the corresponding baseline modulus coefficients.",
+        "Expanding the specified p gives K2=-lambda_r*Delta/2, K3=2*lambda_r*Delta, K4=-5*lambda_r*Delta/2 and K5=lambda_r*Delta. The W_a coefficients are their halves. Thus the represented energy density is E_c*epsilon**2/2 and its strain derivative is sigma_c=E_c*epsilon.",
+        "The baseline label E_w remains unchanged. The actual child junction modulus is E_w plus the allocation polynomial evaluated at t_w. The same polynomial and radial derivative are added to both branches, preserving C1 matching without falsely preserving the junction modulus.",
+        "p and its first derivative vanish at t=0 and t=1. Hence both endpoint moduli and endpoint slopes are preserved. Polynomial differentiation gives p'=t*(1-t)*(5*t*(1-t)-1), so |p'|<=t*(1-t).",
+        "For positive contrast and an inner open-branch point, the derivative-perturbation ratio is bounded by lambda_r*a*h*r*(r+r_i)/D2**2<=lambda_r. The corresponding outer bound is lambda_r*b*h*r*(r_o+r)/D2**2<=2*lambda_r. These follow by using the respective vanishing endpoint factor of t*(1-t) and D2=h*(r_o+r_i).",
+        "Therefore E_c'>=(1-2*lambda_r)*E_p'>=E_p'/2. The endpoints are handled directly, and the zero-contrast case is constant directly. Monotonicity proves E_i<=E_c<=E_o; the constituent restrictions prove E_m<=E_c<=E_f and 0<=v_c<=1.",
+        "No argument divides by r_i. In particular, r_i=0 remains permitted. The retained n==2 describes only the baseline; the actual child polynomial is generally degree ten in r within each branch."
+      ],
+      "exact_branch_integration": [
+        "For the baseline inner branch, use u=r-r_i and integrate (E_i+q_i*u**2)*(r_i+u) or (E_i+q_i*u**2)*(r_i+u)**3. Monomial integration gives exactly the stored J1_ip and J3_ip assignments.",
+        "For the baseline outer branch, use x=r-r_w. The identical modulus is E_w+q_o*x*(2*b-x). Its first-moment correction is q_o*(2*r_w*b**3/3+5*b**4/12); its third-moment correction is q_o*(2*r_w**3*b**3/3+5*r_w**2*b**4/4+9*r_w*b**5/10+7*b**6/30). These are the archived formulas, not a changed outer profile.",
+        "The allocation primitive is A(t)=-t**3*(1-t)**3/6. The primitive of t*p(t) is B(t)=-t**4/8+2*t**5/5-5*t**6/12+t**7/7. Direct differentiation gives A'=p and B'=t*p. Direct rational evaluation gives A_0=A_1=B_0=0 and B_1=1/840.",
+        "The factored A_w assignment is exactly A(t_w) and makes its nonpositive sign explicit. B_w is evaluated by its finite polynomial; its sign is unrestricted as required by the interface.",
+        "Since r*dr=D2*dt/2 and r**2=r_i**2+D2*t, the allocation contributes c_alloc times the A increment to a first radial moment, and c_alloc times the increment of r_i**2*A+D2*B to a third radial moment. Evaluating these increments on the two intervals gives all four child branch assignments.",
+        "The endpoint zeros A_0,A_1,B_0 are evaluated constants whose terms have been eliminated from the branch expressions. B_1 remains explicitly used in the outer third moment. The primitive fields therefore have their stated integral semantics rather than serving only as labels.",
+        "Integrating the actual W kernels independently gives the H assignments. Because 2*W_aj=Kj and the baseline W identities also hold, 2*H_i_over_pi=J3_i and 2*H_o_over_pi=J3_o. The c_alloc/2 energy corrections are the algebraic evaluations of those energy kernels."
+      ],
+      "assembly_and_corrected_invariants": [
+        "The first-moment corrections cancel between the regions, so J1=J1_p. The third-moment corrections sum to c_alloc*D2*B_1=lambda_r*Delta*D2**2/1680, independently of the junction location.",
+        "Adding the branch energy coefficients gives H_g_over_pi=H_gp_over_pi+delta_J3/2 and 2*H_g_over_pi=J3. Both regions and both constituent contributions remain represented before this exact reduction.",
+        "The unchanged P1 and P3 evaluate the baseline moments. Consequently 4*h*J3 equals the archived third-moment right-hand side plus 4*h*delta_J3. Multiplication by 420 yields exactly the frozen 1680*h*J3 identity.",
+        "The parent obeys 60*h*(2*J3_p-R*J1_p)=Delta*Q_gain. Since J1 is unchanged, the child left-hand side adds 120*h*delta_J3. This gives 60*h*(2*J3-R*J1)=Delta*(Q_gain+lambda_r*h*D2**2/14), including at Delta=0 without division by contrast.",
+        "Thus the stored Q_gain remains a baseline diagnostic, while Q_gain_child is the corrected child expression. The equivalent denominator-cleared 840*h identity holds in every downstream graph.",
+        "All coefficients in Q_gain are positive, and a,b>0 with r_i>=0. Hence Q_gain>0 and Q_gain_child>=Q_gain>0. The corrected identity proves the retained child-versus-homogeneous inequalities; it does not impose or assume the separate mutation gain."
+      ],
+      "resource_conservation": [
+        "The affine fraction law and annular measure give fibre area divided by pi as (2*J1-E_m*D2)/(E_f-E_m), and matrix area divided by pi as (E_f*D2-2*J1)/(E_f-E_m). These are the implemented A_f_over_pi and A_m_over_pi laws, with separately stored parent counterparts.",
+        "The zero A endpoint increment proves the area integral of E_c-E_p is zero. Dividing by the same positive E_f-E_m proves zero change in integrated fibre fraction. This is the physical bridge from allocation to resource conservation, not an unsupported inference from equality of mean modulus.",
+        "Pointwise 0<=v_c<=1 and 0<=v_p<=1 prove nonnegative phase areas. The area equations give A_f_over_pi+A_m_over_pi=D2, the corresponding parent identity, and equality of each parent and child phase area.",
+        "Multiplication by pi*ell gives equal fibre and matrix volumes. For any fixed common densities rho_f and rho_m, mass=rho_f*V_f+rho_m*V_m is therefore identical. Absolute mass is not an additional requested readout, and no numerical density value or new parameter is required for this equality theorem."
+      ],
+      "section_and_test_preservation": [
+        "Under epsilon_zz=epsilon_0-y*kappa, section energy divided by pi is A_E_over_pi*epsilon_0**2/2-C_E_over_pi*epsilon_0*kappa+H_g_over_pi*kappa**2. Its genuine derivatives with respect to epsilon_0 and kappa give the axial resultant and bending moment divided by pi.",
+        "Radial symmetry makes C_E_over_pi=0; angular integration gives A_E_over_pi=2*J1. Since this is positive, zero axial resultant implies epsilon_0=0. With 2*H_g_over_pi=J3, the same coefficient supplies M=pi*J3*kappa and energy per unit length pi*J3*kappa**2/2.",
+        "The angular integral of the squared bending lever arm supplies pi, not pi/2. Thus B_g=pi*J3 agrees with the first line of primary Equation 22. The half in elastic energy remains separate and necessary.",
+        "The unchanged section map uses D4=D2*R to construct B_h_over_pi=R*J1/2 and H_h_over_pi=B_h_over_pi/2. Since J1 is conserved, the homogeneous companion remains unchanged.",
+        "Static equilibrium retains V'+q=0 and M'+V=0 together with M=B*w''. The shared test determines its normalized moment shape and positive finite K_BC=1/c2. Elastic work gives U=F**2*ell**3/(2*c2*B), and differentiation with respect to the work-conjugate force gives compliance ell**3/(c2*B).",
+        "Accordingly the implemented coefficients satisfy 2*H_Fg_times_pi=C_g_times_pi, 2*H_Fh_times_pi=C_h_times_pi and both normalized stiffness-compliance products equal one. The shared ell and c2 make the stiffness ratio equal the rigidity ratio.",
+        "No nonzero force, displacement or curvature is needed to define these response coefficients. No time evolution or material memory is added."
+      ],
+      "individual_map_admissibility": {
+        "f_profile": "Strict radial ordering gives positive a,b,h,D2 and 0<t_w<1. E_f-E_m>0 guards all mixture fractions. The weighted E_w is between E_i and E_o. Baseline q and W fields are nonnegative; K2,K4,W_a2,W_a4 are nonpositive; the other allocation coefficients are nonnegative. The factored A_w is nonpositive, B_w remains signed, and all stated coefficient, primitive and fraction equalities follow by substitution.",
+        "f_region_integrals": "The source graph fixes the complete actual kernels and primitive values. The integration calculation proves every target moment equality, including its correction, and all H equalities. Pointwise E_c>=E_i>0 makes all four child branch moments positive despite possibly negative individual corrections. The same reasoning gives positive parent branch moments. All carried source constraints remain unchanged.",
+        "f_radial_assembly": "Exact addition proves the baseline and corrected total-moment identities, energy identities and parent-child differences. The local bounds imply E_i*D2/2<=J1<=E_o*D2/2 and J3>=E_i*D4/4>0. The positive Q_gain_child proves 2*J3>=R*J1. The constituent bounds and affine mixture prove nonnegative phase areas and all inventory equalities.",
+        "f_section_pair": "Its source graph retains exact moment formulas over admissible controls, so the mean-modulus upper and lower bounds follow even though local profile fields are no longer carried. Positive D2,D4,R and J1 guard the mean and comparator construction. Geometry identities, zero coupling, positive comparator rigidity and its energy relation follow exactly. Corrected carried child identities are preserved without modifying this map.",
+        "f_static_test": "Positive ell,c2,J3,R,J1 and B_h_over_pi guard every reciprocal and the required ratio. The assignments prove all compliance, energy and stiffness equations, reciprocity, chi*B_h_over_pi=J3 and chi*S_h_over_pi=S_g_over_pi. The corrected gain identity proves chi>=1 and S_g_over_pi>=S_h_over_pi.",
+        "f_readout": "Positive moments, moduli and response coefficients give every terminal positivity condition. Literal substitution gives B_g=chi*B_h and ell**3*S_g=c2*B_g. The original terminal object is unchanged."
+      },
+      "endpoint_equality_and_actual_parent_comparison": {
+        "child_reference_equality": "Exact branch integration identifies the stored J1 and J3 with the independently defined child radial integrals. The unchanged section and readout formulas, with the corrected static chi, therefore give F_candidate=F_c^ref throughout the entire frozen augmented domain.",
+        "parent_evaluation": "The immutable supplied six-map archive is the comparator evaluation. The stored baseline coefficients, J1_ip,J1_op,J3_ip,J3_op,H_ip_over_pi and H_op_over_pi equal its original local and branch quantities. Its section construction and complete static test are evaluated with J1_p,J3_p and the same original controls, ell and c2; this yields F_parent=F_p^ref.",
+        "child_tuple": "(2*J1/D2, J3, pi*J3, pi*R*J1/2, 2*J3/(R*J1), c2*pi*J3/ell**3)",
+        "parent_tuple": "(2*J1_p/D2, J3_p, pi*J3_p, pi*R*J1_p/2, 2*J3_p/(R*J1_p), c2*pi*J3_p/ell**3)",
+        "six_readout_changes": [
+          "E_bar is unchanged.",
+          "J3 increases by delta_J3.",
+          "B_g increases by pi*delta_J3.",
+          "B_h is unchanged.",
+          "chi increases by 2*delta_J3/(R*J1_p).",
+          "S_g increases by c2*pi*delta_J3/ell**3."
+        ],
+        "primary_gain": "B_child-B_parent=pi*lambda_r*(E_o-E_i)*(r_o**2-r_i**2)**2/1680. It is strictly positive when lambda_r>0 and E_o>E_i, with neither strict inequality imposed on the full input domain.",
+        "response_ratios": "S_child/S_parent=1+delta_J3/J3_p and C_child/C_parent=J3_p/(J3_p+delta_J3). Both denominators are positive.",
+        "distinct_energy_protocols": "At fixed curvature, the energy-per-length difference is pi*delta_J3*kappa**2/2. At the same nonzero applied force, the total-energy ratio is the compliance ratio and is less than one under strict mutation benefit. At zero force both energies are zero.",
+        "diagnostic_distinction": "For positive endpoint contrast, chi is already greater than one in the graded parent. Child-over-parent strict improvement additionally requires positive lambda_r; it is not established merely by observing chi>1."
+      },
+      "restoration": [
+        "At lambda_r=0 the K and W_a allocation coefficients, gamma_v, c_alloc and delta_J3 vanish. The geometry and primitive evaluations may remain nonzero; they are additional coordinates forgotten by the restoration projection.",
+        "The actual local modulus, fraction, stress and energy then equal their parent fields. Every child branch moment and branch energy equals its stored parent counterpart, and J1=J1_p, J3=J3_p and H_g_over_pi=H_gp_over_pi.",
+        "Q_gain_child becomes Q_gain. The parent's exact gain identity proves that the new chi expression 2*J3_p/(R*J1_p) equals its archived expression 1+Delta*Q_gain/(60*h*R*J1_p).",
+        "The unchanged section map and readout, and all remaining static-test formulas, recover every original section quantity, compliance, energy coefficient, stiffness and terminal value.",
+        "For each interface, forgetting added coordinates gives stagewise commutation with the corresponding archived parent map at zero amplitude. This equality is on the augmented admissible input subset; removing the declared constituent restrictions and additions restores the original parent domain as well.",
+        "The restored parent need not be homogeneous. Separately, Delta=0 removes the mutation for every allowed lambda_r and gives the ordinary homogeneous limit."
+      ],
+      "nonempty_domain_and_dimensions": {
+        "witness": "For arbitrary R0>0 in metres and E0>0 in pascals, take r_i=R0, r_w=3*R0/2, r_o=2*R0, ell=200*R0, E_m=E0, E_i=2*E0, E_o=3*E0, E_f=4*E0, lambda_r=1/8, c2=3 and n=2. Then a=b=R0/2, D2=3*R0**2, t_w=5/12, v_i=1/3 and v_o=2/3. The guarded assignments extend this root witness through every required object.",
+        "physical_realization_of_witness": "A clamped-free end-load test has normalized moment shape 1-xi and K_BC=1/3. Fine enough reinforcement spacing and a sufficiently small force provide the stated continuum and small-strain, small-slope regime. This is an existence witness, not a fitted material or a restriction to c2=3.",
+        "local_units": "Baseline q_i,q_o,W_i2,W_o2 have units Pa/m**2 because they multiply squared radial distances. K2 through K5 and W_a2 through W_a5 have units Pa because t is dimensionless. The local stress and energy density consequently have units Pa and J/m**3.",
+        "moment_units": "The A and B primitive values are dimensionless. c_alloc has units N. Its first-moment correction has units N, and c_alloc*(r_i**2*A+D2*B) has units N*m**2. Thus delta_J3 has units Pa*m**4=N*m**2.",
+        "diagnostic_and_inventory_units": "P1 has units m**3; P3,Q_gain and Q_gain_child have units m**5. Dividing modulus-weighted area by E_f-E_m gives the phase areas in m**2. Multiplication by length gives volumes in m**3.",
+        "section_and_response_units": "A_E_over_pi is N; C_E_over_pi is N*m, including its dimensional zero assignment; rigidity and section H coefficients are N*m**2. Compliance and force-squared energy coefficients are m/N, stiffness is N/m, and the rigidity ratio is dimensionless.",
+        "guards": "No assignment divides by lambda_r, Delta or r_i. Every dimensional denominator used is positive on its source graph. Signed P1,P3,B_w and allocation coefficients retain their full frozen domains."
+      },
+      "literal_composition_and_category_laws": {
+        "composition": "F_candidate=f_readout composed with f_static_test composed with f_section_pair composed with f_radial_assembly composed with f_region_integrals composed with f_profile. Composition means literal substitution of the preceding assignment expressions into the next map.",
+        "identities": "For each admissible typed object X, id_X is coordinatewise identity. For every admissible f:X->Y, id_Y(f(x))=f(x)=f(id_X(x)); units and predicates are unchanged.",
+        "associativity": "For composable total functions f,g,k, both parenthesizations evaluate to k(g(f(x))). The domain-preservation arguments ensure that each intermediate value belongs to the next typed space.",
+        "actual_preservation_claim": "The composed evaluation equals the independent child reference and retains local stress-energy consistency, exact integrated axial and bending resultants, section energy on the prescribed strain family, and constituent inventories. It does not preserve the parent's rigidity under nonzero mutation; the change in that rigidity is the requested result.",
+        "physical_vs_compilation": "The physical structure consists of fibre and matrix contributions, two coherent radial regions, their section, and the beam with its support/load specification. Polynomial primitives, P1,P3,Q_gain and algebraic elimination are calculation representations, not extra physical constituents or hierarchy levels.",
+        "static_not_dynamical": "A wire substitutes a value. No dynamical morphism, state evolution, autonomous readout or time-derivative intertwining is claimed. The stress and resultant derivatives used here are genuine static energy derivatives under the declared constitutive model.",
+        "routes": "No independently supplied second child implementation is present, so routes is empty. The two radial regions add rather than define equal paths. Parent and child evaluations are generally unequal; zero-amplitude restoration is a conditional projection theorem, not a fabricated parallel route."
+      },
+      "physical_assumptions_and_scope": [
+        "The scale structure is fixed constituents, locally homogenized longitudinal elasticity, radial section mechanics and a prismatic static beam test. Effective constituent inputs close the finer material scales; no chemistry-to-modulus or processing-to-allocation law is silently assumed.",
+        "Assume fixed constituents and environment, axial alignment, perfect bonding, adequate load transfer and common longitudinal strain. The scalar mixture neglects additional transverse-constraint and Poisson-coupling corrections beyond the supplied effective axial energies.",
+        "Use continuum-scale distributions with reinforcement spacing small relative to both branch widths and section dimensions. The derived sufficient relative-gradient bound is 3*Delta/(h*E_i) times that spacing.",
+        "Assume reversible linear elasticity, small strains and slopes, Euler\u2013Bernoulli compatibility, negligible shear compliance and section distortion, uniform spanwise geometry and allocation, and zero axial resultant. Static force and moment balance remain present.",
+        "Assume operating loads do not cause splitting, debonding, yielding, local buckling or appreciable ovalization. Enhanced stiffness does not establish these failure margins.",
+        "The requested controls prescribe the allocation and test. Biological growth, wind generation, hurricane reconfiguration, MDF hot pressing, musical applications and source_2's optimization study are not missing stages of this prescribed-allocation-to-static-response calculation.",
+        "This is a conditional engineered-composite synthesis. The polynomial is a proposed design field, not a measured bamboo profile. No optimality, measured material performance or literature novelty is claimed."
+      ],
+      "verification_status": "The polynomial identities, domain preservation, conservation, gain and restoration above are analytical derivations. No executable verifier, patch engine, experimental test or byte-hash audit was run. The retained map records are reproduced without modification, but the supplied snapshot hash is provenance rather than an independently authenticated certificate. Parent certificates are not treated as child certificates."
+    },
+    "gaps": [
+      {
+        "subject": "Printed inconsistency in primary Equation 22",
+        "reason": "The first integral line gives B_g=pi*J3. The substituted next line contains an inconsistent extra factor one half. This composition uses the first line, consistent with angular integration, Equation 23 and the homogeneous limit. The legitimate one half in elastic energy is retained separately and the printing error is not absorbed into c2.",
+        "kind": "scope_note"
+      },
+      {
+        "subject": "Conditional material realization",
+        "reason": "The prescribed polynomial allocation is not a tested specimen profile. The required constituent bridge is supplied by source_2 Equation 9 and the explicit common-strain assumptions. A particular engineered implementation still requires checking constituent properties, bonding, alignment, phase-volume convention, continuum separation and elastic operating conditions. These are applicability requirements, not an unresolved constitutive function in the stated conditional model.",
+        "kind": "scope_note"
+      },
+      {
+        "subject": "Scalar boundary port and verification status",
+        "reason": "The preserved c2 port closes the requested scalar static response but does not specify complete spatial load, moment or deflection fields, which are not additional requested readouts. The equality and restoration claims are analytical. Executable verification, archive-byte checking and experimental validation have not been performed.",
+        "kind": "scope_note"
+      }
+    ],
+    "objects": [
+      {
+        "name": "design_controls",
+        "scale": "Prescribed effective axial material properties and annular geometry",
+        "fields": {
+          "r_i": "m",
+          "r_w": "m",
+          "r_o": "m",
+          "E_i": "Pa",
+          "E_o": "Pa"
+        },
+        "bounds": {
+          "r_i": [
+            0,
+            "inf"
+          ],
+          "r_w": [
+            0,
+            "inf"
+          ],
+          "r_o": [
+            0,
+            "inf"
+          ],
+          "E_i": [
+            0,
+            "inf"
+          ],
+          "E_o": [
+            0,
+            "inf"
+          ]
+        },
+        "conditions": [
+          "r_w > r_i",
+          "r_o > r_w",
+          "E_i > 0",
+          "E_o >= E_i",
+          "E_m <= E_i",
+          "E_o <= E_f"
+        ]
+      },
+      {
+        "name": "local_quadratic_profile",
+        "scale": "Matched radial profile and finite-coefficient local elastic constitutive kernels",
+        "fields": {
+          "r_i": "m",
+          "r_w": "m",
+          "r_o": "m",
+          "E_i": "Pa",
+          "E_o": "Pa",
+          "a": "m",
+          "b": "m",
+          "h": "m",
+          "Delta": "Pa",
+          "E_w": "Pa",
+          "q_i": "Pa/m**2",
+          "q_o": "Pa/m**2",
+          "W_i0": "Pa",
+          "W_i2": "Pa/m**2",
+          "W_o0": "Pa",
+          "W_o2": "Pa/m**2",
+          "D2": "m**2",
+          "t_w": "1",
+          "K2": "Pa",
+          "K3": "Pa",
+          "K4": "Pa",
+          "K5": "Pa",
+          "W_a2": "Pa",
+          "W_a3": "Pa",
+          "W_a4": "Pa",
+          "W_a5": "Pa",
+          "A_0": "1",
+          "A_1": "1",
+          "B_0": "1",
+          "B_1": "1",
+          "A_w": "1",
+          "B_w": "1",
+          "c_alloc": "N",
+          "v_i": "1",
+          "v_o": "1",
+          "gamma_v": "1"
+        },
+        "bounds": {
+          "r_i": [
+            0,
+            "inf"
+          ],
+          "r_w": [
+            0,
+            "inf"
+          ],
+          "r_o": [
+            0,
+            "inf"
+          ],
+          "E_i": [
+            0,
+            "inf"
+          ],
+          "E_o": [
+            0,
+            "inf"
+          ],
+          "a": [
+            0,
+            "inf"
+          ],
+          "b": [
+            0,
+            "inf"
+          ],
+          "h": [
+            0,
+            "inf"
+          ],
+          "Delta": [
+            0,
+            "inf"
+          ],
+          "E_w": [
+            0,
+            "inf"
+          ],
+          "q_i": [
+            0,
+            "inf"
+          ],
+          "q_o": [
+            0,
+            "inf"
+          ],
+          "W_i0": [
+            0,
+            "inf"
+          ],
+          "W_i2": [
+            0,
+            "inf"
+          ],
+          "W_o0": [
+            0,
+            "inf"
+          ],
+          "W_o2": [
+            0,
+            "inf"
+          ],
+          "D2": [
+            0,
+            "inf"
+          ],
+          "t_w": [
+            0,
+            1
+          ],
+          "K2": [
+            "-inf",
+            0
+          ],
+          "K3": [
+            0,
+            "inf"
+          ],
+          "K4": [
+            "-inf",
+            0
+          ],
+          "K5": [
+            0,
+            "inf"
+          ],
+          "W_a2": [
+            "-inf",
+            0
+          ],
+          "W_a3": [
+            0,
+            "inf"
+          ],
+          "W_a4": [
+            "-inf",
+            0
+          ],
+          "W_a5": [
+            0,
+            "inf"
+          ],
+          "A_0": [
+            0,
+            0
+          ],
+          "A_1": [
+            0,
+            0
+          ],
+          "B_0": [
+            0,
+            0
+          ],
+          "B_1": [
+            0,
+            "inf"
+          ],
+          "A_w": [
+            "-inf",
+            0
+          ],
+          "B_w": [
+            "-inf",
+            "inf"
+          ],
+          "c_alloc": [
+            0,
+            "inf"
+          ],
+          "v_i": [
+            0,
+            1
+          ],
+          "v_o": [
+            0,
+            1
+          ],
+          "gamma_v": [
+            0,
+            "inf"
+          ]
+        },
+        "conditions": [
+          "r_w > r_i",
+          "r_o > r_w",
+          "E_i > 0",
+          "E_o >= E_i",
+          "a == r_w-r_i",
+          "b == r_o-r_w",
+          "h == a+b",
+          "a > 0",
+          "b > 0",
+          "h > 0",
+          "Delta == E_o-E_i",
+          "h*E_w == b*E_i+a*E_o",
+          "a*h*q_i == Delta",
+          "b*h*q_o == Delta",
+          "E_w == E_i+q_i*a**2",
+          "E_w == E_o-q_o*b**2",
+          "q_i*a == q_o*b",
+          "E_w >= E_i",
+          "E_w <= E_o",
+          "2*W_i0 == E_i",
+          "2*W_i2 == q_i",
+          "2*W_o0 == E_o",
+          "2*W_o2 == q_o",
+          "E_m <= E_i",
+          "E_o <= E_f",
+          "D2 == r_o**2-r_i**2",
+          "D2 > 0",
+          "D2*t_w == r_w**2-r_i**2",
+          "t_w > 0",
+          "t_w < 1",
+          "2*K2 == -lambda_r*Delta",
+          "K3 == 2*lambda_r*Delta",
+          "2*K4 == -5*lambda_r*Delta",
+          "K5 == lambda_r*Delta",
+          "2*W_a2 == K2",
+          "2*W_a3 == K3",
+          "2*W_a4 == K4",
+          "2*W_a5 == K5",
+          "A_0 == 0",
+          "A_1 == 0",
+          "B_0 == 0",
+          "840*B_1 == 1",
+          "6*A_w == -t_w**3+3*t_w**4-3*t_w**5+t_w**6",
+          "840*B_w == -105*t_w**4+336*t_w**5-350*t_w**6+120*t_w**7",
+          "2*c_alloc == lambda_r*Delta*D2",
+          "2*c_alloc == K5*D2",
+          "(E_f-E_m)*v_i == E_i-E_m",
+          "(E_f-E_m)*v_o == E_o-E_m",
+          "(E_f-E_m)*gamma_v == lambda_r*Delta",
+          "v_o >= v_i"
+        ]
+      },
+      {
+        "name": "parallel_radial_contributions",
+        "scale": "Product of inner-region and outer-region radial stress-resultant and energy contributions",
+        "fields": {
+          "r_i": "m",
+          "r_w": "m",
+          "r_o": "m",
+          "E_i": "Pa",
+          "E_o": "Pa",
+          "a": "m",
+          "b": "m",
+          "h": "m",
+          "Delta": "Pa",
+          "E_w": "Pa",
+          "q_i": "Pa/m**2",
+          "q_o": "Pa/m**2",
+          "W_i0": "Pa",
+          "W_i2": "Pa/m**2",
+          "W_o0": "Pa",
+          "W_o2": "Pa/m**2",
+          "J1_i": "N",
+          "J1_o": "N",
+          "J3_i": "N*m**2",
+          "J3_o": "N*m**2",
+          "H_i_over_pi": "N*m**2",
+          "H_o_over_pi": "N*m**2",
+          "D2": "m**2",
+          "t_w": "1",
+          "K2": "Pa",
+          "K3": "Pa",
+          "K4": "Pa",
+          "K5": "Pa",
+          "W_a2": "Pa",
+          "W_a3": "Pa",
+          "W_a4": "Pa",
+          "W_a5": "Pa",
+          "A_0": "1",
+          "A_1": "1",
+          "B_0": "1",
+          "B_1": "1",
+          "A_w": "1",
+          "B_w": "1",
+          "c_alloc": "N",
+          "v_i": "1",
+          "v_o": "1",
+          "gamma_v": "1",
+          "J1_ip": "N",
+          "J1_op": "N",
+          "J3_ip": "N*m**2",
+          "J3_op": "N*m**2",
+          "H_ip_over_pi": "N*m**2",
+          "H_op_over_pi": "N*m**2"
+        },
+        "bounds": {
+          "r_i": [
+            0,
+            "inf"
+          ],
+          "r_w": [
+            0,
+            "inf"
+          ],
+          "r_o": [
+            0,
+            "inf"
+          ],
+          "E_i": [
+            0,
+            "inf"
+          ],
+          "E_o": [
+            0,
+            "inf"
+          ],
+          "a": [
+            0,
+            "inf"
+          ],
+          "b": [
+            0,
+            "inf"
+          ],
+          "h": [
+            0,
+            "inf"
+          ],
+          "Delta": [
+            0,
+            "inf"
+          ],
+          "E_w": [
+            0,
+            "inf"
+          ],
+          "q_i": [
+            0,
+            "inf"
+          ],
+          "q_o": [
+            0,
+            "inf"
+          ],
+          "W_i0": [
+            0,
+            "inf"
+          ],
+          "W_i2": [
+            0,
+            "inf"
+          ],
+          "W_o0": [
+            0,
+            "inf"
+          ],
+          "W_o2": [
+            0,
+            "inf"
+          ],
+          "J1_i": [
+            0,
+            "inf"
+          ],
+          "J1_o": [
+            0,
+            "inf"
+          ],
+          "J3_i": [
+            0,
+            "inf"
+          ],
+          "J3_o": [
+            0,
+            "inf"
+          ],
+          "H_i_over_pi": [
+            0,
+            "inf"
+          ],
+          "H_o_over_pi": [
+            0,
+            "inf"
+          ],
+          "D2": [
+            0,
+            "inf"
+          ],
+          "t_w": [
+            0,
+            1
+          ],
+          "K2": [
+            "-inf",
+            0
+          ],
+          "K3": [
+            0,
+            "inf"
+          ],
+          "K4": [
+            "-inf",
+            0
+          ],
+          "K5": [
+            0,
+            "inf"
+          ],
+          "W_a2": [
+            "-inf",
+            0
+          ],
+          "W_a3": [
+            0,
+            "inf"
+          ],
+          "W_a4": [
+            "-inf",
+            0
+          ],
+          "W_a5": [
+            0,
+            "inf"
+          ],
+          "A_0": [
+            0,
+            0
+          ],
+          "A_1": [
+            0,
+            0
+          ],
+          "B_0": [
+            0,
+            0
+          ],
+          "B_1": [
+            0,
+            "inf"
+          ],
+          "A_w": [
+            "-inf",
+            0
+          ],
+          "B_w": [
+            "-inf",
+            "inf"
+          ],
+          "c_alloc": [
+            0,
+            "inf"
+          ],
+          "v_i": [
+            0,
+            1
+          ],
+          "v_o": [
+            0,
+            1
+          ],
+          "gamma_v": [
+            0,
+            "inf"
+          ],
+          "J1_ip": [
+            0,
+            "inf"
+          ],
+          "J1_op": [
+            0,
+            "inf"
+          ],
+          "J3_ip": [
+            0,
+            "inf"
+          ],
+          "J3_op": [
+            0,
+            "inf"
+          ],
+          "H_ip_over_pi": [
+            0,
+            "inf"
+          ],
+          "H_op_over_pi": [
+            0,
+            "inf"
+          ]
+        },
+        "conditions": [
+          "r_w > r_i",
+          "r_o > r_w",
+          "E_i > 0",
+          "E_o >= E_i",
+          "a == r_w-r_i",
+          "b == r_o-r_w",
+          "h == a+b",
+          "a > 0",
+          "b > 0",
+          "h > 0",
+          "Delta == E_o-E_i",
+          "h*E_w == b*E_i+a*E_o",
+          "a*h*q_i == Delta",
+          "b*h*q_o == Delta",
+          "E_w == E_i+q_i*a**2",
+          "E_w == E_o-q_o*b**2",
+          "q_i*a == q_o*b",
+          "E_w >= E_i",
+          "E_w <= E_o",
+          "2*W_i0 == E_i",
+          "2*W_i2 == q_i",
+          "2*W_o0 == E_o",
+          "2*W_o2 == q_o",
+          "12*J1_i == 6*E_i*(r_w**2-r_i**2)+q_i*(4*r_i*a**3+3*a**4)+12*c_alloc*A_w",
+          "12*J1_o == 6*E_o*(r_o**2-r_w**2)-q_o*(4*r_o*b**3-3*b**4)-12*c_alloc*A_w",
+          "60*J3_i == 15*E_i*(r_w**4-r_i**4)+q_i*(20*r_i**3*a**3+45*r_i**2*a**4+36*r_i*a**5+10*a**6)+60*c_alloc*(r_i**2*A_w+D2*B_w)",
+          "60*J3_o == 15*E_o*(r_o**4-r_w**4)-q_o*(20*r_o**3*b**3-45*r_o**2*b**4+36*r_o*b**5-10*b**6)+60*c_alloc*(-r_i**2*A_w+D2*(B_1-B_w))",
+          "2*H_i_over_pi == J3_i",
+          "2*H_o_over_pi == J3_o",
+          "J1_i > 0",
+          "J1_o > 0",
+          "J3_i > 0",
+          "J3_o > 0",
+          "E_m <= E_i",
+          "E_o <= E_f",
+          "D2 == r_o**2-r_i**2",
+          "D2 > 0",
+          "D2*t_w == r_w**2-r_i**2",
+          "t_w > 0",
+          "t_w < 1",
+          "2*K2 == -lambda_r*Delta",
+          "K3 == 2*lambda_r*Delta",
+          "2*K4 == -5*lambda_r*Delta",
+          "K5 == lambda_r*Delta",
+          "2*W_a2 == K2",
+          "2*W_a3 == K3",
+          "2*W_a4 == K4",
+          "2*W_a5 == K5",
+          "A_0 == 0",
+          "A_1 == 0",
+          "B_0 == 0",
+          "840*B_1 == 1",
+          "6*A_w == -t_w**3+3*t_w**4-3*t_w**5+t_w**6",
+          "840*B_w == -105*t_w**4+336*t_w**5-350*t_w**6+120*t_w**7",
+          "2*c_alloc == lambda_r*Delta*D2",
+          "2*c_alloc == K5*D2",
+          "(E_f-E_m)*v_i == E_i-E_m",
+          "(E_f-E_m)*v_o == E_o-E_m",
+          "(E_f-E_m)*gamma_v == lambda_r*Delta",
+          "v_o >= v_i",
+          "12*J1_ip == 6*E_i*(r_w**2-r_i**2)+q_i*(4*r_i*a**3+3*a**4)",
+          "12*J1_op == 6*E_o*(r_o**2-r_w**2)-q_o*(4*r_o*b**3-3*b**4)",
+          "60*J3_ip == 15*E_i*(r_w**4-r_i**4)+q_i*(20*r_i**3*a**3+45*r_i**2*a**4+36*r_i*a**5+10*a**6)",
+          "60*J3_op == 15*E_o*(r_o**4-r_w**4)-q_o*(20*r_o**3*b**3-45*r_o**2*b**4+36*r_o*b**5-10*b**6)",
+          "J1_i == J1_ip+c_alloc*A_w",
+          "J1_o == J1_op-c_alloc*A_w",
+          "J3_i == J3_ip+c_alloc*(r_i**2*A_w+D2*B_w)",
+          "J3_o == J3_op+c_alloc*(-r_i**2*A_w+D2*(B_1-B_w))",
+          "2*H_ip_over_pi == J3_ip",
+          "2*H_op_over_pi == J3_op",
+          "J1_ip > 0",
+          "J1_op > 0",
+          "J3_ip > 0",
+          "J3_op > 0"
+        ]
+      },
+      {
+        "name": "integrated_radial_moments",
+        "scale": "Exact additive radial homogenization, retaining primitive moments and bending-energy coefficient",
+        "fields": {
+          "r_i": "m",
+          "r_w": "m",
+          "r_o": "m",
+          "E_i": "Pa",
+          "E_o": "Pa",
+          "a": "m",
+          "b": "m",
+          "h": "m",
+          "Delta": "Pa",
+          "P1": "m**3",
+          "P3": "m**5",
+          "J1": "N",
+          "J3": "N*m**2",
+          "H_g_over_pi": "N*m**2",
+          "Q_gain": "m**5",
+          "J1_p": "N",
+          "J3_p": "N*m**2",
+          "H_gp_over_pi": "N*m**2",
+          "delta_J3": "N*m**2",
+          "Q_gain_child": "m**5",
+          "A_f_over_pi": "m**2",
+          "A_fp_over_pi": "m**2",
+          "A_m_over_pi": "m**2",
+          "A_mp_over_pi": "m**2"
+        },
+        "bounds": {
+          "r_i": [
+            0,
+            "inf"
+          ],
+          "r_w": [
+            0,
+            "inf"
+          ],
+          "r_o": [
+            0,
+            "inf"
+          ],
+          "E_i": [
+            0,
+            "inf"
+          ],
+          "E_o": [
+            0,
+            "inf"
+          ],
+          "a": [
+            0,
+            "inf"
+          ],
+          "b": [
+            0,
+            "inf"
+          ],
+          "h": [
+            0,
+            "inf"
+          ],
+          "Delta": [
+            0,
+            "inf"
+          ],
+          "P1": [
+            "-inf",
+            "inf"
+          ],
+          "P3": [
+            "-inf",
+            "inf"
+          ],
+          "J1": [
+            0,
+            "inf"
+          ],
+          "J3": [
+            0,
+            "inf"
+          ],
+          "H_g_over_pi": [
+            0,
+            "inf"
+          ],
+          "Q_gain": [
+            0,
+            "inf"
+          ],
+          "J1_p": [
+            0,
+            "inf"
+          ],
+          "J3_p": [
+            0,
+            "inf"
+          ],
+          "H_gp_over_pi": [
+            0,
+            "inf"
+          ],
+          "delta_J3": [
+            0,
+            "inf"
+          ],
+          "Q_gain_child": [
+            0,
+            "inf"
+          ],
+          "A_f_over_pi": [
+            0,
+            "inf"
+          ],
+          "A_fp_over_pi": [
+            0,
+            "inf"
+          ],
+          "A_m_over_pi": [
+            0,
+            "inf"
+          ],
+          "A_mp_over_pi": [
+            0,
+            "inf"
+          ]
+        },
+        "conditions": [
+          "r_w > r_i",
+          "r_o > r_w",
+          "E_i > 0",
+          "E_o >= E_i",
+          "a == r_w-r_i",
+          "b == r_o-r_w",
+          "h == a+b",
+          "a > 0",
+          "b > 0",
+          "h > 0",
+          "Delta == E_o-E_i",
+          "12*P1 == 4*r_i*a**2+3*a**3-4*r_o*b**2+3*b**3",
+          "60*P3 == 20*r_i**3*a**2+45*r_i**2*a**3+36*r_i*a**4+10*a**5-20*r_o**3*b**2+45*r_o**2*b**3-36*r_o*b**4+10*b**5",
+          "2*h*J1 == h*(E_i*(r_w**2-r_i**2)+E_o*(r_o**2-r_w**2))+2*Delta*P1",
+          "1680*h*J3 == 420*h*(E_i*(r_w**4-r_i**4)+E_o*(r_o**4-r_w**4))+1680*Delta*P3+lambda_r*h*Delta*(r_o**2-r_i**2)**2",
+          "2*H_g_over_pi == J3",
+          "Q_gain == 20*r_i**2*(a**3+4*a**2*b+4*a*b**2+b**3)+r_i*(22*a**4+110*a**3*b+160*a**2*b**2+90*a*b**3+18*b**4)+5*a**5+30*a**4*b+55*a**3*b**2+45*a**2*b**3+18*a*b**4+3*b**5",
+          "840*h*(2*J3-(r_o**2+r_i**2)*J1) == Delta*(14*Q_gain+lambda_r*h*(r_o**2-r_i**2)**2)",
+          "Q_gain > 0",
+          "J1 > 0",
+          "J3 > 0",
+          "2*J1 >= E_i*(r_o**2-r_i**2)",
+          "4*J3 >= E_i*(r_o**4-r_i**4)",
+          "2*J3 >= (r_o**2+r_i**2)*J1",
+          "E_m <= E_i",
+          "E_o <= E_f",
+          "J1 == J1_p",
+          "1680*delta_J3 == lambda_r*Delta*(r_o**2-r_i**2)**2",
+          "J3 == J3_p+delta_J3",
+          "2*H_gp_over_pi == J3_p",
+          "2*H_g_over_pi == 2*H_gp_over_pi+delta_J3",
+          "J1_p > 0",
+          "J3_p > 0",
+          "2*h*J1_p == h*(E_i*(r_w**2-r_i**2)+E_o*(r_o**2-r_w**2))+2*Delta*P1",
+          "4*h*J3_p == h*(E_i*(r_w**4-r_i**4)+E_o*(r_o**4-r_w**4))+4*Delta*P3",
+          "60*h*(2*J3_p-(r_o**2+r_i**2)*J1_p) == Delta*Q_gain",
+          "14*Q_gain_child == 14*Q_gain+lambda_r*h*(r_o**2-r_i**2)**2",
+          "60*h*(2*J3-(r_o**2+r_i**2)*J1) == Delta*Q_gain_child",
+          "Q_gain_child > 0",
+          "(E_f-E_m)*A_f_over_pi == 2*J1-E_m*(r_o**2-r_i**2)",
+          "(E_f-E_m)*A_fp_over_pi == 2*J1_p-E_m*(r_o**2-r_i**2)",
+          "(E_f-E_m)*A_m_over_pi == E_f*(r_o**2-r_i**2)-2*J1",
+          "(E_f-E_m)*A_mp_over_pi == E_f*(r_o**2-r_i**2)-2*J1_p",
+          "A_f_over_pi+A_m_over_pi == r_o**2-r_i**2",
+          "A_fp_over_pi+A_mp_over_pi == r_o**2-r_i**2",
+          "A_f_over_pi == A_fp_over_pi",
+          "A_m_over_pi == A_mp_over_pi"
+        ]
+      },
+      {
+        "name": "matched_section_pair",
+        "scale": "Product of graded-section and equal-mean-modulus homogeneous-section constitutive kernels",
+        "fields": {
+          "r_i": "m",
+          "r_w": "m",
+          "r_o": "m",
+          "E_i": "Pa",
+          "E_o": "Pa",
+          "a": "m",
+          "b": "m",
+          "h": "m",
+          "Delta": "Pa",
+          "P1": "m**3",
+          "P3": "m**5",
+          "J1": "N",
+          "J3": "N*m**2",
+          "H_g_over_pi": "N*m**2",
+          "Q_gain": "m**5",
+          "D2": "m**2",
+          "D4": "m**4",
+          "R": "m**2",
+          "E_bar": "Pa",
+          "I_over_pi": "m**4",
+          "A_E_over_pi": "N",
+          "C_E_over_pi": "N*m",
+          "B_h_over_pi": "N*m**2",
+          "H_h_over_pi": "N*m**2"
+        },
+        "bounds": {
+          "r_i": [
+            0,
+            "inf"
+          ],
+          "r_w": [
+            0,
+            "inf"
+          ],
+          "r_o": [
+            0,
+            "inf"
+          ],
+          "E_i": [
+            0,
+            "inf"
+          ],
+          "E_o": [
+            0,
+            "inf"
+          ],
+          "a": [
+            0,
+            "inf"
+          ],
+          "b": [
+            0,
+            "inf"
+          ],
+          "h": [
+            0,
+            "inf"
+          ],
+          "Delta": [
+            0,
+            "inf"
+          ],
+          "P1": [
+            "-inf",
+            "inf"
+          ],
+          "P3": [
+            "-inf",
+            "inf"
+          ],
+          "J1": [
+            0,
+            "inf"
+          ],
+          "J3": [
+            0,
+            "inf"
+          ],
+          "H_g_over_pi": [
+            0,
+            "inf"
+          ],
+          "Q_gain": [
+            0,
+            "inf"
+          ],
+          "D2": [
+            0,
+            "inf"
+          ],
+          "D4": [
+            0,
+            "inf"
+          ],
+          "R": [
+            0,
+            "inf"
+          ],
+          "E_bar": [
+            0,
+            "inf"
+          ],
+          "I_over_pi": [
+            0,
+            "inf"
+          ],
+          "A_E_over_pi": [
+            0,
+            "inf"
+          ],
+          "C_E_over_pi": [
+            0,
+            0
+          ],
+          "B_h_over_pi": [
+            0,
+            "inf"
+          ],
+          "H_h_over_pi": [
+            0,
+            "inf"
+          ]
+        },
+        "conditions": [
+          "r_w > r_i",
+          "r_o > r_w",
+          "E_i > 0",
+          "E_o >= E_i",
+          "a == r_w-r_i",
+          "b == r_o-r_w",
+          "h == a+b",
+          "a > 0",
+          "b > 0",
+          "h > 0",
+          "Delta == E_o-E_i",
+          "12*P1 == 4*r_i*a**2+3*a**3-4*r_o*b**2+3*b**3",
+          "60*P3 == 20*r_i**3*a**2+45*r_i**2*a**3+36*r_i*a**4+10*a**5-20*r_o**3*b**2+45*r_o**2*b**3-36*r_o*b**4+10*b**5",
+          "2*h*J1 == h*(E_i*(r_w**2-r_i**2)+E_o*(r_o**2-r_w**2))+2*Delta*P1",
+          "1680*h*J3 == 420*h*(E_i*(r_w**4-r_i**4)+E_o*(r_o**4-r_w**4))+1680*Delta*P3+lambda_r*h*Delta*(r_o**2-r_i**2)**2",
+          "2*H_g_over_pi == J3",
+          "Q_gain == 20*r_i**2*(a**3+4*a**2*b+4*a*b**2+b**3)+r_i*(22*a**4+110*a**3*b+160*a**2*b**2+90*a*b**3+18*b**4)+5*a**5+30*a**4*b+55*a**3*b**2+45*a**2*b**3+18*a*b**4+3*b**5",
+          "840*h*(2*J3-(r_o**2+r_i**2)*J1) == Delta*(14*Q_gain+lambda_r*h*(r_o**2-r_i**2)**2)",
+          "Q_gain > 0",
+          "J1 > 0",
+          "J3 > 0",
+          "2*J1 >= E_i*(r_o**2-r_i**2)",
+          "4*J3 >= E_i*(r_o**4-r_i**4)",
+          "D2 == r_o**2-r_i**2",
+          "D4 == r_o**4-r_i**4",
+          "R == r_o**2+r_i**2",
+          "D4 == D2*R",
+          "D2 > 0",
+          "D4 > 0",
+          "R > 0",
+          "E_bar*D2 == 2*J1",
+          "E_bar >= E_i",
+          "E_bar <= E_o",
+          "4*I_over_pi == D4",
+          "I_over_pi > 0",
+          "A_E_over_pi == 2*J1",
+          "A_E_over_pi == E_bar*D2",
+          "C_E_over_pi == 0",
+          "B_h_over_pi == E_bar*I_over_pi",
+          "2*B_h_over_pi == R*J1",
+          "B_h_over_pi > 0",
+          "2*H_h_over_pi == B_h_over_pi",
+          "J3 >= B_h_over_pi",
+          "H_g_over_pi >= H_h_over_pi",
+          "E_m <= E_i",
+          "E_o <= E_f"
+        ]
+      },
+      {
+        "name": "matched_static_test",
+        "scale": "Shared equilibrium-test port and parallel graded/comparator compliance, energy and stiffness kernels",
+        "fields": {
+          "r_i": "m",
+          "r_w": "m",
+          "r_o": "m",
+          "E_i": "Pa",
+          "E_o": "Pa",
+          "a": "m",
+          "b": "m",
+          "h": "m",
+          "Delta": "Pa",
+          "P1": "m**3",
+          "P3": "m**5",
+          "J1": "N",
+          "J3": "N*m**2",
+          "H_g_over_pi": "N*m**2",
+          "Q_gain": "m**5",
+          "D2": "m**2",
+          "D4": "m**4",
+          "R": "m**2",
+          "E_bar": "Pa",
+          "I_over_pi": "m**4",
+          "A_E_over_pi": "N",
+          "C_E_over_pi": "N*m",
+          "B_h_over_pi": "N*m**2",
+          "H_h_over_pi": "N*m**2",
+          "K_BC": "1",
+          "C_g_times_pi": "m/N",
+          "C_h_times_pi": "m/N",
+          "H_Fg_times_pi": "m/N",
+          "H_Fh_times_pi": "m/N",
+          "S_g_over_pi": "N/m",
+          "S_h_over_pi": "N/m",
+          "chi": "1"
+        },
+        "bounds": {
+          "r_i": [
+            0,
+            "inf"
+          ],
+          "r_w": [
+            0,
+            "inf"
+          ],
+          "r_o": [
+            0,
+            "inf"
+          ],
+          "E_i": [
+            0,
+            "inf"
+          ],
+          "E_o": [
+            0,
+            "inf"
+          ],
+          "a": [
+            0,
+            "inf"
+          ],
+          "b": [
+            0,
+            "inf"
+          ],
+          "h": [
+            0,
+            "inf"
+          ],
+          "Delta": [
+            0,
+            "inf"
+          ],
+          "P1": [
+            "-inf",
+            "inf"
+          ],
+          "P3": [
+            "-inf",
+            "inf"
+          ],
+          "J1": [
+            0,
+            "inf"
+          ],
+          "J3": [
+            0,
+            "inf"
+          ],
+          "H_g_over_pi": [
+            0,
+            "inf"
+          ],
+          "Q_gain": [
+            0,
+            "inf"
+          ],
+          "D2": [
+            0,
+            "inf"
+          ],
+          "D4": [
+            0,
+            "inf"
+          ],
+          "R": [
+            0,
+            "inf"
+          ],
+          "E_bar": [
+            0,
+            "inf"
+          ],
+          "I_over_pi": [
+            0,
+            "inf"
+          ],
+          "A_E_over_pi": [
+            0,
+            "inf"
+          ],
+          "C_E_over_pi": [
+            0,
+            0
+          ],
+          "B_h_over_pi": [
+            0,
+            "inf"
+          ],
+          "H_h_over_pi": [
+            0,
+            "inf"
+          ],
+          "K_BC": [
+            0,
+            "inf"
+          ],
+          "C_g_times_pi": [
+            0,
+            "inf"
+          ],
+          "C_h_times_pi": [
+            0,
+            "inf"
+          ],
+          "H_Fg_times_pi": [
+            0,
+            "inf"
+          ],
+          "H_Fh_times_pi": [
+            0,
+            "inf"
+          ],
+          "S_g_over_pi": [
+            0,
+            "inf"
+          ],
+          "S_h_over_pi": [
+            0,
+            "inf"
+          ],
+          "chi": [
+            1,
+            "inf"
+          ]
+        },
+        "conditions": [
+          "r_w > r_i",
+          "r_o > r_w",
+          "E_i > 0",
+          "E_o >= E_i",
+          "a == r_w-r_i",
+          "b == r_o-r_w",
+          "h == a+b",
+          "a > 0",
+          "b > 0",
+          "h > 0",
+          "Delta == E_o-E_i",
+          "12*P1 == 4*r_i*a**2+3*a**3-4*r_o*b**2+3*b**3",
+          "60*P3 == 20*r_i**3*a**2+45*r_i**2*a**3+36*r_i*a**4+10*a**5-20*r_o**3*b**2+45*r_o**2*b**3-36*r_o*b**4+10*b**5",
+          "2*h*J1 == h*(E_i*(r_w**2-r_i**2)+E_o*(r_o**2-r_w**2))+2*Delta*P1",
+          "1680*h*J3 == 420*h*(E_i*(r_w**4-r_i**4)+E_o*(r_o**4-r_w**4))+1680*Delta*P3+lambda_r*h*Delta*(r_o**2-r_i**2)**2",
+          "2*H_g_over_pi == J3",
+          "Q_gain == 20*r_i**2*(a**3+4*a**2*b+4*a*b**2+b**3)+r_i*(22*a**4+110*a**3*b+160*a**2*b**2+90*a*b**3+18*b**4)+5*a**5+30*a**4*b+55*a**3*b**2+45*a**2*b**3+18*a*b**4+3*b**5",
+          "840*h*(2*J3-(r_o**2+r_i**2)*J1) == Delta*(14*Q_gain+lambda_r*h*(r_o**2-r_i**2)**2)",
+          "Q_gain > 0",
+          "J1 > 0",
+          "J3 > 0",
+          "2*J1 >= E_i*(r_o**2-r_i**2)",
+          "4*J3 >= E_i*(r_o**4-r_i**4)",
+          "D2 == r_o**2-r_i**2",
+          "D4 == r_o**4-r_i**4",
+          "R == r_o**2+r_i**2",
+          "D4 == D2*R",
+          "D2 > 0",
+          "D4 > 0",
+          "R > 0",
+          "E_bar*D2 == 2*J1",
+          "E_bar >= E_i",
+          "E_bar <= E_o",
+          "4*I_over_pi == D4",
+          "I_over_pi > 0",
+          "A_E_over_pi == 2*J1",
+          "A_E_over_pi == E_bar*D2",
+          "C_E_over_pi == 0",
+          "B_h_over_pi == E_bar*I_over_pi",
+          "2*B_h_over_pi == R*J1",
+          "B_h_over_pi > 0",
+          "2*H_h_over_pi == B_h_over_pi",
+          "J3 >= B_h_over_pi",
+          "H_g_over_pi >= H_h_over_pi",
+          "c2*K_BC == 1",
+          "K_BC > 0",
+          "J3*C_g_times_pi == K_BC*ell**3",
+          "B_h_over_pi*C_h_times_pi == K_BC*ell**3",
+          "C_g_times_pi > 0",
+          "C_h_times_pi > 0",
+          "2*H_Fg_times_pi == C_g_times_pi",
+          "2*H_Fh_times_pi == C_h_times_pi",
+          "ell**3*S_g_over_pi == c2*J3",
+          "ell**3*S_h_over_pi == c2*B_h_over_pi",
+          "S_g_over_pi > 0",
+          "S_h_over_pi > 0",
+          "S_g_over_pi*C_g_times_pi == 1",
+          "S_h_over_pi*C_h_times_pi == 1",
+          "chi*B_h_over_pi == J3",
+          "chi*S_h_over_pi == S_g_over_pi",
+          "S_g_over_pi >= S_h_over_pi",
+          "E_m <= E_i",
+          "E_o <= E_f"
+        ]
+      },
+      {
+        "name": "bending_readouts",
+        "scale": "Terminal observation type for the six requested source-defined quantities",
+        "fields": {
+          "E_bar": "Pa",
+          "J3": "N*m**2",
+          "B_g": "N*m**2",
+          "B_h": "N*m**2",
+          "chi": "1",
+          "S_g": "N/m"
+        },
+        "bounds": {
+          "E_bar": [
+            0,
+            "inf"
+          ],
+          "J3": [
+            0,
+            "inf"
+          ],
+          "B_g": [
+            0,
+            "inf"
+          ],
+          "B_h": [
+            0,
+            "inf"
+          ],
+          "chi": [
+            1,
+            "inf"
+          ],
+          "S_g": [
+            0,
+            "inf"
+          ]
+        },
+        "conditions": [
+          "E_bar > 0",
+          "J3 > 0",
+          "B_g > 0",
+          "B_h > 0",
+          "S_g > 0",
+          "B_g == chi*B_h",
+          "ell**3*S_g == c2*B_g"
+        ]
+      }
+    ],
+    "params": {
+      "ell": {
+        "unit": "m",
+        "bounds": [
+          0,
+          "inf"
+        ]
+      },
+      "c2": {
+        "unit": "1",
+        "bounds": [
+          0,
+          "inf"
+        ]
+      },
+      "n": {
+        "unit": "1",
+        "bounds": [
+          2,
+          2
+        ]
+      },
+      "lambda_r": {
+        "unit": "1",
+        "bounds": [
+          0,
+          0.25
+        ]
+      },
+      "E_m": {
+        "unit": "Pa",
+        "bounds": [
+          0,
+          "inf"
+        ]
+      },
+      "E_f": {
+        "unit": "Pa",
+        "bounds": [
+          0,
+          "inf"
+        ]
+      }
+    },
+    "conditions": [
+      "ell > 0",
+      "c2 > 0",
+      "n == 2",
+      "E_m > 0",
+      "E_f > E_m"
+    ]
+  },
+  "reference": {
+    "objects": [
+      {
+        "name": "design_controls",
+        "scale": "Prescribed effective axial material properties and annular geometry",
+        "fields": {
+          "r_i": "m",
+          "r_w": "m",
+          "r_o": "m",
+          "E_i": "Pa",
+          "E_o": "Pa"
+        },
+        "bounds": {
+          "r_i": [
+            0,
+            "inf"
+          ],
+          "r_w": [
+            0,
+            "inf"
+          ],
+          "r_o": [
+            0,
+            "inf"
+          ],
+          "E_i": [
+            0,
+            "inf"
+          ],
+          "E_o": [
+            0,
+            "inf"
+          ]
+        },
+        "conditions": [
+          "r_w > r_i",
+          "r_o > r_w",
+          "E_i > 0",
+          "E_o >= E_i",
+          "E_m <= E_i",
+          "E_o <= E_f"
+        ]
+      },
+      {
+        "name": "local_quadratic_profile",
+        "scale": "Matched radial profile and finite-coefficient local elastic constitutive kernels",
+        "fields": {
+          "r_i": "m",
+          "r_w": "m",
+          "r_o": "m",
+          "E_i": "Pa",
+          "E_o": "Pa",
+          "a": "m",
+          "b": "m",
+          "h": "m",
+          "Delta": "Pa",
+          "E_w": "Pa",
+          "q_i": "Pa/m**2",
+          "q_o": "Pa/m**2",
+          "W_i0": "Pa",
+          "W_i2": "Pa/m**2",
+          "W_o0": "Pa",
+          "W_o2": "Pa/m**2",
+          "D2": "m**2",
+          "t_w": "1",
+          "K2": "Pa",
+          "K3": "Pa",
+          "K4": "Pa",
+          "K5": "Pa",
+          "W_a2": "Pa",
+          "W_a3": "Pa",
+          "W_a4": "Pa",
+          "W_a5": "Pa",
+          "A_0": "1",
+          "A_1": "1",
+          "B_0": "1",
+          "B_1": "1",
+          "A_w": "1",
+          "B_w": "1",
+          "c_alloc": "N",
+          "v_i": "1",
+          "v_o": "1",
+          "gamma_v": "1"
+        },
+        "bounds": {
+          "r_i": [
+            0,
+            "inf"
+          ],
+          "r_w": [
+            0,
+            "inf"
+          ],
+          "r_o": [
+            0,
+            "inf"
+          ],
+          "E_i": [
+            0,
+            "inf"
+          ],
+          "E_o": [
+            0,
+            "inf"
+          ],
+          "a": [
+            0,
+            "inf"
+          ],
+          "b": [
+            0,
+            "inf"
+          ],
+          "h": [
+            0,
+            "inf"
+          ],
+          "Delta": [
+            0,
+            "inf"
+          ],
+          "E_w": [
+            0,
+            "inf"
+          ],
+          "q_i": [
+            0,
+            "inf"
+          ],
+          "q_o": [
+            0,
+            "inf"
+          ],
+          "W_i0": [
+            0,
+            "inf"
+          ],
+          "W_i2": [
+            0,
+            "inf"
+          ],
+          "W_o0": [
+            0,
+            "inf"
+          ],
+          "W_o2": [
+            0,
+            "inf"
+          ],
+          "D2": [
+            0,
+            "inf"
+          ],
+          "t_w": [
+            0,
+            1
+          ],
+          "K2": [
+            "-inf",
+            0
+          ],
+          "K3": [
+            0,
+            "inf"
+          ],
+          "K4": [
+            "-inf",
+            0
+          ],
+          "K5": [
+            0,
+            "inf"
+          ],
+          "W_a2": [
+            "-inf",
+            0
+          ],
+          "W_a3": [
+            0,
+            "inf"
+          ],
+          "W_a4": [
+            "-inf",
+            0
+          ],
+          "W_a5": [
+            0,
+            "inf"
+          ],
+          "A_0": [
+            0,
+            0
+          ],
+          "A_1": [
+            0,
+            0
+          ],
+          "B_0": [
+            0,
+            0
+          ],
+          "B_1": [
+            0,
+            "inf"
+          ],
+          "A_w": [
+            "-inf",
+            0
+          ],
+          "B_w": [
+            "-inf",
+            "inf"
+          ],
+          "c_alloc": [
+            0,
+            "inf"
+          ],
+          "v_i": [
+            0,
+            1
+          ],
+          "v_o": [
+            0,
+            1
+          ],
+          "gamma_v": [
+            0,
+            "inf"
+          ]
+        },
+        "conditions": [
+          "r_w > r_i",
+          "r_o > r_w",
+          "E_i > 0",
+          "E_o >= E_i",
+          "a == r_w-r_i",
+          "b == r_o-r_w",
+          "h == a+b",
+          "a > 0",
+          "b > 0",
+          "h > 0",
+          "Delta == E_o-E_i",
+          "h*E_w == b*E_i+a*E_o",
+          "a*h*q_i == Delta",
+          "b*h*q_o == Delta",
+          "E_w == E_i+q_i*a**2",
+          "E_w == E_o-q_o*b**2",
+          "q_i*a == q_o*b",
+          "E_w >= E_i",
+          "E_w <= E_o",
+          "2*W_i0 == E_i",
+          "2*W_i2 == q_i",
+          "2*W_o0 == E_o",
+          "2*W_o2 == q_o",
+          "E_m <= E_i",
+          "E_o <= E_f",
+          "D2 == r_o**2-r_i**2",
+          "D2 > 0",
+          "D2*t_w == r_w**2-r_i**2",
+          "t_w > 0",
+          "t_w < 1",
+          "2*K2 == -lambda_r*Delta",
+          "K3 == 2*lambda_r*Delta",
+          "2*K4 == -5*lambda_r*Delta",
+          "K5 == lambda_r*Delta",
+          "2*W_a2 == K2",
+          "2*W_a3 == K3",
+          "2*W_a4 == K4",
+          "2*W_a5 == K5",
+          "A_0 == 0",
+          "A_1 == 0",
+          "B_0 == 0",
+          "840*B_1 == 1",
+          "6*A_w == -t_w**3+3*t_w**4-3*t_w**5+t_w**6",
+          "840*B_w == -105*t_w**4+336*t_w**5-350*t_w**6+120*t_w**7",
+          "2*c_alloc == lambda_r*Delta*D2",
+          "2*c_alloc == K5*D2",
+          "(E_f-E_m)*v_i == E_i-E_m",
+          "(E_f-E_m)*v_o == E_o-E_m",
+          "(E_f-E_m)*gamma_v == lambda_r*Delta",
+          "v_o >= v_i"
+        ]
+      },
+      {
+        "name": "parallel_radial_contributions",
+        "scale": "Product of inner-region and outer-region radial stress-resultant and energy contributions",
+        "fields": {
+          "r_i": "m",
+          "r_w": "m",
+          "r_o": "m",
+          "E_i": "Pa",
+          "E_o": "Pa",
+          "a": "m",
+          "b": "m",
+          "h": "m",
+          "Delta": "Pa",
+          "E_w": "Pa",
+          "q_i": "Pa/m**2",
+          "q_o": "Pa/m**2",
+          "W_i0": "Pa",
+          "W_i2": "Pa/m**2",
+          "W_o0": "Pa",
+          "W_o2": "Pa/m**2",
+          "J1_i": "N",
+          "J1_o": "N",
+          "J3_i": "N*m**2",
+          "J3_o": "N*m**2",
+          "H_i_over_pi": "N*m**2",
+          "H_o_over_pi": "N*m**2",
+          "D2": "m**2",
+          "t_w": "1",
+          "K2": "Pa",
+          "K3": "Pa",
+          "K4": "Pa",
+          "K5": "Pa",
+          "W_a2": "Pa",
+          "W_a3": "Pa",
+          "W_a4": "Pa",
+          "W_a5": "Pa",
+          "A_0": "1",
+          "A_1": "1",
+          "B_0": "1",
+          "B_1": "1",
+          "A_w": "1",
+          "B_w": "1",
+          "c_alloc": "N",
+          "v_i": "1",
+          "v_o": "1",
+          "gamma_v": "1",
+          "J1_ip": "N",
+          "J1_op": "N",
+          "J3_ip": "N*m**2",
+          "J3_op": "N*m**2",
+          "H_ip_over_pi": "N*m**2",
+          "H_op_over_pi": "N*m**2"
+        },
+        "bounds": {
+          "r_i": [
+            0,
+            "inf"
+          ],
+          "r_w": [
+            0,
+            "inf"
+          ],
+          "r_o": [
+            0,
+            "inf"
+          ],
+          "E_i": [
+            0,
+            "inf"
+          ],
+          "E_o": [
+            0,
+            "inf"
+          ],
+          "a": [
+            0,
+            "inf"
+          ],
+          "b": [
+            0,
+            "inf"
+          ],
+          "h": [
+            0,
+            "inf"
+          ],
+          "Delta": [
+            0,
+            "inf"
+          ],
+          "E_w": [
+            0,
+            "inf"
+          ],
+          "q_i": [
+            0,
+            "inf"
+          ],
+          "q_o": [
+            0,
+            "inf"
+          ],
+          "W_i0": [
+            0,
+            "inf"
+          ],
+          "W_i2": [
+            0,
+            "inf"
+          ],
+          "W_o0": [
+            0,
+            "inf"
+          ],
+          "W_o2": [
+            0,
+            "inf"
+          ],
+          "J1_i": [
+            0,
+            "inf"
+          ],
+          "J1_o": [
+            0,
+            "inf"
+          ],
+          "J3_i": [
+            0,
+            "inf"
+          ],
+          "J3_o": [
+            0,
+            "inf"
+          ],
+          "H_i_over_pi": [
+            0,
+            "inf"
+          ],
+          "H_o_over_pi": [
+            0,
+            "inf"
+          ],
+          "D2": [
+            0,
+            "inf"
+          ],
+          "t_w": [
+            0,
+            1
+          ],
+          "K2": [
+            "-inf",
+            0
+          ],
+          "K3": [
+            0,
+            "inf"
+          ],
+          "K4": [
+            "-inf",
+            0
+          ],
+          "K5": [
+            0,
+            "inf"
+          ],
+          "W_a2": [
+            "-inf",
+            0
+          ],
+          "W_a3": [
+            0,
+            "inf"
+          ],
+          "W_a4": [
+            "-inf",
+            0
+          ],
+          "W_a5": [
+            0,
+            "inf"
+          ],
+          "A_0": [
+            0,
+            0
+          ],
+          "A_1": [
+            0,
+            0
+          ],
+          "B_0": [
+            0,
+            0
+          ],
+          "B_1": [
+            0,
+            "inf"
+          ],
+          "A_w": [
+            "-inf",
+            0
+          ],
+          "B_w": [
+            "-inf",
+            "inf"
+          ],
+          "c_alloc": [
+            0,
+            "inf"
+          ],
+          "v_i": [
+            0,
+            1
+          ],
+          "v_o": [
+            0,
+            1
+          ],
+          "gamma_v": [
+            0,
+            "inf"
+          ],
+          "J1_ip": [
+            0,
+            "inf"
+          ],
+          "J1_op": [
+            0,
+            "inf"
+          ],
+          "J3_ip": [
+            0,
+            "inf"
+          ],
+          "J3_op": [
+            0,
+            "inf"
+          ],
+          "H_ip_over_pi": [
+            0,
+            "inf"
+          ],
+          "H_op_over_pi": [
+            0,
+            "inf"
+          ]
+        },
+        "conditions": [
+          "r_w > r_i",
+          "r_o > r_w",
+          "E_i > 0",
+          "E_o >= E_i",
+          "a == r_w-r_i",
+          "b == r_o-r_w",
+          "h == a+b",
+          "a > 0",
+          "b > 0",
+          "h > 0",
+          "Delta == E_o-E_i",
+          "h*E_w == b*E_i+a*E_o",
+          "a*h*q_i == Delta",
+          "b*h*q_o == Delta",
+          "E_w == E_i+q_i*a**2",
+          "E_w == E_o-q_o*b**2",
+          "q_i*a == q_o*b",
+          "E_w >= E_i",
+          "E_w <= E_o",
+          "2*W_i0 == E_i",
+          "2*W_i2 == q_i",
+          "2*W_o0 == E_o",
+          "2*W_o2 == q_o",
+          "12*J1_i == 6*E_i*(r_w**2-r_i**2)+q_i*(4*r_i*a**3+3*a**4)+12*c_alloc*A_w",
+          "12*J1_o == 6*E_o*(r_o**2-r_w**2)-q_o*(4*r_o*b**3-3*b**4)-12*c_alloc*A_w",
+          "60*J3_i == 15*E_i*(r_w**4-r_i**4)+q_i*(20*r_i**3*a**3+45*r_i**2*a**4+36*r_i*a**5+10*a**6)+60*c_alloc*(r_i**2*A_w+D2*B_w)",
+          "60*J3_o == 15*E_o*(r_o**4-r_w**4)-q_o*(20*r_o**3*b**3-45*r_o**2*b**4+36*r_o*b**5-10*b**6)+60*c_alloc*(-r_i**2*A_w+D2*(B_1-B_w))",
+          "2*H_i_over_pi == J3_i",
+          "2*H_o_over_pi == J3_o",
+          "J1_i > 0",
+          "J1_o > 0",
+          "J3_i > 0",
+          "J3_o > 0",
+          "E_m <= E_i",
+          "E_o <= E_f",
+          "D2 == r_o**2-r_i**2",
+          "D2 > 0",
+          "D2*t_w == r_w**2-r_i**2",
+          "t_w > 0",
+          "t_w < 1",
+          "2*K2 == -lambda_r*Delta",
+          "K3 == 2*lambda_r*Delta",
+          "2*K4 == -5*lambda_r*Delta",
+          "K5 == lambda_r*Delta",
+          "2*W_a2 == K2",
+          "2*W_a3 == K3",
+          "2*W_a4 == K4",
+          "2*W_a5 == K5",
+          "A_0 == 0",
+          "A_1 == 0",
+          "B_0 == 0",
+          "840*B_1 == 1",
+          "6*A_w == -t_w**3+3*t_w**4-3*t_w**5+t_w**6",
+          "840*B_w == -105*t_w**4+336*t_w**5-350*t_w**6+120*t_w**7",
+          "2*c_alloc == lambda_r*Delta*D2",
+          "2*c_alloc == K5*D2",
+          "(E_f-E_m)*v_i == E_i-E_m",
+          "(E_f-E_m)*v_o == E_o-E_m",
+          "(E_f-E_m)*gamma_v == lambda_r*Delta",
+          "v_o >= v_i",
+          "12*J1_ip == 6*E_i*(r_w**2-r_i**2)+q_i*(4*r_i*a**3+3*a**4)",
+          "12*J1_op == 6*E_o*(r_o**2-r_w**2)-q_o*(4*r_o*b**3-3*b**4)",
+          "60*J3_ip == 15*E_i*(r_w**4-r_i**4)+q_i*(20*r_i**3*a**3+45*r_i**2*a**4+36*r_i*a**5+10*a**6)",
+          "60*J3_op == 15*E_o*(r_o**4-r_w**4)-q_o*(20*r_o**3*b**3-45*r_o**2*b**4+36*r_o*b**5-10*b**6)",
+          "J1_i == J1_ip+c_alloc*A_w",
+          "J1_o == J1_op-c_alloc*A_w",
+          "J3_i == J3_ip+c_alloc*(r_i**2*A_w+D2*B_w)",
+          "J3_o == J3_op+c_alloc*(-r_i**2*A_w+D2*(B_1-B_w))",
+          "2*H_ip_over_pi == J3_ip",
+          "2*H_op_over_pi == J3_op",
+          "J1_ip > 0",
+          "J1_op > 0",
+          "J3_ip > 0",
+          "J3_op > 0"
+        ]
+      },
+      {
+        "name": "integrated_radial_moments",
+        "scale": "Exact additive radial homogenization, retaining primitive moments and bending-energy coefficient",
+        "fields": {
+          "r_i": "m",
+          "r_w": "m",
+          "r_o": "m",
+          "E_i": "Pa",
+          "E_o": "Pa",
+          "a": "m",
+          "b": "m",
+          "h": "m",
+          "Delta": "Pa",
+          "P1": "m**3",
+          "P3": "m**5",
+          "J1": "N",
+          "J3": "N*m**2",
+          "H_g_over_pi": "N*m**2",
+          "Q_gain": "m**5",
+          "J1_p": "N",
+          "J3_p": "N*m**2",
+          "H_gp_over_pi": "N*m**2",
+          "delta_J3": "N*m**2",
+          "Q_gain_child": "m**5",
+          "A_f_over_pi": "m**2",
+          "A_fp_over_pi": "m**2",
+          "A_m_over_pi": "m**2",
+          "A_mp_over_pi": "m**2"
+        },
+        "bounds": {
+          "r_i": [
+            0,
+            "inf"
+          ],
+          "r_w": [
+            0,
+            "inf"
+          ],
+          "r_o": [
+            0,
+            "inf"
+          ],
+          "E_i": [
+            0,
+            "inf"
+          ],
+          "E_o": [
+            0,
+            "inf"
+          ],
+          "a": [
+            0,
+            "inf"
+          ],
+          "b": [
+            0,
+            "inf"
+          ],
+          "h": [
+            0,
+            "inf"
+          ],
+          "Delta": [
+            0,
+            "inf"
+          ],
+          "P1": [
+            "-inf",
+            "inf"
+          ],
+          "P3": [
+            "-inf",
+            "inf"
+          ],
+          "J1": [
+            0,
+            "inf"
+          ],
+          "J3": [
+            0,
+            "inf"
+          ],
+          "H_g_over_pi": [
+            0,
+            "inf"
+          ],
+          "Q_gain": [
+            0,
+            "inf"
+          ],
+          "J1_p": [
+            0,
+            "inf"
+          ],
+          "J3_p": [
+            0,
+            "inf"
+          ],
+          "H_gp_over_pi": [
+            0,
+            "inf"
+          ],
+          "delta_J3": [
+            0,
+            "inf"
+          ],
+          "Q_gain_child": [
+            0,
+            "inf"
+          ],
+          "A_f_over_pi": [
+            0,
+            "inf"
+          ],
+          "A_fp_over_pi": [
+            0,
+            "inf"
+          ],
+          "A_m_over_pi": [
+            0,
+            "inf"
+          ],
+          "A_mp_over_pi": [
+            0,
+            "inf"
+          ]
+        },
+        "conditions": [
+          "r_w > r_i",
+          "r_o > r_w",
+          "E_i > 0",
+          "E_o >= E_i",
+          "a == r_w-r_i",
+          "b == r_o-r_w",
+          "h == a+b",
+          "a > 0",
+          "b > 0",
+          "h > 0",
+          "Delta == E_o-E_i",
+          "12*P1 == 4*r_i*a**2+3*a**3-4*r_o*b**2+3*b**3",
+          "60*P3 == 20*r_i**3*a**2+45*r_i**2*a**3+36*r_i*a**4+10*a**5-20*r_o**3*b**2+45*r_o**2*b**3-36*r_o*b**4+10*b**5",
+          "2*h*J1 == h*(E_i*(r_w**2-r_i**2)+E_o*(r_o**2-r_w**2))+2*Delta*P1",
+          "1680*h*J3 == 420*h*(E_i*(r_w**4-r_i**4)+E_o*(r_o**4-r_w**4))+1680*Delta*P3+lambda_r*h*Delta*(r_o**2-r_i**2)**2",
+          "2*H_g_over_pi == J3",
+          "Q_gain == 20*r_i**2*(a**3+4*a**2*b+4*a*b**2+b**3)+r_i*(22*a**4+110*a**3*b+160*a**2*b**2+90*a*b**3+18*b**4)+5*a**5+30*a**4*b+55*a**3*b**2+45*a**2*b**3+18*a*b**4+3*b**5",
+          "840*h*(2*J3-(r_o**2+r_i**2)*J1) == Delta*(14*Q_gain+lambda_r*h*(r_o**2-r_i**2)**2)",
+          "Q_gain > 0",
+          "J1 > 0",
+          "J3 > 0",
+          "2*J1 >= E_i*(r_o**2-r_i**2)",
+          "4*J3 >= E_i*(r_o**4-r_i**4)",
+          "2*J3 >= (r_o**2+r_i**2)*J1",
+          "E_m <= E_i",
+          "E_o <= E_f",
+          "J1 == J1_p",
+          "1680*delta_J3 == lambda_r*Delta*(r_o**2-r_i**2)**2",
+          "J3 == J3_p+delta_J3",
+          "2*H_gp_over_pi == J3_p",
+          "2*H_g_over_pi == 2*H_gp_over_pi+delta_J3",
+          "J1_p > 0",
+          "J3_p > 0",
+          "2*h*J1_p == h*(E_i*(r_w**2-r_i**2)+E_o*(r_o**2-r_w**2))+2*Delta*P1",
+          "4*h*J3_p == h*(E_i*(r_w**4-r_i**4)+E_o*(r_o**4-r_w**4))+4*Delta*P3",
+          "60*h*(2*J3_p-(r_o**2+r_i**2)*J1_p) == Delta*Q_gain",
+          "14*Q_gain_child == 14*Q_gain+lambda_r*h*(r_o**2-r_i**2)**2",
+          "60*h*(2*J3-(r_o**2+r_i**2)*J1) == Delta*Q_gain_child",
+          "Q_gain_child > 0",
+          "(E_f-E_m)*A_f_over_pi == 2*J1-E_m*(r_o**2-r_i**2)",
+          "(E_f-E_m)*A_fp_over_pi == 2*J1_p-E_m*(r_o**2-r_i**2)",
+          "(E_f-E_m)*A_m_over_pi == E_f*(r_o**2-r_i**2)-2*J1",
+          "(E_f-E_m)*A_mp_over_pi == E_f*(r_o**2-r_i**2)-2*J1_p",
+          "A_f_over_pi+A_m_over_pi == r_o**2-r_i**2",
+          "A_fp_over_pi+A_mp_over_pi == r_o**2-r_i**2",
+          "A_f_over_pi == A_fp_over_pi",
+          "A_m_over_pi == A_mp_over_pi"
+        ]
+      },
+      {
+        "name": "matched_section_pair",
+        "scale": "Product of graded-section and equal-mean-modulus homogeneous-section constitutive kernels",
+        "fields": {
+          "r_i": "m",
+          "r_w": "m",
+          "r_o": "m",
+          "E_i": "Pa",
+          "E_o": "Pa",
+          "a": "m",
+          "b": "m",
+          "h": "m",
+          "Delta": "Pa",
+          "P1": "m**3",
+          "P3": "m**5",
+          "J1": "N",
+          "J3": "N*m**2",
+          "H_g_over_pi": "N*m**2",
+          "Q_gain": "m**5",
+          "D2": "m**2",
+          "D4": "m**4",
+          "R": "m**2",
+          "E_bar": "Pa",
+          "I_over_pi": "m**4",
+          "A_E_over_pi": "N",
+          "C_E_over_pi": "N*m",
+          "B_h_over_pi": "N*m**2",
+          "H_h_over_pi": "N*m**2"
+        },
+        "bounds": {
+          "r_i": [
+            0,
+            "inf"
+          ],
+          "r_w": [
+            0,
+            "inf"
+          ],
+          "r_o": [
+            0,
+            "inf"
+          ],
+          "E_i": [
+            0,
+            "inf"
+          ],
+          "E_o": [
+            0,
+            "inf"
+          ],
+          "a": [
+            0,
+            "inf"
+          ],
+          "b": [
+            0,
+            "inf"
+          ],
+          "h": [
+            0,
+            "inf"
+          ],
+          "Delta": [
+            0,
+            "inf"
+          ],
+          "P1": [
+            "-inf",
+            "inf"
+          ],
+          "P3": [
+            "-inf",
+            "inf"
+          ],
+          "J1": [
+            0,
+            "inf"
+          ],
+          "J3": [
+            0,
+            "inf"
+          ],
+          "H_g_over_pi": [
+            0,
+            "inf"
+          ],
+          "Q_gain": [
+            0,
+            "inf"
+          ],
+          "D2": [
+            0,
+            "inf"
+          ],
+          "D4": [
+            0,
+            "inf"
+          ],
+          "R": [
+            0,
+            "inf"
+          ],
+          "E_bar": [
+            0,
+            "inf"
+          ],
+          "I_over_pi": [
+            0,
+            "inf"
+          ],
+          "A_E_over_pi": [
+            0,
+            "inf"
+          ],
+          "C_E_over_pi": [
+            0,
+            0
+          ],
+          "B_h_over_pi": [
+            0,
+            "inf"
+          ],
+          "H_h_over_pi": [
+            0,
+            "inf"
+          ]
+        },
+        "conditions": [
+          "r_w > r_i",
+          "r_o > r_w",
+          "E_i > 0",
+          "E_o >= E_i",
+          "a == r_w-r_i",
+          "b == r_o-r_w",
+          "h == a+b",
+          "a > 0",
+          "b > 0",
+          "h > 0",
+          "Delta == E_o-E_i",
+          "12*P1 == 4*r_i*a**2+3*a**3-4*r_o*b**2+3*b**3",
+          "60*P3 == 20*r_i**3*a**2+45*r_i**2*a**3+36*r_i*a**4+10*a**5-20*r_o**3*b**2+45*r_o**2*b**3-36*r_o*b**4+10*b**5",
+          "2*h*J1 == h*(E_i*(r_w**2-r_i**2)+E_o*(r_o**2-r_w**2))+2*Delta*P1",
+          "1680*h*J3 == 420*h*(E_i*(r_w**4-r_i**4)+E_o*(r_o**4-r_w**4))+1680*Delta*P3+lambda_r*h*Delta*(r_o**2-r_i**2)**2",
+          "2*H_g_over_pi == J3",
+          "Q_gain == 20*r_i**2*(a**3+4*a**2*b+4*a*b**2+b**3)+r_i*(22*a**4+110*a**3*b+160*a**2*b**2+90*a*b**3+18*b**4)+5*a**5+30*a**4*b+55*a**3*b**2+45*a**2*b**3+18*a*b**4+3*b**5",
+          "840*h*(2*J3-(r_o**2+r_i**2)*J1) == Delta*(14*Q_gain+lambda_r*h*(r_o**2-r_i**2)**2)",
+          "Q_gain > 0",
+          "J1 > 0",
+          "J3 > 0",
+          "2*J1 >= E_i*(r_o**2-r_i**2)",
+          "4*J3 >= E_i*(r_o**4-r_i**4)",
+          "D2 == r_o**2-r_i**2",
+          "D4 == r_o**4-r_i**4",
+          "R == r_o**2+r_i**2",
+          "D4 == D2*R",
+          "D2 > 0",
+          "D4 > 0",
+          "R > 0",
+          "E_bar*D2 == 2*J1",
+          "E_bar >= E_i",
+          "E_bar <= E_o",
+          "4*I_over_pi == D4",
+          "I_over_pi > 0",
+          "A_E_over_pi == 2*J1",
+          "A_E_over_pi == E_bar*D2",
+          "C_E_over_pi == 0",
+          "B_h_over_pi == E_bar*I_over_pi",
+          "2*B_h_over_pi == R*J1",
+          "B_h_over_pi > 0",
+          "2*H_h_over_pi == B_h_over_pi",
+          "J3 >= B_h_over_pi",
+          "H_g_over_pi >= H_h_over_pi",
+          "E_m <= E_i",
+          "E_o <= E_f"
+        ]
+      },
+      {
+        "name": "matched_static_test",
+        "scale": "Shared equilibrium-test port and parallel graded/comparator compliance, energy and stiffness kernels",
+        "fields": {
+          "r_i": "m",
+          "r_w": "m",
+          "r_o": "m",
+          "E_i": "Pa",
+          "E_o": "Pa",
+          "a": "m",
+          "b": "m",
+          "h": "m",
+          "Delta": "Pa",
+          "P1": "m**3",
+          "P3": "m**5",
+          "J1": "N",
+          "J3": "N*m**2",
+          "H_g_over_pi": "N*m**2",
+          "Q_gain": "m**5",
+          "D2": "m**2",
+          "D4": "m**4",
+          "R": "m**2",
+          "E_bar": "Pa",
+          "I_over_pi": "m**4",
+          "A_E_over_pi": "N",
+          "C_E_over_pi": "N*m",
+          "B_h_over_pi": "N*m**2",
+          "H_h_over_pi": "N*m**2",
+          "K_BC": "1",
+          "C_g_times_pi": "m/N",
+          "C_h_times_pi": "m/N",
+          "H_Fg_times_pi": "m/N",
+          "H_Fh_times_pi": "m/N",
+          "S_g_over_pi": "N/m",
+          "S_h_over_pi": "N/m",
+          "chi": "1"
+        },
+        "bounds": {
+          "r_i": [
+            0,
+            "inf"
+          ],
+          "r_w": [
+            0,
+            "inf"
+          ],
+          "r_o": [
+            0,
+            "inf"
+          ],
+          "E_i": [
+            0,
+            "inf"
+          ],
+          "E_o": [
+            0,
+            "inf"
+          ],
+          "a": [
+            0,
+            "inf"
+          ],
+          "b": [
+            0,
+            "inf"
+          ],
+          "h": [
+            0,
+            "inf"
+          ],
+          "Delta": [
+            0,
+            "inf"
+          ],
+          "P1": [
+            "-inf",
+            "inf"
+          ],
+          "P3": [
+            "-inf",
+            "inf"
+          ],
+          "J1": [
+            0,
+            "inf"
+          ],
+          "J3": [
+            0,
+            "inf"
+          ],
+          "H_g_over_pi": [
+            0,
+            "inf"
+          ],
+          "Q_gain": [
+            0,
+            "inf"
+          ],
+          "D2": [
+            0,
+            "inf"
+          ],
+          "D4": [
+            0,
+            "inf"
+          ],
+          "R": [
+            0,
+            "inf"
+          ],
+          "E_bar": [
+            0,
+            "inf"
+          ],
+          "I_over_pi": [
+            0,
+            "inf"
+          ],
+          "A_E_over_pi": [
+            0,
+            "inf"
+          ],
+          "C_E_over_pi": [
+            0,
+            0
+          ],
+          "B_h_over_pi": [
+            0,
+            "inf"
+          ],
+          "H_h_over_pi": [
+            0,
+            "inf"
+          ],
+          "K_BC": [
+            0,
+            "inf"
+          ],
+          "C_g_times_pi": [
+            0,
+            "inf"
+          ],
+          "C_h_times_pi": [
+            0,
+            "inf"
+          ],
+          "H_Fg_times_pi": [
+            0,
+            "inf"
+          ],
+          "H_Fh_times_pi": [
+            0,
+            "inf"
+          ],
+          "S_g_over_pi": [
+            0,
+            "inf"
+          ],
+          "S_h_over_pi": [
+            0,
+            "inf"
+          ],
+          "chi": [
+            1,
+            "inf"
+          ]
+        },
+        "conditions": [
+          "r_w > r_i",
+          "r_o > r_w",
+          "E_i > 0",
+          "E_o >= E_i",
+          "a == r_w-r_i",
+          "b == r_o-r_w",
+          "h == a+b",
+          "a > 0",
+          "b > 0",
+          "h > 0",
+          "Delta == E_o-E_i",
+          "12*P1 == 4*r_i*a**2+3*a**3-4*r_o*b**2+3*b**3",
+          "60*P3 == 20*r_i**3*a**2+45*r_i**2*a**3+36*r_i*a**4+10*a**5-20*r_o**3*b**2+45*r_o**2*b**3-36*r_o*b**4+10*b**5",
+          "2*h*J1 == h*(E_i*(r_w**2-r_i**2)+E_o*(r_o**2-r_w**2))+2*Delta*P1",
+          "1680*h*J3 == 420*h*(E_i*(r_w**4-r_i**4)+E_o*(r_o**4-r_w**4))+1680*Delta*P3+lambda_r*h*Delta*(r_o**2-r_i**2)**2",
+          "2*H_g_over_pi == J3",
+          "Q_gain == 20*r_i**2*(a**3+4*a**2*b+4*a*b**2+b**3)+r_i*(22*a**4+110*a**3*b+160*a**2*b**2+90*a*b**3+18*b**4)+5*a**5+30*a**4*b+55*a**3*b**2+45*a**2*b**3+18*a*b**4+3*b**5",
+          "840*h*(2*J3-(r_o**2+r_i**2)*J1) == Delta*(14*Q_gain+lambda_r*h*(r_o**2-r_i**2)**2)",
+          "Q_gain > 0",
+          "J1 > 0",
+          "J3 > 0",
+          "2*J1 >= E_i*(r_o**2-r_i**2)",
+          "4*J3 >= E_i*(r_o**4-r_i**4)",
+          "D2 == r_o**2-r_i**2",
+          "D4 == r_o**4-r_i**4",
+          "R == r_o**2+r_i**2",
+          "D4 == D2*R",
+          "D2 > 0",
+          "D4 > 0",
+          "R > 0",
+          "E_bar*D2 == 2*J1",
+          "E_bar >= E_i",
+          "E_bar <= E_o",
+          "4*I_over_pi == D4",
+          "I_over_pi > 0",
+          "A_E_over_pi == 2*J1",
+          "A_E_over_pi == E_bar*D2",
+          "C_E_over_pi == 0",
+          "B_h_over_pi == E_bar*I_over_pi",
+          "2*B_h_over_pi == R*J1",
+          "B_h_over_pi > 0",
+          "2*H_h_over_pi == B_h_over_pi",
+          "J3 >= B_h_over_pi",
+          "H_g_over_pi >= H_h_over_pi",
+          "c2*K_BC == 1",
+          "K_BC > 0",
+          "J3*C_g_times_pi == K_BC*ell**3",
+          "B_h_over_pi*C_h_times_pi == K_BC*ell**3",
+          "C_g_times_pi > 0",
+          "C_h_times_pi > 0",
+          "2*H_Fg_times_pi == C_g_times_pi",
+          "2*H_Fh_times_pi == C_h_times_pi",
+          "ell**3*S_g_over_pi == c2*J3",
+          "ell**3*S_h_over_pi == c2*B_h_over_pi",
+          "S_g_over_pi > 0",
+          "S_h_over_pi > 0",
+          "S_g_over_pi*C_g_times_pi == 1",
+          "S_h_over_pi*C_h_times_pi == 1",
+          "chi*B_h_over_pi == J3",
+          "chi*S_h_over_pi == S_g_over_pi",
+          "S_g_over_pi >= S_h_over_pi",
+          "E_m <= E_i",
+          "E_o <= E_f"
+        ]
+      },
+      {
+        "name": "bending_readouts",
+        "scale": "Terminal observation type for the six requested source-defined quantities",
+        "fields": {
+          "E_bar": "Pa",
+          "J3": "N*m**2",
+          "B_g": "N*m**2",
+          "B_h": "N*m**2",
+          "chi": "1",
+          "S_g": "N/m"
+        },
+        "bounds": {
+          "E_bar": [
+            0,
+            "inf"
+          ],
+          "J3": [
+            0,
+            "inf"
+          ],
+          "B_g": [
+            0,
+            "inf"
+          ],
+          "B_h": [
+            0,
+            "inf"
+          ],
+          "chi": [
+            1,
+            "inf"
+          ],
+          "S_g": [
+            0,
+            "inf"
+          ]
+        },
+        "conditions": [
+          "E_bar > 0",
+          "J3 > 0",
+          "B_g > 0",
+          "B_h > 0",
+          "S_g > 0",
+          "B_g == chi*B_h",
+          "ell**3*S_g == c2*B_g"
+        ]
+      }
+    ],
+    "params": {
+      "ell": {
+        "unit": "m",
+        "bounds": [
+          0,
+          "inf"
+        ]
+      },
+      "c2": {
+        "unit": "1",
+        "bounds": [
+          0,
+          "inf"
+        ]
+      },
+      "n": {
+        "unit": "1",
+        "bounds": [
+          2,
+          2
+        ]
+      },
+      "lambda_r": {
+        "unit": "1",
+        "bounds": [
+          0,
+          0.25
+        ]
+      },
+      "E_m": {
+        "unit": "Pa",
+        "bounds": [
+          0,
+          "inf"
+        ]
+      },
+      "E_f": {
+        "unit": "Pa",
+        "bounds": [
+          0,
+          "inf"
+        ]
+      }
+    },
+    "conditions": [
+      "ell > 0",
+      "c2 > 0",
+      "n == 2",
+      "E_m > 0",
+      "E_f > E_m"
+    ],
+    "src": "design_controls",
+    "dst": "bending_readouts",
+    "outputs": {
+      "E_bar": "2*(E_i*(r_w**2-r_i**2)/2+E_o*(r_o**2-r_w**2)/2+(E_o-E_i)*((r_w-r_i)**2*(r_i+3*r_w)-(r_o-r_w)**2*(r_o+3*r_w))/(12*(r_o-r_i)))/(r_o**2-r_i**2)",
+      "J3": "E_i*(r_w**4-r_i**4)/4+E_o*(r_o**4-r_w**4)/4+(E_o-E_i)*((r_w-r_i)**2*(r_i**3+3*r_i**2*r_w+6*r_i*r_w**2+10*r_w**3)-(r_o-r_w)**2*(r_o**3+3*r_o**2*r_w+6*r_o*r_w**2+10*r_w**3))/(60*(r_o-r_i))+lambda_r*(E_o-E_i)*(r_o**2-r_i**2)**2/1680",
+      "B_g": "pi*(E_i*(r_w**4-r_i**4)/4+E_o*(r_o**4-r_w**4)/4+(E_o-E_i)*((r_w-r_i)**2*(r_i**3+3*r_i**2*r_w+6*r_i*r_w**2+10*r_w**3)-(r_o-r_w)**2*(r_o**3+3*r_o**2*r_w+6*r_o*r_w**2+10*r_w**3))/(60*(r_o-r_i))+lambda_r*(E_o-E_i)*(r_o**2-r_i**2)**2/1680)",
+      "B_h": "pi*(r_o**2+r_i**2)*(E_i*(r_w**2-r_i**2)/2+E_o*(r_o**2-r_w**2)/2+(E_o-E_i)*((r_w-r_i)**2*(r_i+3*r_w)-(r_o-r_w)**2*(r_o+3*r_w))/(12*(r_o-r_i)))/2",
+      "chi": "2*(E_i*(r_w**4-r_i**4)/4+E_o*(r_o**4-r_w**4)/4+(E_o-E_i)*((r_w-r_i)**2*(r_i**3+3*r_i**2*r_w+6*r_i*r_w**2+10*r_w**3)-(r_o-r_w)**2*(r_o**3+3*r_o**2*r_w+6*r_o*r_w**2+10*r_w**3))/(60*(r_o-r_i))+lambda_r*(E_o-E_i)*(r_o**2-r_i**2)**2/1680)/((r_o**2+r_i**2)*(E_i*(r_w**2-r_i**2)/2+E_o*(r_o**2-r_w**2)/2+(E_o-E_i)*((r_w-r_i)**2*(r_i+3*r_w)-(r_o-r_w)**2*(r_o+3*r_w))/(12*(r_o-r_i))))",
+      "S_g": "c2*pi*(E_i*(r_w**4-r_i**4)/4+E_o*(r_o**4-r_w**4)/4+(E_o-E_i)*((r_w-r_i)**2*(r_i**3+3*r_i**2*r_w+6*r_i*r_w**2+10*r_w**3)-(r_o-r_w)**2*(r_o**3+3*r_o**2*r_w+6*r_o*r_w**2+10*r_w**3))/(60*(r_o-r_i))+lambda_r*(E_o-E_i)*(r_o**2-r_i**2)**2/1680)/ell**3"
+    },
+    "required_objects": [
+      "design_controls",
+      "local_quadratic_profile",
+      "parallel_radial_contributions",
+      "integrated_radial_moments",
+      "matched_section_pair",
+      "matched_static_test",
+      "bending_readouts"
+    ],
+    "required_maps": [
+      "f_profile",
+      "f_region_integrals",
+      "f_radial_assembly",
+      "f_section_pair",
+      "f_static_test",
+      "f_readout"
+    ],
+    "assumptions": [
+      "Requested controls and observations: the root controls remain r_i, r_w, r_o, E_i and E_o. Shared ell and c2 specify the same prismatic span and static test for parent and child. The six terminal fields are unchanged. The primary mutation target is an external difference between two complete evaluations, not a seventh terminal field. The comparator is the actual archived graded parent, while B_h and chi retain their original homogeneous-companion meanings.",
+      "Finite physical structure: this realization has fixed constituents, locally homogenized axial elasticity, a coherent radially graded section and a prismatic beam. There are exactly two parallel radial regions, with junction r_w; they are not recursively repeated material levels. The retained condition n == 2 labels only the baseline profile. The child is generally degree ten in radial position and is not asserted to remain quadratic.",
+      "Source-supported baseline: primary PDF page 6, Equation 21 and its first-derivative matching condition give E_w=(b*E_i+a*E_o)/h, q_i=Delta/(a*h) and q_o=Delta/(b*h). E_w, q_i, q_o, W_i0, W_i2, W_o0 and W_o2 retain their baseline meanings. In particular, E_w is not the actual child junction modulus when the allocation polynomial is nonzero there.",
+      "Constitutive bridge: source_2 PDF page 5, Equation 9 supplies E=E_m+(E_f-E_m)*v_f. Assume fixed constituent batches and environmental condition, long axially aligned reinforcement, perfect bonding, adequate load transfer and common longitudinal strain. Phase stresses are their respective moduli times that common strain; phase energy densities are their respective moduli times strain squared divided by two. Volume averaging retains both matrix and fibre contributions and gives the stated mixture and its consistent elastic-energy law. No fitted numerical modulus from either paper is transferred.",
+      "Source variable translation: source_2's dimensionless V_f is the present local fibre fraction, and its local E_c is the present axial modulus. Its mean-wall radius equals (r_o+r_i)/2 and its wall thickness equals r_o-r_i. Its radius symbol a is not the present inner branch width a. Its polynomial coefficient c2 is not the present dimensionless test coefficient c2. Its normalized linear radius is not the present area coordinate. No source_2 optimization constraint or named donor map block is imported.",
+      "Coefficient-interface semantics: local_quadratic_profile and parallel_radial_contributions encode complete spatial constitutive kernels, not an unspecified constitutive function. On the inner branch let the dummy spatial coordinate u range from zero to a and set t=u*(2*r_i+u)/D2. The actual modulus is E_i+q_i*u**2+K2*t**2+K3*t**3+K4*t**4+K5*t**5. On the outer branch let the dummy coordinate v range from zero to b and set t=1-v*(2*r_o-v)/D2. The actual modulus is E_o-q_o*v**2+K2*t**2+K3*t**3+K4*t**4+K5*t**5. These dummy coordinates are evaluation coordinates, not additional independent controls.",
+      "Local stress and energy: multiply either actual modulus kernel by the local longitudinal strain to obtain axial stress. The inner energy-density kernel is W_i0+W_i2*u**2+W_a2*t**2+W_a3*t**3+W_a4*t**4+W_a5*t**5; the outer kernel is W_o0-W_o2*v**2+W_a2*t**2+W_a3*t**3+W_a4*t**4+W_a5*t**5. Multiplication by strain squared gives energy density. The coefficient equalities enforce that each energy kernel is half its corresponding modulus kernel, so its strain derivative is the same stress. Negative allocation coefficients are signed redistribution terms, not separate negative-stiffness constituents.",
+      "Actual local fractions are obtained by subtracting E_m from the actual modulus kernel and dividing by E_f-E_m. Thus the inner fraction is v_i+q_i*u**2/(E_f-E_m)+gamma_v*(-t**2/2+2*t**3-5*t**4/2+t**5); the outer fraction is v_o-q_o*v**2/(E_f-E_m)+gamma_v*(-t**2/2+2*t**3-5*t**4/2+t**5). The mixture bridge therefore determines the physical reinforcement redistribution rather than merely annotating a modulus perturbation.",
+      "Pointwise admissibility is a derived property, not an input gain premise. Polynomial differentiation of p=-t**2/2+2*t**3-5*t**4/2+t**5 gives t*(1-t)*(5*t*(1-t)-1). Its absolute value is at most t*(1-t) on the unit interval. With t=(r**2-r_i**2)/D2, the magnitude of the derivative perturbation is at most lambda_r times the parent slope in the inner open branch and at most 2*lambda_r times the parent slope in the outer open branch. Therefore the child slope is at least one half the parent slope throughout the allowed amplitude range. For zero contrast the profile is constant directly. Hence E_i<=E_child<=E_o and the actual fibre fraction lies between zero and one.",
+      "Endpoint and junction preservation: p and its first derivative vanish at both endpoints. Both endpoint moduli and both endpoint slopes are unchanged. The same global polynomial is added to both radial branches, preserving their common value and first radial derivative at r_w. The actual child junction modulus is E_w+K2*t_w**2+K3*t_w**3+K4*t_w**4+K5*t_w**5. The baseline and child are C1 and generally not C2. No division by r_i or by Delta is used, so the solid-section and zero-contrast limits remain included.",
+      "Continuum and beam regime: assume the reinforcement spacing is small relative to section dimensions and both branch widths, and its product with the relative radial modulus gradient is small. A sufficient child relative-gradient bound is 3*Delta/(h*E_i) times that spacing. Assume reversible linear axial elasticity, small strain, small slope, negligible transverse shear compliance and negligible cross-sectional distortion. The span has uniform geometry and allocation, no prestress or axial-load geometric stiffness, and no constitutive memory. No time evolution is introduced.",
+      "Physical parallel structure: the inner and outer regions share the same plane-section longitudinal strain, consisting of reference-axis extension minus signed lever arm times curvature. Their stress resultants and energies add. The parent allocation, child allocation and homogeneous companion are separately evaluated specimens, not material elements mechanically connected in series. The sequential mathematical path carries the required control context and represents these parallel contributions by product records.",
+      "Exact radial semantics: primary Equations 22 and 25 use the annular area Jacobian and the bending lever arm. The angular integral for axial rigidity contributes 2*pi; the angular integral of the squared lever-arm factor contributes pi. Consequently axial rigidity is 2*pi*J1, bending rigidity is pi*J3, area is pi*D2 and the geometrical second moment is pi*D4/4. The origin when r_i=0 has zero area measure. These are exact circular-section formulas, not thin-wall approximations.",
+      "Finite primitive representation: the allocation primitive is -t**3/6+t**4/2-t**5/2+t**6/6, and the primitive of t times the allocation is -t**4/8+2*t**5/5-5*t**6/12+t**7/7. Their exact endpoint and junction evaluations are the A and B fields. Direct polynomial differentiation verifies the primitives, and evaluation gives A_0=A_1=B_0=0 and B_1=1/840. All required allocation integrals are represented by these finite polynomial identities; there is no unresolved quadrature or variable exponent.",
+      "Branch-moment derivation: shifting the inner coordinate by r_i and reversing the outer coordinate from r_o gives the four stored parent moment polynomials. The archived outer representation in terms of E_w is identical because E_o-q_o*v**2 becomes E_w+q_o*x*(2*b-x) when x=r-r_w. For the child, r*dr corresponds to D2/2 times the area-coordinate differential and r**2=r_i**2+D2*t. The first-moment branch corrections are c_alloc*A_w and its negative. The third-moment corrections are c_alloc*(r_i**2*A_w+D2*B_w) and c_alloc*(-r_i**2*A_w+D2*(B_1-B_w)). Integrating the actual energy kernels gives exactly half these third-moment corrections.",
+      "Assembly is additive: f_radial_assembly must form J1 from J1_i+J1_o, J3 from J3_i+J3_o and H_g_over_pi from the two branch energy coefficients. The first-moment corrections cancel, whereas the third-moment corrections sum to c_alloc*D2*B_1=lambda_r*Delta*D2**2/1680. The parent first and third moments and parent energy are separately retained before any comparison is made.",
+      "Constituent conservation: the phase-area fields are the exact area integrals of the affine fraction law divided by pi. Their defining equations retain both constituents. Equal J1 follows from the zero allocation integral, not from an assumed inventory equality. It gives identical parent and child fibre areas and matrix areas. Multiplication by pi*ell gives equal constituent volumes. For any fixed common fibre and matrix densities, multiplying these volumes by the corresponding densities and adding gives equal mass. Absolute mass is not a terminal readout, so no extra density parameter or material-specific fitted density is needed for this equality theorem.",
+      "Section constitutive reduction: radially symmetric axial modulus makes the extension-bending coupling zero. In normalized form the section energy is A_E_over_pi times reference-axis strain squared divided by two, minus C_E_over_pi times reference-axis strain times curvature, plus H_g_over_pi times curvature squared. Its strain and curvature derivatives give the normalized axial resultant and bending moment. Positive axial rigidity and zero axial resultant force zero reference-axis strain. Thus the actual section obeys M=pi*J3*curvature and energy per length equals pi*H_g_over_pi*curvature**2, with 2*H_g_over_pi=J3.",
+      "Homogeneous diagnostic: primary Equations 24 and 25 prescribe the same annulus and the computed area-mean modulus. The exact identity D4=D2*R gives B_h_over_pi=R*J1/2 and H_h_over_pi=R*J1/4. Conservation of J1 leaves this diagnostic unchanged by the mutation. Its uniform modulus is never substituted into the actual graded local stress or energy kernel.",
+      "Static equilibrium closure: retain the original positive c2 as the declared port of the actual stable linear support/loading and work-conjugate displacement convention. Static force and moment balance and compatible Euler-Bernoulli bending determine that test's moment shape; its normalized squared-shape energy coefficient is K_BC=1/c2. Ideal support reactions do no work. The exact scalar response is displacement=F*C_g_times_pi/pi, total elastic energy=F**2*H_Fg_times_pi/pi and stiffness=pi*S_g_over_pi, with the corresponding homogeneous formulas. These coefficients remain meaningful at zero force. A cantilever end-force test realizes c2=3 but does not restrict the shared parameter to that value.",
+      "Independent endpoint derivation: before selecting component assignments, define the parent and child first and third radial moments from their actual modulus kernels, with weights r and r**3. Exact parent monomial integration and the allocation primitives above determine these moments. Source Equations 24, 25, 33 and 34 then determine every endpoint. The outputs supplied here substitute those independently evaluated moments directly into root-field expressions; they do not use an intermediate map's output as the definition of the reference.",
+      "Equivalent root expressions: expanding the retained P1 polynomial gives 12*P1=(r_w-r_i)**2*(r_i+3*r_w)-(r_o-r_w)**2*(r_o+3*r_w). Expanding the retained P3 polynomial gives 60*P3=(r_w-r_i)**2*(r_i**3+3*r_i**2*r_w+6*r_i*r_w**2+10*r_w**3)-(r_o-r_w)**2*(r_o**3+3*r_o**2*r_w+6*r_o*r_w**2+10*r_w**3). The root-only outputs use these identities without changing P1 or P3 and retain both baseline branches plus the child third-moment increment.",
+      "Corrected carried identities: the child third-moment identity is the parent identity plus 4*h*delta_J3. Multiplication by 420 produces the displayed denominator-free 1680*h*J3 identity. Adding 120*h*delta_J3 to the parent's gain identity gives Q_gain_child=Q_gain+lambda_r*h*D2**2/14; multiplication by 14 gives the displayed 840*h gain identity. The uncorrected identity involving Q_gain is retained only for J3_p and J1_p, never for the child J3.",
+      "Gain and comparison protocol: direct subtraction of the independent child and complete graded-parent rigidity expressions gives pi*lambda_r*(E_o-E_i)*(r_o**2-r_i**2)**2/1680. It is strictly positive when lambda_r>0 and E_o>E_i, without imposing either strict inequality on the full input domain. The stiffness ratio is 1+delta_J3/J3_p and the compliance ratio is J3_p/(J3_p+delta_J3). At equal curvature the child stores more bending energy by half the rigidity increment times curvature squared. At equal applied force its stored energy decreases with its compliance. These are different controlled protocols.",
+      "Restoration: at lambda_r=0 all allocation modulus and energy coefficients, gamma_v, c_alloc and delta_J3 vanish. Parent and child branch moments and energies, integrated moments, section laws, test coefficients and all six readouts then coincide. The restored parent remains graded if E_o>E_i. The direct ratio 2*J3/(R*J1) equals the archived chi expression at zero amplitude by the parent Q_gain identity. Forgetting added coordinates gives stagewise restoration on the augmented admissible input subset; removing the declared additions also restores the original domain. Zero contrast likewise removes the mutation for every allowed amplitude.",
+      "Named mutation contract: retain the seven object identifiers and the six map identifiers in their listed order. The selected f_profile and declared dependent f_region_integrals, f_radial_assembly and f_static_test records are the only assignment records to be changed. In f_static_test the required chi assignment is exactly 2*J3/(R*J1). f_section_pair and f_readout remain byte-for-byte as supplied. The former may discard the added profile and parent-diagnostic fields after exact integration; its existing child moment inputs, carried controls and shared parameters retain everything needed downstream. The last bending_readouts object is unchanged.",
+      "Domain interpretation and totality: every intermediate object includes the equations defining its physical coefficient or moment interpretation, not merely positivity bounds. Positive a, b, h, D2, R, E_f-E_m, ell and c2 guard the profile and mixture operations. The actual positive modulus gives positive branch moments, J1, J3 and B_h_over_pi, guarding every response and ratio denominator. No expression divides by lambda_r, Delta or r_i. Signed P1, P3, allocation coefficients and B_w retain their admissible signs. The terminal object remains the original ambient observation type; exact B_g=pi*J3 is fixed by the readout and the independent outputs rather than added as a forbidden pi-containing domain condition.",
+      "Nonempty-domain witness: for arbitrary positive length R0 and modulus E0, choose r_i=R0, r_w=3*R0/2, r_o=2*R0, ell=200*R0, E_m=E0, E_i=2*E0, E_o=3*E0, E_f=4*E0, lambda_r=1/8, c2=3 and n=2. Then t_w=5/12, v_i=1/3 and v_o=2/3. The exact coefficient and moment equations extend this root witness to every required intermediate object. Fine reinforcement spacing and sufficiently small test force supply the stated continuum and linear-beam regime. These are illustrative ratios, not measured material values.",
+      "Category and preservation claim: for fixed admissible shared parameters use SI-typed admissible sets and total dimensionally consistent functions, with coordinate identities and ordinary composition. Identity carries retain the control context through the product interfaces; material-region contributions are physically parallel even though their evaluation lies on one sequential path. Associativity follows pointwise. The substantive preservation claim is equality of that complete path to the independent outputs, together with preservation of local stress-energy consistency, integrated section resultants and energy on the stipulated strain family, and constituent inventories. No dynamical morphism, autonomous readout dynamics or time-derivative intertwining is claimed.",
+      "Scientific and verification scope: assume no splitting, debonding, plasticity, local buckling or appreciable ovalization at the operating loads. The equations describe a conditional engineered composite, not a calibrated redistributed bamboo specimen. No optimality, measured performance, literature novelty, biological growth law, wind-generation mechanism or manufacturing-to-profile law is asserted. All quantities are finite reals in coherent SI. The mathematical derivations are analytical; no executable verifier, patch application or byte-hash audit is claimed, and no parent certificate is treated as a child certificate."
+    ],
+    "physical_relation_coverage": {
+      "r_domain": [
+        "design_controls",
+        "local_quadratic_profile",
+        "parallel_radial_contributions",
+        "integrated_radial_moments",
+        "matched_section_pair",
+        "matched_static_test"
+      ],
+      "r_constituent_bridge": [
+        "design_controls",
+        "local_quadratic_profile",
+        "parallel_radial_contributions",
+        "integrated_radial_moments"
+      ],
+      "r_profile": [
+        "local_quadratic_profile",
+        "parallel_radial_contributions"
+      ],
+      "r_guards_and_regularity": [
+        "design_controls",
+        "local_quadratic_profile",
+        "parallel_radial_contributions",
+        "integrated_radial_moments",
+        "matched_section_pair",
+        "matched_static_test"
+      ],
+      "r_local_bending": [
+        "local_quadratic_profile",
+        "parallel_radial_contributions",
+        "integrated_radial_moments",
+        "matched_section_pair",
+        "matched_static_test"
+      ],
+      "r_radial_semantics": [
+        "parallel_radial_contributions",
+        "integrated_radial_moments",
+        "matched_section_pair",
+        "bending_readouts"
+      ],
+      "r_beam_closure": [
+        "matched_section_pair",
+        "matched_static_test",
+        "bending_readouts"
+      ],
+      "r_independent_reference": [
+        "design_controls",
+        "local_quadratic_profile",
+        "parallel_radial_contributions",
+        "integrated_radial_moments",
+        "matched_section_pair",
+        "matched_static_test",
+        "bending_readouts"
+      ],
+      "r_primitive_values": [
+        "local_quadratic_profile",
+        "parallel_radial_contributions"
+      ],
+      "r_branch_moments": [
+        "parallel_radial_contributions",
+        "integrated_radial_moments"
+      ],
+      "r_assembly": [
+        "parallel_radial_contributions",
+        "integrated_radial_moments",
+        "matched_section_pair",
+        "matched_static_test"
+      ],
+      "r_resource_conservation": [
+        "local_quadratic_profile",
+        "parallel_radial_contributions",
+        "integrated_radial_moments"
+      ],
+      "r_section_pair": [
+        "matched_section_pair"
+      ],
+      "r_static_test_and_readouts": [
+        "matched_static_test",
+        "bending_readouts"
+      ],
+      "r_child_gain": [
+        "integrated_radial_moments",
+        "matched_section_pair",
+        "matched_static_test",
+        "bending_readouts"
+      ],
+      "r_restoration": [
+        "design_controls",
+        "local_quadratic_profile",
+        "parallel_radial_contributions",
+        "integrated_radial_moments",
+        "matched_section_pair",
+        "matched_static_test",
+        "bending_readouts"
+      ],
+      "r_nonempty_domain_and_units": [
+        "design_controls",
+        "local_quadratic_profile",
+        "parallel_radial_contributions",
+        "integrated_radial_moments",
+        "matched_section_pair",
+        "matched_static_test",
+        "bending_readouts"
+      ],
+      "r_exact_named_mutation": [
+        "design_controls",
+        "local_quadratic_profile",
+        "parallel_radial_contributions",
+        "integrated_radial_moments",
+        "matched_section_pair",
+        "matched_static_test",
+        "bending_readouts"
+      ],
+      "r_candidate_verification": [
+        "design_controls",
+        "local_quadratic_profile",
+        "parallel_radial_contributions",
+        "integrated_radial_moments",
+        "matched_section_pair",
+        "matched_static_test",
+        "bending_readouts"
+      ],
+      "r_category_and_physical_connections": [
+        "design_controls",
+        "local_quadratic_profile",
+        "parallel_radial_contributions",
+        "integrated_radial_moments",
+        "matched_section_pair",
+        "matched_static_test",
+        "bending_readouts"
+      ]
+    },
+    "gaps": [
+      {
+        "subject": "Printed inconsistency in primary Equation 22",
+        "reason": "The first integral line gives B_g=pi*J3. The substituted next line contains an inconsistent extra factor one half. This reference uses the first line, consistent with angular integration, Equation 23 and the homogeneous limit. The legitimate one half in elastic energy is retained separately; the printing error is not absorbed into c2.",
+        "kind": "scope_note"
+      },
+      {
+        "subject": "Conditional material realization",
+        "reason": "The polynomial allocation is a proposed continuum design, not a tested specimen profile. The required constituent bridge is explicitly supplied by source_2 Equation 9 and the stated common-strain assumptions. Applying it to a particular engineered composite still requires establishing the constituent properties, bonding, alignment, phase-volume convention and elastic operating regime. No unsupported required constitutive function is hidden in this reference.",
+        "kind": "scope_note"
+      },
+      {
+        "subject": "Scalar boundary port and verification status",
+        "reason": "The preserved c2 port closes the requested scalar static test but does not specify complete spatial load, moment or deflection fields. Those fields and failure margins are not additional requested readouts. The independent endpoint expressions and graph invariants are analytically derived; executable verification and literal archive-byte preservation have not been run.",
+        "kind": "scope_note"
+      }
+    ],
+    "path": [
+      "f_profile",
+      "f_region_integrals",
+      "f_radial_assembly",
+      "f_section_pair",
+      "f_static_test",
+      "f_readout"
+    ]
+  },
+  "gaps": []
+}

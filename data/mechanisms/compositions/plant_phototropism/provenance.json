@@ -1,0 +1,45 @@
+{
+  "source_doi": "10.1073/pnas.2016025117",
+  "source_hashes": {
+    "primary": "19faeeffa945edf45357de446a9f07666cc98a0739d3f0dc3a598cdda652f6ac",
+    "source_2": "0b1f0a02739296fea0c9980c6619b51db5a9294f6cdac765ff69ed7d2aa7e806"
+  },
+  "review_digest": "30171ddb0e7e26649b6e78625e4b6762f613fd5b910a743b88d93c4140612d08",
+  "reviewed_model_sha256": "b2410893231c93f3f8820b1c5c209baf227b2016cd96612442de74dd80fd18c9",
+  "certificate_sha256": "c14b6cf711afd10e4225d41f1444348fc7b4f8452de4f99d3dfe5b032db93932",
+  "binding_sha256": "ad59e402357b6320a908b4e6c9f80ab8e5b2c58afe3c6aa2dd9d5f02b2a41e2c",
+  "kernel_audit": {
+    "passed": true,
+    "logical_declarations": 312,
+    "method": "Lean environment and transitive axiom collection"
+  },
+  "acceptance_scope": {
+    "system": "Planar unloaded rod of fixed length under fixed illumination.",
+    "response": "Tip inclination and centerline histories with apical sensing, delayed auxin transport, and growth.",
+    "domain_witness": "A straight vertical rod illuminated from above."
+  },
+  "controls": [
+    "deleted delay",
+    "deleted initial growth memory",
+    "reversed curvature",
+    "changed free-tip force",
+    "changed optical prehistory"
+  ],
+  "registry_diagram": "composition.png",
+  "files": {
+    "composition.png": "af64527fb8ff5637b75a4355fdfe7d68b9ef7d7ab070894d323af353c5abde7f",
+    "composition_laws.pdf": "57fa487a3bb17ba05dc9525f2bdc5e3f3e25366b049160944248888feb8dc676",
+    "certificate.lean": "c14b6cf711afd10e4225d41f1444348fc7b4f8452de4f99d3dfe5b032db93932",
+    "physical_ports.json": "7833234083a3320ab8fc2153ab4039e3f09a7e5ec951ab3924c3044b57175336",
+    "constraint_composition.png": "fcb3d779a94bf6c970505b4e1f94ee486e8cfc941c516510efd2016aa02bb6e0"
+  },
+  "physical_port_diagram": {
+    "binding_theorem": "MoultonPorts.physical_ports_equal_full_source",
+    "port_definitions_sha256": "87da3557857d57c648028db38b431dc52fce6ccb11d9da62bb475248cb674990",
+    "candidate_sha256": "7833234083a3320ab8fc2153ab4039e3f09a7e5ec951ab3924c3044b57175336",
+    "parent_certificate_sha256": "a7e71a328ada0d4183bb07799f20d39beab6291176e920091f9a0cc2ba6e9fef",
+    "model_sha256": "c14b6cf711afd10e4225d41f1444348fc7b4f8452de4f99d3dfe5b032db93932",
+    "kernel_passed": true,
+    "logical_declarations": 339
+  }
+}

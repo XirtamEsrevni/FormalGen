@@ -1,0 +1,38 @@
+{
+ "files": 79,
+ "seconds": 25974,
+ "summary": {
+  "2": {
+   "stated": 211,
+   "proved": 211,
+   "not_proved": [],
+   "proved_with_extra_proof": [
+    "spider_double_peeling:PreparedSymmetricPair|lce_rotor:ThermalGeometryInput"
+   ],
+   "left_out": 17,
+   "chains_on_left_out": 433,
+   "chains_on_stated": 4333,
+   "chains_on_proved": 4333
+  },
+  "3": {
+   "stated": 692,
+   "proved": 692,
+   "not_proved": [],
+   "proved_with_extra_proof": [],
+   "left_out": 119,
+   "chains_on_left_out": 2347,
+   "chains_on_stated": 12525,
+   "chains_on_proved": 12525
+  },
+  "4": {
+   "stated": 1885,
+   "proved": 1885,
+   "not_proved": [],
+   "proved_with_extra_proof": [],
+   "left_out": 521,
+   "chains_on_left_out": 10693,
+   "chains_on_stated": 29322,
+   "chains_on_proved": 29322
+  }
+ }
+}

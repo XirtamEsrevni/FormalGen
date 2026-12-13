@@ -1,0 +1,1010 @@
+{
+ "recipient": "bone_damping",
+ "parameters": {
+  "phi": 0.5,
+  "rho": 10.0,
+  "nu_c": 0.2,
+  "bone_levels": 2.0,
+  "A_b": 0.0001,
+  "A_a": "1e-4*(.1+.9*grid)",
+  "L": 0.01,
+  "E_a": 1000000.0,
+  "xi_a": 100000.0,
+  "tau_a": 0.1,
+  "omega": 10.0,
+  "epsilon": 0.01,
+  "eps": 0.01
+ },
+ "inputs": {
+  "Em": 1000000000.0,
+  "u": 1000000.0,
+  "v": 500000.0
+ },
+ "axis": "A_a/A_b",
+ "axis_unit": "1",
+ "controls": {
+  "constitutive_map": "parallel_maxwell_ligament",
+  "constitutive_field": "K_loss",
+  "balance_map": "parallel_maxwell_ligament",
+  "balance_field": "W_total",
+  "response_map": "parallel_maxwell_ligament",
+  "response_field": "W_total",
+  "removed": "A_a",
+  "offset": "A_a+A_b/10",
+  "length": "L"
+ },
+ "binding": "pi*A_b*L*eps**2*loss",
+ "feature_off": false,
+ "recovery": {
+  "field": "W_total",
+  "reference": "pi*A_b*L*eps**2*loss"
+ },
+ "concepts": {
+  "alpha": "ratio",
+  "B": "ratio",
+  "Em": "elastic_modulus",
+  "u": "elastic_modulus",
+  "v": "elastic_modulus",
+  "J1_imag": "compliance",
+  "J1_real": "compliance",
+  "J2_imag": "compliance",
+  "J2_real": "compliance",
+  "loss": "elastic_modulus",
+  "loss_factor": "damping_ratio",
+  "storage": "elastic_modulus",
+  "K_loss": "stiffness",
+  "K_storage": "stiffness",
+  "W_added": "energy",
+  "W_bone": "energy",
+  "W_total": "energy"
+ },
+ "child": {
+  "objects": [
+   {
+    "name": "FixedFrequencyConstituents",
+    "scale": "constituent",
+    "fields": {
+     "Em": "Pa",
+     "u": "Pa",
+     "v": "Pa"
+    },
+    "bounds": {
+     "Em": [
+      "0",
+      "inf"
+     ],
+     "u": [
+      "0",
+      "inf"
+     ],
+     "v": [
+      "0",
+      "inf"
+     ]
+    },
+    "conditions": [
+     "Em>0",
+     "u>0",
+     "v>=0"
+    ]
+   },
+   {
+    "name": "EndGapTransfer",
+    "scale": "platelet_end_gap",
+    "fields": {
+     "Em": "Pa",
+     "u": "Pa",
+     "v": "Pa",
+     "alpha": "1"
+    },
+    "bounds": {
+     "Em": [
+      "0",
+      "inf"
+     ],
+     "u": [
+      "0",
+      "inf"
+     ],
+     "v": [
+      "0",
+      "inf"
+     ],
+     "alpha": [
+      "1",
+      "inf"
+     ]
+    },
+    "conditions": [
+     "Em>0",
+     "u>0",
+     "v>=0",
+     "alpha>1",
+     "alpha*((1-nu_c)*phi*rho)==((1-nu_c)*phi*rho+8)"
+    ]
+   },
+   {
+    "name": "LocalTransferCompliance",
+    "scale": "platelet_overlap",
+    "fields": {
+     "Em": "Pa",
+     "u": "Pa",
+     "v": "Pa",
+     "B": "1"
+    },
+    "bounds": {
+     "Em": [
+      "0",
+      "inf"
+     ],
+     "u": [
+      "0",
+      "inf"
+     ],
+     "v": [
+      "0",
+      "inf"
+     ],
+     "B": [
+      "0",
+      "inf"
+     ]
+    },
+    "conditions": [
+     "Em>0",
+     "u>0",
+     "v>=0",
+     "B>0",
+     "B*((1-nu_c)*phi*rho+8)*rho*phi==4*(1-phi)*(1-nu_c)"
+    ]
+   },
+   {
+    "name": "Level1Compliance",
+    "scale": "hierarchy_level_1",
+    "fields": {
+     "u": "Pa",
+     "v": "Pa",
+     "B": "1",
+     "J1_real": "1/Pa",
+     "J1_imag": "1/Pa"
+    },
+    "bounds": {
+     "u": [
+      "0",
+      "inf"
+     ],
+     "v": [
+      "0",
+      "inf"
+     ],
+     "B": [
+      "0",
+      "inf"
+     ],
+     "J1_real": [
+      "0",
+      "inf"
+     ],
+     "J1_imag": [
+      "-inf",
+      "0"
+     ]
+    },
+    "conditions": [
+     "u>0",
+     "v>=0",
+     "B>0",
+     "J1_real>0",
+     "J1_imag<=0",
+     "B*((1-nu_c)*phi*rho+8)*rho*phi==4*(1-phi)*(1-nu_c)",
+     "J1_imag*(u**2+v**2)==-B*v",
+     "J1_real*(u**2+v**2)>B*u"
+    ]
+   },
+   {
+    "name": "Level2Compliance",
+    "scale": "hierarchy_level_2",
+    "fields": {
+     "J2_real": "1/Pa",
+     "J2_imag": "1/Pa"
+    },
+    "bounds": {
+     "J2_real": [
+      "0",
+      "inf"
+     ],
+     "J2_imag": [
+      "-inf",
+      "0"
+     ]
+    },
+    "conditions": [
+     "J2_real>0",
+     "J2_imag<=0"
+    ]
+   },
+   {
+    "name": "CyclicResponse",
+    "scale": "macroscopic_response",
+    "fields": {
+     "storage": "Pa",
+     "loss": "Pa",
+     "loss_factor": "1"
+    },
+    "bounds": {
+     "storage": [
+      "0",
+      "inf"
+     ],
+     "loss": [
+      "0",
+      "inf"
+     ],
+     "loss_factor": [
+      "0",
+      "inf"
+     ]
+    },
+    "conditions": [
+     "storage>0",
+     "loss>=0",
+     "loss_factor>=0",
+     "loss_factor*storage==loss"
+    ]
+   },
+   {
+    "name": "ParallelAxialResponse",
+    "scale": "Two parallel axial branches between the same displacement-controlled end plates",
+    "fields": {
+     "storage": "Pa",
+     "loss": "Pa",
+     "loss_factor": "1",
+     "K_storage": "N/m",
+     "K_loss": "N/m",
+     "W_bone": "J",
+     "W_added": "J",
+     "W_total": "J"
+    },
+    "bounds": {
+     "storage": [
+      "0",
+      "inf"
+     ],
+     "loss": [
+      "0",
+      "inf"
+     ],
+     "loss_factor": [
+      "0",
+      "inf"
+     ],
+     "K_storage": [
+      "0",
+      "inf"
+     ],
+     "K_loss": [
+      "0",
+      "inf"
+     ],
+     "W_bone": [
+      "0",
+      "inf"
+     ],
+     "W_added": [
+      "0",
+      "inf"
+     ],
+     "W_total": [
+      "0",
+      "inf"
+     ]
+    },
+    "conditions": [
+     "storage>0",
+     "loss>=0",
+     "loss_factor>=0",
+     "loss_factor*storage==loss",
+     "K_storage>0",
+     "K_loss>0",
+     "W_bone>=0",
+     "W_added>0",
+     "W_total>W_bone",
+     "W_total==W_bone+W_added"
+    ]
+   }
+  ],
+  "params": {
+   "phi": {
+    "unit": "1",
+    "bounds": [
+     "0",
+     "1"
+    ]
+   },
+   "rho": {
+    "unit": "1",
+    "bounds": [
+     "0",
+     "inf"
+    ]
+   },
+   "nu_c": {
+    "unit": "1",
+    "bounds": [
+     "-1",
+     "1/2"
+    ]
+   },
+   "A_b": {
+    "unit": "m**2",
+    "bounds": [
+     "0",
+     "inf"
+    ]
+   },
+   "A_a": {
+    "unit": "m**2",
+    "bounds": [
+     "0",
+     "inf"
+    ]
+   },
+   "L": {
+    "unit": "m",
+    "bounds": [
+     "0",
+     "inf"
+    ]
+   },
+   "E_a": {
+    "unit": "Pa",
+    "bounds": [
+     "0",
+     "inf"
+    ]
+   },
+   "tau_a": {
+    "unit": "s",
+    "bounds": [
+     "0",
+     "inf"
+    ]
+   },
+   "omega": {
+    "unit": "1/s",
+    "bounds": [
+     "0",
+     "inf"
+    ]
+   },
+   "eps": {
+    "unit": "1",
+    "bounds": [
+     "0",
+     "inf"
+    ]
+   }
+  },
+  "conditions": [
+   "phi>0",
+   "phi<1",
+   "rho>0",
+   "nu_c>-1",
+   "nu_c<1/2",
+   "A_b>0",
+   "A_a>0",
+   "L>0",
+   "E_a>0",
+   "tau_a>0",
+   "omega>0",
+   "eps>0"
+  ],
+  "maps": [
+   {
+    "name": "end_gap_tension_correction",
+    "src": "FixedFrequencyConstituents",
+    "dst": "EndGapTransfer",
+    "assignments": {
+     "Em": "Em",
+     "u": "u",
+     "v": "v",
+     "alpha": "(1+8/((1-nu_c)*phi*rho))"
+    },
+    "evidence": [
+     "e_end_gap",
+     "e_alpha",
+     "e_gap_choice",
+     "e_small_gap"
+    ]
+   },
+   {
+    "name": "overlap_shear_compliance",
+    "src": "EndGapTransfer",
+    "dst": "LocalTransferCompliance",
+    "assignments": {
+     "Em": "Em",
+     "u": "u",
+     "v": "v",
+     "B": "4*(1-phi)/(alpha*rho**2*phi**2)"
+    },
+    "evidence": [
+     "e_overlap_shear",
+     "e_uniform_shear",
+     "e_recurrence"
+    ]
+   },
+   {
+    "name": "level1_platelet_balance",
+    "src": "LocalTransferCompliance",
+    "dst": "Level1Compliance",
+    "assignments": {
+     "u": "u",
+     "v": "v",
+     "B": "B",
+     "J1_real": "1/(phi*Em)+B*u/(u**2+v**2)",
+     "J1_imag": "-B*v/(u**2+v**2)"
+    },
+    "evidence": [
+     "e_balance_stress",
+     "e_balance_strain",
+     "e_recurrence",
+     "e_exact_real"
+    ]
+   },
+   {
+    "name": "level2_self_similar_balance",
+    "src": "Level1Compliance",
+    "dst": "Level2Compliance",
+    "assignments": {
+     "J2_real": "J1_real/phi+B*u/(u**2+v**2)",
+     "J2_imag": "J1_imag/phi-B*v/(u**2+v**2)"
+    },
+    "evidence": [
+     "e_recurrence",
+     "e_exact_real",
+     "e_hierarchy",
+     "e_n2"
+    ]
+   },
+   {
+    "name": "terminal_modulus_readout",
+    "src": "Level2Compliance",
+    "dst": "CyclicResponse",
+    "assignments": {
+     "storage": "J2_real/(J2_real**2+J2_imag**2)",
+     "loss": "-J2_imag/(J2_real**2+J2_imag**2)",
+     "loss_factor": "-J2_imag/J2_real"
+    },
+    "evidence": [
+     "e_harmonic",
+     "e_exact_real"
+    ]
+   },
+   {
+    "name": "parallel_maxwell_ligament",
+    "src": "CyclicResponse",
+    "dst": "ParallelAxialResponse",
+    "assignments": {
+     "storage": "storage",
+     "loss": "loss",
+     "loss_factor": "loss_factor",
+     "K_storage": "(A_b*storage+A_a*(E_a*(omega*tau_a)**2/(1+(omega*tau_a)**2)))/L",
+     "K_loss": "(A_b*loss+A_a*(E_a*(omega*tau_a)/(1+(omega*tau_a)**2)))/L",
+     "W_bone": "pi*A_b*L*eps**2*loss",
+     "W_added": "pi*A_a*L*eps**2*(E_a*(omega*tau_a)/(1+(omega*tau_a)**2))",
+     "W_total": "pi*A_b*L*eps**2*loss+pi*A_a*L*eps**2*(E_a*(omega*tau_a)/(1+(omega*tau_a)**2))"
+    }
+   }
+  ],
+  "routes": [],
+  "path": [
+   "end_gap_tension_correction",
+   "overlap_shear_compliance",
+   "level1_platelet_balance",
+   "level2_self_similar_balance",
+   "terminal_modulus_readout",
+   "parallel_maxwell_ligament"
+  ],
+  "physical_diagram": {
+   "components": [
+    {
+     "id": "c_constituent",
+     "name": "Fixed-frequency hard phase and matrix",
+     "scale_ids": [
+      "s_constituent"
+     ],
+     "relation_ids": [
+      "r_harmonic",
+      "r_constituent"
+     ]
+    },
+    {
+     "id": "c_overlap",
+     "name": "Overlap shear region",
+     "scale_ids": [
+      "s_transfer"
+     ],
+     "relation_ids": [
+      "r_overlap"
+     ]
+    },
+    {
+     "id": "c_gap",
+     "name": "End-gap tension region",
+     "scale_ids": [
+      "s_transfer"
+     ],
+     "relation_ids": [
+      "r_end_gap"
+     ]
+    },
+    {
+     "id": "c_balance",
+     "name": "Staggered platelet compliance balance",
+     "scale_ids": [
+      "s_platelet"
+     ],
+     "relation_ids": [
+      "r_platelet_balance",
+      "r_local_compliance",
+      "r_exact_coordinates"
+     ]
+    },
+    {
+     "id": "c_level1",
+     "name": "Level-1 effective compliance",
+     "scale_ids": [
+      "s_hierarchy"
+     ],
+     "relation_ids": [
+      "r_hierarchy"
+     ]
+    },
+    {
+     "id": "c_level2",
+     "name": "Level-2 effective compliance",
+     "scale_ids": [
+      "s_hierarchy"
+     ],
+     "relation_ids": [
+      "r_hierarchy"
+     ]
+    },
+    {
+     "id": "c_response",
+     "name": "Cyclic storage and damping response",
+     "scale_ids": [
+      "s_response"
+     ],
+     "relation_ids": [
+      "r_terminal"
+     ]
+    }
+   ],
+   "connections": [
+    {
+     "source": "c_constituent",
+     "target": "c_overlap",
+     "relation_ids": [
+      "r_constituent",
+      "r_overlap"
+     ],
+     "meaning": "Measured matrix complex shear modulus drives overlap transfer."
+    },
+    {
+     "source": "c_constituent",
+     "target": "c_gap",
+     "relation_ids": [
+      "r_constituent",
+      "r_end_gap"
+     ],
+     "meaning": "The same matrix response and Poisson ratio drive plane-stress end-gap tension."
+    },
+    {
+     "source": "c_overlap",
+     "target": "c_balance",
+     "relation_ids": [
+      "r_platelet_balance",
+      "r_local_compliance"
+     ],
+     "meaning": "Overlap shear supplies the matrix-transfer compliance coefficient."
+    },
+    {
+     "source": "c_gap",
+     "target": "c_balance",
+     "relation_ids": [
+      "r_platelet_balance",
+      "r_local_compliance"
+     ],
+     "meaning": "End-gap tension corrects the same compliance through alpha."
+    },
+    {
+     "source": "c_balance",
+     "target": "c_level1",
+     "relation_ids": [
+      "r_exact_coordinates",
+      "r_hierarchy"
+     ],
+     "meaning": "Platelet equilibrium gives the affine level-1 complex compliance."
+    },
+    {
+     "source": "c_level1",
+     "target": "c_level2",
+     "relation_ids": [
+      "r_hierarchy"
+     ],
+     "meaning": "The level-1 effective compliance is wired into the second recurrence."
+    },
+    {
+     "source": "c_level2",
+     "target": "c_response",
+     "relation_ids": [
+      "r_terminal"
+     ],
+     "meaning": "Terminal complex inversion gives storage, loss, and loss factor."
+    }
+   ],
+   "stimulus": "Small-amplitude harmonic axial strain at one fixed angular frequency.",
+   "scope": "Conditional N=2 self-similar, intact-gap, transversely restrained plane-stress, small-gap, uniform-shear analytical realization. Constituent frequency dependence is measured input."
+  },
+  "coverage": {
+   "r_harmonic": [
+    "FixedFrequencyConstituents",
+    "terminal_modulus_readout"
+   ],
+   "r_constituent": [
+    "FixedFrequencyConstituents"
+   ],
+   "r_overlap": [
+    "overlap_shear_compliance",
+    "level1_platelet_balance",
+    "level2_self_similar_balance"
+   ],
+   "r_end_gap": [
+    "end_gap_tension_correction",
+    "overlap_shear_compliance"
+   ],
+   "r_platelet_balance": [
+    "level1_platelet_balance",
+    "level2_self_similar_balance"
+   ],
+   "r_local_compliance": [
+    "level1_platelet_balance",
+    "level2_self_similar_balance"
+   ],
+   "r_exact_coordinates": [
+    "level1_platelet_balance",
+    "level2_self_similar_balance"
+   ],
+   "r_hierarchy": [
+    "level1_platelet_balance",
+    "level2_self_similar_balance"
+   ],
+   "r_terminal": [
+    "terminal_modulus_readout"
+   ]
+  },
+  "categorical_reasoning": "Objects are finite SI-typed real-coordinate spaces for fixed-frequency constituent, transfer-compliance, hierarchy, and readout interfaces. The end-gap map computes alpha under the declared restraint and small-gap conditions. The overlap map reads alpha and computes the matrix-transfer compliance B. The Level1 domain retains B, the exact matrix-induced imaginary compliance, and a strict positive real contribution from the lossless hard path. Two nonidentity affine maps apply the printed complex-compliance recurrence, with this constrained level-1 compliance wired into level 2. The terminal map inverts the passive level-2 compliance and reads storage, loss, and their ratio. Composition is literal substitution for N=2. Physical validity remains conditional on the listed micromechanical assumptions and later source review.",
+  "gaps": [],
+  "domain_semantics": {
+   "kind": "finite_typed_static_maps",
+   "claim": "Each local compliance map is total on its declared physical domain and the N=2 composite equals the frozen terminal law.",
+   "reachability": "The Level1Compliance domain retains the exact matrix-loss contribution, the positive lossless-hard-path contribution, and the B geometry invariant. Level2Compliance is a passive terminal interface on which complex inversion is valid."
+  }
+ },
+ "parent": {
+  "objects": [
+   {
+    "name": "FixedFrequencyConstituents",
+    "scale": "constituent",
+    "fields": {
+     "Em": "Pa",
+     "u": "Pa",
+     "v": "Pa"
+    },
+    "bounds": {
+     "Em": [
+      "0",
+      "inf"
+     ],
+     "u": [
+      "0",
+      "inf"
+     ],
+     "v": [
+      "0",
+      "inf"
+     ]
+    },
+    "conditions": [
+     "Em>0",
+     "u>0",
+     "v>=0"
+    ]
+   },
+   {
+    "name": "EndGapTransfer",
+    "scale": "platelet_end_gap",
+    "fields": {
+     "Em": "Pa",
+     "u": "Pa",
+     "v": "Pa",
+     "alpha": "1"
+    },
+    "bounds": {
+     "Em": [
+      "0",
+      "inf"
+     ],
+     "u": [
+      "0",
+      "inf"
+     ],
+     "v": [
+      "0",
+      "inf"
+     ],
+     "alpha": [
+      "1",
+      "inf"
+     ]
+    },
+    "conditions": [
+     "Em>0",
+     "u>0",
+     "v>=0",
+     "alpha>1",
+     "alpha*((1-nu_c)*phi*rho)==((1-nu_c)*phi*rho+8)"
+    ]
+   },
+   {
+    "name": "LocalTransferCompliance",
+    "scale": "platelet_overlap",
+    "fields": {
+     "Em": "Pa",
+     "u": "Pa",
+     "v": "Pa",
+     "B": "1"
+    },
+    "bounds": {
+     "Em": [
+      "0",
+      "inf"
+     ],
+     "u": [
+      "0",
+      "inf"
+     ],
+     "v": [
+      "0",
+      "inf"
+     ],
+     "B": [
+      "0",
+      "inf"
+     ]
+    },
+    "conditions": [
+     "Em>0",
+     "u>0",
+     "v>=0",
+     "B>0",
+     "B*((1-nu_c)*phi*rho+8)*rho*phi==4*(1-phi)*(1-nu_c)"
+    ]
+   },
+   {
+    "name": "Level1Compliance",
+    "scale": "hierarchy_level_1",
+    "fields": {
+     "u": "Pa",
+     "v": "Pa",
+     "B": "1",
+     "J1_real": "1/Pa",
+     "J1_imag": "1/Pa"
+    },
+    "bounds": {
+     "u": [
+      "0",
+      "inf"
+     ],
+     "v": [
+      "0",
+      "inf"
+     ],
+     "B": [
+      "0",
+      "inf"
+     ],
+     "J1_real": [
+      "0",
+      "inf"
+     ],
+     "J1_imag": [
+      "-inf",
+      "0"
+     ]
+    },
+    "conditions": [
+     "u>0",
+     "v>=0",
+     "B>0",
+     "J1_real>0",
+     "J1_imag<=0",
+     "B*((1-nu_c)*phi*rho+8)*rho*phi==4*(1-phi)*(1-nu_c)",
+     "J1_imag*(u**2+v**2)==-B*v",
+     "J1_real*(u**2+v**2)>B*u"
+    ]
+   },
+   {
+    "name": "Level2Compliance",
+    "scale": "hierarchy_level_2",
+    "fields": {
+     "J2_real": "1/Pa",
+     "J2_imag": "1/Pa"
+    },
+    "bounds": {
+     "J2_real": [
+      "0",
+      "inf"
+     ],
+     "J2_imag": [
+      "-inf",
+      "0"
+     ]
+    },
+    "conditions": [
+     "J2_real>0",
+     "J2_imag<=0"
+    ]
+   },
+   {
+    "name": "CyclicResponse",
+    "scale": "macroscopic_response",
+    "fields": {
+     "storage": "Pa",
+     "loss": "Pa",
+     "loss_factor": "1"
+    },
+    "bounds": {
+     "storage": [
+      "0",
+      "inf"
+     ],
+     "loss": [
+      "0",
+      "inf"
+     ],
+     "loss_factor": [
+      "0",
+      "inf"
+     ]
+    },
+    "conditions": [
+     "storage>0",
+     "loss>=0",
+     "loss_factor>=0",
+     "loss_factor*storage==loss"
+    ]
+   }
+  ],
+  "maps": [
+   {
+    "name": "end_gap_tension_correction",
+    "src": "FixedFrequencyConstituents",
+    "dst": "EndGapTransfer",
+    "assignments": {
+     "Em": "Em",
+     "u": "u",
+     "v": "v",
+     "alpha": "(1+8/((1-nu_c)*phi*rho))"
+    },
+    "evidence": [
+     "e_end_gap",
+     "e_alpha",
+     "e_gap_choice",
+     "e_small_gap"
+    ]
+   },
+   {
+    "name": "overlap_shear_compliance",
+    "src": "EndGapTransfer",
+    "dst": "LocalTransferCompliance",
+    "assignments": {
+     "Em": "Em",
+     "u": "u",
+     "v": "v",
+     "B": "4*(1-phi)/(alpha*rho**2*phi**2)"
+    },
+    "evidence": [
+     "e_overlap_shear",
+     "e_uniform_shear",
+     "e_recurrence"
+    ]
+   },
+   {
+    "name": "level1_platelet_balance",
+    "src": "LocalTransferCompliance",
+    "dst": "Level1Compliance",
+    "assignments": {
+     "u": "u",
+     "v": "v",
+     "B": "B",
+     "J1_real": "1/(phi*Em)+B*u/(u**2+v**2)",
+     "J1_imag": "-B*v/(u**2+v**2)"
+    },
+    "evidence": [
+     "e_balance_stress",
+     "e_balance_strain",
+     "e_recurrence",
+     "e_exact_real"
+    ]
+   },
+   {
+    "name": "level2_self_similar_balance",
+    "src": "Level1Compliance",
+    "dst": "Level2Compliance",
+    "assignments": {
+     "J2_real": "J1_real/phi+B*u/(u**2+v**2)",
+     "J2_imag": "J1_imag/phi-B*v/(u**2+v**2)"
+    },
+    "evidence": [
+     "e_recurrence",
+     "e_exact_real",
+     "e_hierarchy",
+     "e_n2"
+    ]
+   },
+   {
+    "name": "terminal_modulus_readout",
+    "src": "Level2Compliance",
+    "dst": "CyclicResponse",
+    "assignments": {
+     "storage": "J2_real/(J2_real**2+J2_imag**2)",
+     "loss": "-J2_imag/(J2_real**2+J2_imag**2)",
+     "loss_factor": "-J2_imag/J2_real"
+    },
+    "evidence": [
+     "e_harmonic",
+     "e_exact_real"
+    ]
+   }
+  ],
+  "params": {
+   "phi": {
+    "unit": "1",
+    "bounds": [
+     "0",
+     "1"
+    ]
+   },
+   "rho": {
+    "unit": "1",
+    "bounds": [
+     "0",
+     "inf"
+    ]
+   },
+   "nu_c": {
+    "unit": "1",
+    "bounds": [
+     "-1",
+     "1/2"
+    ]
+   }
+  },
+  "conditions": [
+   "phi>0",
+   "phi<1",
+   "rho>0",
+   "nu_c>-1",
+   "nu_c<1/2"
+  ],
+  "path": [
+   "end_gap_tension_correction",
+   "overlap_shear_compliance",
+   "level1_platelet_balance",
+   "level2_self_similar_balance",
+   "terminal_modulus_readout"
+  ]
+ }
+}

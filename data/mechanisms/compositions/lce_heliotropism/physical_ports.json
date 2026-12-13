@@ -1,0 +1,233 @@
+{
+  "name": "lce_photothermal_tracking",
+  "title": "LCE photothermal tracking and photovoltaic response",
+  "panels": [
+    {
+      "title": "Field response",
+      "representation": "history_relations",
+      "mechanism_type": "source_composition",
+      "mutation": false,
+      "objects": [
+        {
+          "name": "source",
+          "ports": {
+            "I_f": {
+              "type": "Fin 3 \u2192 Real",
+              "unit": "W / m^2",
+              "source_field": "base.cycle.irradiance"
+            },
+            "L_0": {
+              "type": "Real",
+              "unit": "m",
+              "source_field": "base.collector.nominalActuatorLength"
+            },
+            "T_c": {
+              "type": "Real",
+              "unit": "K",
+              "source_field": "base.material.transition"
+            },
+            "p_f": {
+              "type": "record",
+              "unit": "mixed declared units",
+              "source_field": "field solar geometry and source context"
+            }
+          }
+        }
+      ],
+      "maps": [
+        {
+          "name": "fieldThermal",
+          "reads": [
+            "I_f",
+            "L_0",
+            "T_c"
+          ],
+          "writes": [
+            "deltaL_f",
+            "T_f",
+            "phase_f",
+            "Q_f"
+          ],
+          "passes": [],
+          "relation": "LCEPorts.fieldThermalPort",
+          "column": 1,
+          "description": "Shared thermal and actuation event relation"
+        },
+        {
+          "name": "fieldPull",
+          "reads": [
+            "deltaL_f"
+          ],
+          "writes": [
+            "theta_f",
+            "F_f",
+            "tau_f"
+          ],
+          "passes": [],
+          "relation": "LCEPorts.mountedPullReturnPort",
+          "column": 2,
+          "description": "Mounted pull and elastic return"
+        },
+        {
+          "name": "fieldGeometry",
+          "reads": [
+            "theta_f",
+            "p_f"
+          ],
+          "writes": [
+            "psi_f"
+          ],
+          "passes": [],
+          "relation": "LCEPorts.planarGeometryPort",
+          "column": 3,
+          "description": "Planar incidence"
+        }
+      ],
+      "outputs": [
+        "psi_f",
+        "theta_f"
+      ]
+    },
+    {
+      "title": "Laboratory response and measured current",
+      "representation": "history_relations",
+      "mechanism_type": "source_composition",
+      "mutation": false,
+      "objects": [
+        {
+          "name": "source",
+          "ports": {
+            "I_l": {
+              "type": "Real",
+              "unit": "W / m^2",
+              "source_field": "response.irradiance"
+            },
+            "L_0": {
+              "type": "Real",
+              "unit": "m",
+              "source_field": "base.collector.nominalActuatorLength"
+            },
+            "T_c": {
+              "type": "Real",
+              "unit": "K",
+              "source_field": "base.material.transition"
+            },
+            "p_l": {
+              "type": "record",
+              "unit": "mixed declared units",
+              "source_field": "source apparatus and electrical test metadata"
+            }
+          }
+        }
+      ],
+      "maps": [
+        {
+          "name": "electrical",
+          "reads": [
+            "p_l"
+          ],
+          "writes": [
+            "D_l"
+          ],
+          "passes": [],
+          "relation": "LCEPorts.electricalPort",
+          "column": 1,
+          "description": "Matched baseline and active measurements"
+        },
+        {
+          "name": "labThermal",
+          "reads": [
+            "I_l",
+            "L_0",
+            "T_c"
+          ],
+          "writes": [
+            "theta_l",
+            "T_l",
+            "F_l",
+            "deltaL_l"
+          ],
+          "passes": [],
+          "relation": "LCEPorts.labThermalPort",
+          "column": 1,
+          "description": "Shared thermal and actuation event relation"
+        },
+        {
+          "name": "labIdentity",
+          "reads": [
+            "theta_l",
+            "D_l"
+          ],
+          "writes": [
+            "id_p"
+          ],
+          "passes": [],
+          "relation": "guard LCEPorts.laboratoryIdentityPort",
+          "column": 2,
+          "description": "Same platform tilt and irradiance in both records"
+        },
+        {
+          "name": "labGeometry",
+          "reads": [
+            "theta_l",
+            "D_l"
+          ],
+          "writes": [
+            "psi_l"
+          ],
+          "passes": [],
+          "relation": "LCEPorts.laboratoryGeometryPort",
+          "column": 3,
+          "description": "Planar laboratory incidence"
+        },
+        {
+          "name": "currentReadout",
+          "reads": [
+            "D_l"
+          ],
+          "writes": [
+            "J_0",
+            "J_1"
+          ],
+          "passes": [],
+          "relation": "LCEPorts.currentReadout",
+          "column": 2,
+          "description": "Measured current pair"
+        },
+        {
+          "name": "gain",
+          "reads": [
+            "J_0",
+            "J_1"
+          ],
+          "writes": [
+            "G"
+          ],
+          "passes": [],
+          "relation": "LCEPorts.currentGainPort",
+          "column": 3,
+          "description": "Relative current gain"
+        }
+      ],
+      "outputs": [
+        "G",
+        "psi_l"
+      ]
+    }
+  ],
+  "physical_ports": "port_bindings.json",
+  "scope": "Finite observed event relations from one paper, with distinct field, laboratory and film protocols.",
+  "domain_predicates": [
+    "materialSource",
+    "collectorSource",
+    "filmSource",
+    "fieldSource",
+    "mountingSource"
+  ],
+  "field_protocol": "Three states, before light, illuminated response, recovery after light off.",
+  "laboratory_protocol": "Two states on one laboratory apparatus, baseline and active response. Irradiance, solar direction and measurement conditions match.",
+  "source_limits": "No predictive temperature-strain, force-angle or incidence-current law is introduced. Field and laboratory events share source material and apparatus types; their numerical histories remain distinct.",
+  "binding_theorem": "LCEPorts.physical_ports_equal_full_source",
+  "source": "LCEComplete.completeLaboratorySource",
+  "graph_read_limit": "Diagram labels show physical signal bundles. The exact complete typed records and fixed context fields are listed in port_bindings.json."
+}

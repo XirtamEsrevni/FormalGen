@@ -19,9 +19,11 @@ corpus/
 !/corpus/physics.csv
 !/corpus/search_queries.txt
 results/
+!/benchmark/results/
 output/
 *.bundle
 *.pdf
 !examples/**/*.pdf
+!data/mechanisms/**/composition_laws.pdf
 
 *.log

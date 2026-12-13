@@ -1,0 +1,379 @@
+[
+ {
+  "mechanism": "bone_damping",
+  "sources": [
+   {
+    "doi": "10.1115/1.4026239",
+    "title": "Highly Enhanced Damping Figure of Merit in Biomimetic Hierarchical Staggered Composites",
+    "year": 2014,
+    "corpus": "bioinspired"
+   }
+  ]
+ },
+ {
+  "mechanism": "pnipam_bilayer",
+  "sources": [
+   {
+    "doi": "10.1038/s41598-025-06269-2",
+    "title": "Two-photon polymerization based 4D printing of poly(N-isopropylacrylamide) hydrogel microarchitectures for reversible shape morphing",
+    "year": 2025,
+    "corpus": "physics"
+   },
+   {
+    "doi": "10.1002/adma.202007982",
+    "title": "From Understanding Mechanical Behavior to Curvature Prediction of Humidity-Triggered Bilayer Actuators",
+    "year": 2021,
+    "corpus": "physics"
+   }
+  ]
+ },
+ {
+  "mechanism": "salvinia_wetting",
+  "sources": [
+   {
+    "doi": "10.1021/acsami.5b07722",
+    "title": "3D Micropatterned Surface Inspired by Salvinia molesta via Direct Laser Lithography",
+    "year": 2015,
+    "corpus": "bioinspired"
+   }
+  ]
+ },
+ {
+  "mechanism": "thermal_cell",
+  "sources": [
+   {
+    "doi": "10.1002/adma.202522073",
+    "title": "4D-Printed Spin Crossover Metamaterials with Giant Programmable Positive or Negative Thermal Expansion",
+    "year": 2026,
+    "corpus": "physics",
+    "supporting_information": true
+   }
+  ]
+ },
+ {
+  "mechanism": "lce_rotor",
+  "sources": [
+   {
+    "doi": "10.1007/s10483-025-3328-7",
+    "title": "Mechanical design of stimuli-responsive flexible rotary joint using liquid crystal elastomers",
+    "year": 2025,
+    "corpus": "physics"
+   }
+  ]
+ },
+ {
+  "mechanism": "turtle_bending",
+  "sources": [
+   {
+    "doi": "10.1016/j.jmbbm.2017.02.027",
+    "title": "The turtle carapace as an optimized multi-scale biological composite armor - A review",
+    "year": 2017,
+    "corpus": "bioinspired"
+   }
+  ]
+ },
+ {
+  "mechanism": "gecko_adhesion",
+  "sources": [
+   {
+    "doi": "10.1016/j.mechmat.2004.03.008",
+    "title": "Mechanics of hierarchical adhesion structures of geckos",
+    "year": 2005,
+    "corpus": "bioinspired"
+   },
+   {
+    "doi": "10.1016/j.ijsolstr.2007.06.007",
+    "title": "Multi-scale cohesive laws in hierarchical materials",
+    "year": 2007,
+    "corpus": "bioinspired"
+   }
+  ]
+ },
+ {
+  "mechanism": "cellulose_wall",
+  "sources": [
+   {
+    "doi": "10.1115/1.4034225",
+    "title": "Mechanics of Fibrous Biological Materials With Hierarchical Chirality",
+    "year": 2016,
+    "corpus": "bioinspired"
+   },
+   {
+    "doi": "10.1023/A:1026716710498",
+    "title": "A method of calculating the mechanical properties of nanoscopic plant cell wall components from tissue properties",
+    "year": 2000,
+    "corpus": "bioinspired"
+   }
+  ]
+ },
+ {
+  "mechanism": "suture_stiffness",
+  "sources": [
+   {
+    "doi": "10.1103/PhysRevE.85.031901",
+    "title": "Bioinspired, mechanical, deterministic fractal model for hierarchical suture joints",
+    "year": 2012,
+    "corpus": "bioinspired"
+   },
+   {
+    "doi": "10.1557/jmr.2014.175",
+    "title": "Tunability and enhancement of mechanical behavior with additively manufactured bio-inspired hierarchical suture interfaces",
+    "year": 2014,
+    "corpus": "bioinspired"
+   }
+  ]
+ },
+ {
+  "mechanism": "photo_fiber",
+  "sources": [
+   {
+    "doi": "10.1364/JOSAB.23.000697",
+    "title": "Optically activated cantilever using photomechanical effects in dye-doped polymer fibers",
+    "year": 2006,
+    "corpus": "physics"
+   }
+  ]
+ },
+ {
+  "mechanism": "magnetic_microswimmer",
+  "sources": [
+   {
+    "doi": "10.1002/aisy.202100183",
+    "title": "Independent Control and Path Planning of Microswimmers with a Uniform Magnetic Field",
+    "year": 2021,
+    "corpus": "physics"
+   }
+  ]
+ },
+ {
+  "mechanism": "fluidic_paper_actuator",
+  "sources": [
+   {
+    "doi": "10.3390/mi14050924",
+    "title": "Paper-Based Bi-Material Cantilever Actuator Bending Behavior and Modeling",
+    "year": 2023,
+    "corpus": "physics"
+   }
+  ]
+ },
+ {
+  "mechanism": "electric_balloon",
+  "sources": [
+   {
+    "doi": "10.1002/pi.2767",
+    "title": "Nonlinear oscillation of a dielectric elastomer balloon",
+    "year": 2010,
+    "corpus": "physics"
+   }
+  ]
+ },
+ {
+  "mechanism": "lce_rheostat",
+  "sources": [
+   {
+    "doi": "10.3390/polym17050617",
+    "title": "Electrically Driven Liquid Crystal Elastomer Self-Oscillators via Rheostat Feedback Mechanism",
+    "year": 2025,
+    "corpus": "physics"
+   }
+  ]
+ },
+ {
+  "mechanism": "hierarchical_slip_flow",
+  "sources": [
+   {
+    "doi": "10.1021/acsnano.5c14732",
+    "title": "Beyond Murray's Law: Resistance Matching Principle for Optimal Fluid Transport in Hierarchical Nanomaterials",
+    "year": 2026,
+    "corpus": "bioinspired"
+   }
+  ]
+ },
+ {
+  "mechanism": "pvdf_trfe_nanofiber",
+  "sources": [
+   {
+    "doi": "10.1038/ncomms2639",
+    "title": "High performance piezoelectric devices based on aligned arrays of nanofibers of poly(vinylidenefluoride-co-trifluoroethylene)",
+    "year": 2013,
+    "corpus": "physics"
+   }
+  ]
+ },
+ {
+  "mechanism": "humidity_bilayer",
+  "sources": [
+   {
+    "doi": "10.1002/adma.202007982",
+    "title": "From Understanding Mechanical Behavior to Curvature Prediction of Humidity-Triggered Bilayer Actuators",
+    "year": 2021,
+    "corpus": "physics"
+   }
+  ]
+ },
+ {
+  "mechanism": "photothermal_metric",
+  "sources": [
+   {
+    "doi": "10.1002/adma.202000609",
+    "title": "Blueprinting Photothermal Shape-Morphing of Liquid Crystal Elastomers",
+    "year": 2020,
+    "corpus": "physics"
+   }
+  ]
+ },
+ {
+  "mechanism": "ipmc_quasistatic_sensing",
+  "sources": [
+   {
+    "doi": "10.1002/pc.10002",
+    "title": "Ionic polymer-metal composites as multifunctional materials",
+    "year": 2003,
+    "corpus": "physics"
+   }
+  ]
+ },
+ {
+  "mechanism": "terfenol_magnetostriction",
+  "sources": [
+   {
+    "doi": "10.3390/ma14185165",
+    "title": "Anhysteretic Magneto-Elastic Behaviour of Terfenol-D: Experiments, Multiscale Modelling and Analytical Formulas",
+    "year": 2021,
+    "corpus": "physics"
+   }
+  ]
+ },
+ {
+  "mechanism": "bamboo_radial_gradient",
+  "sources": [
+   {
+    "doi": "10.1016/j.jmbbm.2011.02.013",
+    "title": "Bending efficiency through property gradients in bamboo, palm, and wood-based composites",
+    "year": 2011,
+    "corpus": "bioinspired"
+   }
+  ]
+ },
+ {
+  "mechanism": "healing_fiber_bundle",
+  "sources": [
+   {
+    "doi": "10.1021/la403497z",
+    "title": "Self-Healing of Hierarchical Materials",
+    "year": 2014,
+    "corpus": "bioinspired"
+   }
+  ]
+ },
+ {
+  "mechanism": "spider_double_peeling",
+  "sources": [
+   {
+    "doi": "10.1098/rsfs.2014.0051",
+    "title": "Numerical implementation of multiple peeling theory and its application to spider web anchorages",
+    "year": 2015,
+    "corpus": "bioinspired"
+   }
+  ]
+ },
+ {
+  "mechanism": "electrothermal_mirror",
+  "sources": [
+   {
+    "doi": "10.3390/mi8100289",
+    "title": "Modelling and Experimental Verification of Step Response Overshoot Removal in Electrothermally-Actuated MEMS Mirrors",
+    "year": 2017,
+    "corpus": "physics"
+   }
+  ]
+ },
+ {
+  "mechanism": "electrostatic_muscle",
+  "sources": [
+   {
+    "doi": "10.1177/02783649211002545",
+    "title": "Biologically inspired electrostatic artificial muscles for insect-sized robots",
+    "year": 2021,
+    "corpus": "bioinspired"
+   }
+  ]
+ },
+ {
+  "mechanism": "magnetorheological_damper",
+  "sources": [
+   {
+    "doi": "10.3390/act9030056",
+    "title": "Analytical Approach of a Pure Flow Mode Serpentine Path Rotary Magnetorheological Damper",
+    "year": 2020,
+    "corpus": "physics"
+   }
+  ]
+ },
+ {
+  "mechanism": "dual_thermoelectric",
+  "sources": [
+   {
+    "doi": "10.3390/e17063787",
+    "title": "General Approach for Composite Thermoelectric Systems with Thermal Coupling: The Case of a Dual Thermoelectric Cooler",
+    "year": 2015,
+    "corpus": "physics"
+   }
+  ]
+ },
+ {
+  "mechanism": "nanoporous_gold",
+  "sources": [
+   {
+    "doi": "10.1002/adfm.201600938",
+    "title": "Piezoelectric Gold: Strong Charge-Load Response in a Metal-Based Hybrid Nanomaterial",
+    "year": 2016,
+    "corpus": "physics"
+   }
+  ]
+ },
+ {
+  "mechanism": "hierarchical_tape_adhesion",
+  "sources": [
+   {
+    "doi": "10.1039/c8sm00507a",
+    "title": "Emergence of the interplay between hierarchy and contact splitting in biological adhesion highlighted through a hierarchical shear lag model",
+    "year": 2018,
+    "corpus": "bioinspired"
+   }
+  ]
+ },
+ {
+  "mechanism": "bouligand_crack_twisting",
+  "sources": [
+   {
+    "doi": "10.1016/j.jmbbm.2017.06.010",
+    "title": "Twisting cracks in Bouligand structures",
+    "year": 2017,
+    "corpus": "bioinspired"
+   }
+  ]
+ },
+ {
+  "mechanism": "plant_phototropism",
+  "sources": [
+   {
+    "doi": "10.1073/pnas.2016025117",
+    "title": "Multiscale integration of environmental stimuli in plant tropism produces complex behaviors",
+    "year": 2020,
+    "corpus": "bioinspired"
+   }
+  ]
+ },
+ {
+  "mechanism": "lce_heliotropism",
+  "sources": [
+   {
+    "doi": "10.1002/adfm.201202038",
+    "title": "Direct Sun-Driven Artificial Heliotropism for Solar Energy Harvesting Based on a Photo-Thermomechanical Liquid-Crystal Elastomer Nanocomposite",
+    "year": 2012,
+    "corpus": "physics"
+   }
+  ]
+ }
+]

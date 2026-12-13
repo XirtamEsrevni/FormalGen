@@ -1,0 +1,26 @@
+{
+  "parent": "bamboo_radial_gradient",
+  "substitute": [
+    "f_profile"
+  ],
+  "changes": {
+    "objects": [
+      "design_controls",
+      "local_quadratic_profile",
+      "parallel_radial_contributions",
+      "integrated_radial_moments",
+      "matched_section_pair",
+      "matched_static_test"
+    ],
+    "maps": [
+      "f_region_integrals",
+      "f_radial_assembly",
+      "f_static_test"
+    ],
+    "params": [],
+    "conditions": [
+      "E_m > 0",
+      "E_f > E_m"
+    ]
+  }
+}

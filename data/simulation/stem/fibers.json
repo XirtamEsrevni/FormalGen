@@ -1,0 +1,23 @@
+{
+ "S_N_per_mm": {
+  "diagonal_n1": 35.282167369428635,
+  "aligned_n1": 84.91206082420742,
+  "aligned_n2": 84.91407968846723
+ },
+ "S_T7_N_per_mm": {
+  "diagonal": 35.29575370905428,
+  "aligned": 85.05643494458575
+ },
+ "ratio_to_T7": {
+  "diagonal": 0.9996150715539994,
+  "aligned": 0.9983026079041241
+ },
+ "switch": 2.406656596096253,
+ "switch_T7": 2.409820615978702,
+ "count_change": {
+  "aligned": 2.3775942312731502e-05
+ },
+ "rule1": true,
+ "rule2": true,
+ "rule3": null
+}

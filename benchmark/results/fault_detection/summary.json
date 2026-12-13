@@ -1,0 +1,117 @@
+{
+  "candidates": 44,
+  "case_families": 5,
+  "recipient_mechanisms": 4,
+  "counts": {
+    "kg": {
+      "retained": 44,
+      "all_checks_pass": 10,
+      "retained_with_failed_obligation": 34,
+      "valid_target_yield": 0.22727272727272727
+    },
+    "typed": {
+      "retained": 39,
+      "all_checks_pass": 10,
+      "retained_with_failed_obligation": 29,
+      "valid_target_yield": 0.2564102564102564
+    },
+    "composition": {
+      "retained": 16,
+      "all_checks_pass": 10,
+      "retained_with_failed_obligation": 6,
+      "valid_target_yield": 0.625
+    },
+    "kg_contracts": {
+      "retained": 16,
+      "all_checks_pass": 10,
+      "retained_with_failed_obligation": 6,
+      "valid_target_yield": 0.625
+    }
+  },
+  "valid_target_enrichment_composition_vs_kg": 2.75,
+  "control_counts": {
+    "original": 5,
+    "equivalent_rewrite": 5,
+    "unit_error": 5,
+    "parent_law_change": 5,
+    "constitutive_sign": 5,
+    "balance_error": 5,
+    "removal_error": 5,
+    "binding_error": 5,
+    "feature_off": 4
+  },
+  "outcomes_by_control": {
+    "original": {
+      "dimensions": 5,
+      "parent_laws": 5,
+      "domains": 5,
+      "physical_balance": 5,
+      "parent_recovery": 5,
+      "target_behavior": 5
+    },
+    "equivalent_rewrite": {
+      "dimensions": 5,
+      "parent_laws": 5,
+      "domains": 5,
+      "physical_balance": 5,
+      "parent_recovery": 5,
+      "target_behavior": 5
+    },
+    "unit_error": {
+      "dimensions": 0,
+      "parent_laws": 5,
+      "domains": 1,
+      "physical_balance": 1,
+      "parent_recovery": 1,
+      "target_behavior": 3
+    },
+    "parent_law_change": {
+      "dimensions": 5,
+      "parent_laws": 0,
+      "domains": 0,
+      "physical_balance": 5,
+      "parent_recovery": 3,
+      "target_behavior": 5
+    },
+    "constitutive_sign": {
+      "dimensions": 5,
+      "parent_laws": 5,
+      "domains": 0,
+      "physical_balance": 0,
+      "parent_recovery": 4,
+      "target_behavior": 4
+    },
+    "balance_error": {
+      "dimensions": 5,
+      "parent_laws": 4,
+      "domains": 0,
+      "physical_balance": 0,
+      "parent_recovery": 3,
+      "target_behavior": 4
+    },
+    "removal_error": {
+      "dimensions": 5,
+      "parent_laws": 5,
+      "domains": 1,
+      "physical_balance": 1,
+      "parent_recovery": 0,
+      "target_behavior": 5
+    },
+    "binding_error": {
+      "dimensions": 5,
+      "parent_laws": 5,
+      "domains": 1,
+      "physical_balance": 1,
+      "parent_recovery": 4,
+      "target_behavior": 3
+    },
+    "feature_off": {
+      "dimensions": 4,
+      "parent_laws": 4,
+      "domains": 4,
+      "physical_balance": 4,
+      "parent_recovery": 4,
+      "target_behavior": 0
+    }
+  }
+}

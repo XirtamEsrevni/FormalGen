@@ -1,0 +1,14 @@
+{
+  "benchmark/mutation_benchmark.py": "96e9f4ee1aeb76eee1a7ca253751b58a301cbfac7ad96e212814ab060a021d12",
+  "benchmark/cases/relations.json": "50f5791a36057bafba3ba561c0466deda5b7fdf32fbafc883d995e6844273e6e",
+  "benchmark/cases/bone_kelvin_voigt/case.json": "23730c5c06b638ad29d84a5a1903e6a7044f69a21cc4e9fa45b8cb94859eafc4",
+  "benchmark/cases/bone_kelvin_voigt/checks.py": "6743d83e887b3d10abf136d676a785e4504b665cf9b1b313e6169d8da5183241",
+  "benchmark/cases/bone_maxwell/case.json": "ade858ea33c6686c5f9d458991411c04d744ee9a75ff51fbe92269859c859019",
+  "benchmark/cases/bone_maxwell/checks.py": "d49027a1cc62b091c2d4a3d8ea56bfd8d8e319a82f1f4fc1f7a82fe514a844d6",
+  "benchmark/cases/lce_return/case.json": "c99b62ade9cad9e1fe7a3634ff75030eb486f9ac803573624b1627bfb06b5e8b",
+  "benchmark/cases/lce_return/checks.py": "3dbc8c8c45b665355c188e9caf415f221dac35084738c8d8dd8c46ed0a7bb362",
+  "benchmark/cases/pnipam_lce/case.json": "3a49637eb2d32db36f0480321f0174814b94bb794e969bd704cc23ab57b75a64",
+  "benchmark/cases/pnipam_lce/checks.py": "1e688411c7e1fd3205b14b120f42370adad46505fe2a967fcf18013690461885",
+  "benchmark/cases/suture_kelvin_voigt/case.json": "cc8b97cb0df1db0294001e71d2981ee9b01dc5f8560376ebef990e5bb44339e4",
+  "benchmark/cases/suture_kelvin_voigt/checks.py": "5d79475d3959771b38b0f8b0cb659d113532e4ea1b7dd863e388a73e812427a5"
+}

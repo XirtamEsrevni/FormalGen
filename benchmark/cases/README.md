@@ -1,4 +1,4 @@
-Put one folder per case here, and one `relations.json` beside them. `python benchmark/mutation_benchmark.py` then runs every case. A complete case is in `benchmark/example`. Run it with `python benchmark/mutation_benchmark.py benchmark/example results/example`.
+Run `python benchmark/mutation_benchmark.py` to evaluate all five designs in Supplementary Methods, section 4.2. [The worked example](../example) runs with `python benchmark/mutation_benchmark.py benchmark/example results/example`.
 
 `case.json` holds these entries.
 

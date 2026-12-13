@@ -1,0 +1,36 @@
+{
+  "source_doi": "10.1002/adfm.201202038",
+  "source_hashes": {
+    "primary": "e4199719e5c090b345659068547c6abeee498d07f8883dadba25d51d3b95655d"
+  },
+  "review_digest": "17bf3811efda42ff09fd1a5ecd9af358886a066ec293d52d2560a8e1e652e5e5",
+  "reviewed_model_sha256": "481ece3500e3a03156839bf91eeb355edbc6384fd861501246c5e6dcf0cd7a60",
+  "certificate_sha256": "663a95180044a2624cbda776d32f0dba421c3963c4b9ef799be39953298a6181",
+  "binding_sha256": "ce32a7b9276cc6cd2aa7dbd213f663fd69ee74795c886d1a0502092c563a661a",
+  "kernel_audit": {
+    "passed": true,
+    "logical_declarations": 915,
+    "method": "Lean environment and transitive axiom collection"
+  },
+  "acceptance_scope": {
+    "system": "One active liquid crystal elastomer actuator in the laboratory apparatus.",
+    "response": "Reversible mounted response and photocurrent under the stated illumination and collector conditions."
+  },
+  "registry_diagram": "composition.png",
+  "files": {
+    "composition.png": "f146e9498251488947a520248c5c7bac94cade80b443ddb65596cad526ca2c02",
+    "composition_laws.pdf": "4264a40815ff7fed1bff605f84a1a53929bde6cc5917c20fd9f496dcf3adc58e",
+    "certificate.lean": "663a95180044a2624cbda776d32f0dba421c3963c4b9ef799be39953298a6181",
+    "physical_ports.json": "040eea09ed6c4bbbe1f5f56ad46e1cad72dcf2ee2908611dd39ddcfb1e247d41",
+    "constraint_composition.png": "aef4f6695bd0a9f53b994299418da8e314eb82feb08b8704aa2897d69b4aeaf6"
+  },
+  "physical_port_diagram": {
+    "binding_theorem": "LCEPorts.physical_ports_equal_full_source",
+    "port_definitions_sha256": "16de8e6781eac672ac79606b3408d56f206634ebfb76f89f172740421381a678",
+    "candidate_sha256": "040eea09ed6c4bbbe1f5f56ad46e1cad72dcf2ee2908611dd39ddcfb1e247d41",
+    "parent_certificate_sha256": "d88b2fae92d188447a62a3f995d446db9ca39d64d9f9906eb54963a49acffb4f",
+    "model_sha256": "663a95180044a2624cbda776d32f0dba421c3963c4b9ef799be39953298a6181",
+    "kernel_passed": true,
+    "logical_declarations": 1009
+  }
+}

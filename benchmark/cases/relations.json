@@ -1,0 +1,2034 @@
+[
+{
+"source": "acceleration",
+"target": "acceleration"
+},
+{
+"source": "angle",
+"target": "angle"
+},
+{
+"source": "angle",
+"target": "displacement"
+},
+{
+"source": "angle",
+"target": "elastic_modulus"
+},
+{
+"source": "angle",
+"target": "energy"
+},
+{
+"source": "angle",
+"target": "force"
+},
+{
+"source": "angle",
+"target": "length"
+},
+{
+"source": "angle",
+"target": "light_direction"
+},
+{
+"source": "angle",
+"target": "magnetic_field"
+},
+{
+"source": "angle",
+"target": "magnetization"
+},
+{
+"source": "angle",
+"target": "moment"
+},
+{
+"source": "angle",
+"target": "phase"
+},
+{
+"source": "angle",
+"target": "platform_identifier"
+},
+{
+"source": "angle",
+"target": "position"
+},
+{
+"source": "angle",
+"target": "ratio"
+},
+{
+"source": "angle",
+"target": "strain"
+},
+{
+"source": "angle",
+"target": "torsional_stiffness"
+},
+{
+"source": "angle",
+"target": "wave_number"
+},
+{
+"source": "angular_velocity",
+"target": "angular_velocity"
+},
+{
+"source": "angular_velocity",
+"target": "moment"
+},
+{
+"source": "applied_mode_i_stress_intensity_factor",
+"target": "energy_per_area"
+},
+{
+"source": "applied_mode_i_stress_intensity_factor",
+"target": "ratio"
+},
+{
+"source": "applied_mode_i_stress_intensity_factor",
+"target": "stress_intensity_factor_amplitude"
+},
+{
+"source": "area",
+"target": "area"
+},
+{
+"source": "area",
+"target": "capacitance"
+},
+{
+"source": "area",
+"target": "charge"
+},
+{
+"source": "area",
+"target": "compliance"
+},
+{
+"source": "area",
+"target": "current_density"
+},
+{
+"source": "area",
+"target": "energy"
+},
+{
+"source": "area",
+"target": "energy_per_area"
+},
+{
+"source": "area",
+"target": "force"
+},
+{
+"source": "area",
+"target": "hydraulic_conductance"
+},
+{
+"source": "area",
+"target": "length"
+},
+{
+"source": "area",
+"target": "ratio"
+},
+{
+"source": "area",
+"target": "second_moment_of_area"
+},
+{
+"source": "area",
+"target": "stiffness"
+},
+{
+"source": "area",
+"target": "strain"
+},
+{
+"source": "area",
+"target": "stress"
+},
+{
+"source": "area",
+"target": "voltage"
+},
+{
+"source": "area",
+"target": "voltage_rate"
+},
+{
+"source": "auxin_gradient",
+"target": "growth_strain_gradient"
+},
+{
+"source": "branch_index_of_traction_law",
+"target": "stress"
+},
+{
+"source": "capacitance",
+"target": "capacitance"
+},
+{
+"source": "capacitance",
+"target": "capacitance_gradient"
+},
+{
+"source": "capacitance",
+"target": "charge"
+},
+{
+"source": "capacitance",
+"target": "charge_density"
+},
+{
+"source": "capacitance",
+"target": "elastic_modulus"
+},
+{
+"source": "capacitance",
+"target": "electrical_property"
+},
+{
+"source": "capacitance",
+"target": "energy"
+},
+{
+"source": "capacitance",
+"target": "energy_density"
+},
+{
+"source": "capacitance",
+"target": "force"
+},
+{
+"source": "capacitance",
+"target": "ratio"
+},
+{
+"source": "capacitance",
+"target": "voltage"
+},
+{
+"source": "capacitance",
+"target": "voltage_rate"
+},
+{
+"source": "capacitance_gradient",
+"target": "force"
+},
+{
+"source": "charge",
+"target": "energy"
+},
+{
+"source": "charge_density",
+"target": "charge"
+},
+{
+"source": "charge_density",
+"target": "charge_density"
+},
+{
+"source": "charge_density",
+"target": "electric_field"
+},
+{
+"source": "charge_density",
+"target": "energy"
+},
+{
+"source": "charge_density",
+"target": "energy_density"
+},
+{
+"source": "charge_density",
+"target": "force"
+},
+{
+"source": "charge_density",
+"target": "strain"
+},
+{
+"source": "charge_density",
+"target": "surface_tension"
+},
+{
+"source": "charge_density",
+"target": "voltage"
+},
+{
+"source": "christoffel_symbol",
+"target": "curvature"
+},
+{
+"source": "christoffel_symbol_derivative",
+"target": "curvature"
+},
+{
+"source": "compliance",
+"target": "compliance"
+},
+{
+"source": "compliance",
+"target": "damping_ratio"
+},
+{
+"source": "compliance",
+"target": "displacement"
+},
+{
+"source": "compliance",
+"target": "elastic_modulus"
+},
+{
+"source": "compliance",
+"target": "energy"
+},
+{
+"source": "compliance",
+"target": "ratio"
+},
+{
+"source": "compliance",
+"target": "squared_length"
+},
+{
+"source": "compliance",
+"target": "strain"
+},
+{
+"source": "count",
+"target": "elastic_modulus"
+},
+{
+"source": "count",
+"target": "force"
+},
+{
+"source": "current",
+"target": "current"
+},
+{
+"source": "current",
+"target": "current_density"
+},
+{
+"source": "current",
+"target": "determinant_of_thermal_conductance_matrix"
+},
+{
+"source": "current",
+"target": "power"
+},
+{
+"source": "current",
+"target": "ratio"
+},
+{
+"source": "current",
+"target": "thermal_property"
+},
+{
+"source": "current",
+"target": "voltage"
+},
+{
+"source": "current",
+"target": "voltage_rate"
+},
+{
+"source": "current_density",
+"target": "current"
+},
+{
+"source": "current_density",
+"target": "current_density"
+},
+{
+"source": "current_density",
+"target": "electric_field"
+},
+{
+"source": "current_density",
+"target": "flux_rate"
+},
+{
+"source": "current_density",
+"target": "voltage_rate"
+},
+{
+"source": "curvature",
+"target": "angle"
+},
+{
+"source": "determinant_of_thermal_conductance_matrix",
+"target": "temperature"
+},
+{
+"source": "determinant_of_thermal_conductance_matrix",
+"target": "temperature_change"
+},
+{
+"source": "displacement",
+"target": "angle"
+},
+{
+"source": "displacement",
+"target": "displacement"
+},
+{
+"source": "displacement",
+"target": "energy"
+},
+{
+"source": "displacement",
+"target": "force"
+},
+{
+"source": "displacement",
+"target": "length"
+},
+{
+"source": "displacement",
+"target": "moment"
+},
+{
+"source": "displacement",
+"target": "power"
+},
+{
+"source": "displacement",
+"target": "ratio"
+},
+{
+"source": "displacement",
+"target": "strain"
+},
+{
+"source": "displacement",
+"target": "stress"
+},
+{
+"source": "displacement",
+"target": "temperature_change"
+},
+{
+"source": "displacement",
+"target": "thermal_property"
+},
+{
+"source": "elastic_modulus",
+"target": "compliance"
+},
+{
+"source": "elastic_modulus",
+"target": "critical_stress_intensity_factor"
+},
+{
+"source": "elastic_modulus",
+"target": "curvature"
+},
+{
+"source": "elastic_modulus",
+"target": "elastic_modulus"
+},
+{
+"source": "elastic_modulus",
+"target": "electrical_property"
+},
+{
+"source": "elastic_modulus",
+"target": "energy"
+},
+{
+"source": "elastic_modulus",
+"target": "energy_density"
+},
+{
+"source": "elastic_modulus",
+"target": "energy_density_per_curvature_squared"
+},
+{
+"source": "elastic_modulus",
+"target": "energy_per_area"
+},
+{
+"source": "elastic_modulus",
+"target": "energy_release_rate_per_load_squared"
+},
+{
+"source": "elastic_modulus",
+"target": "force"
+},
+{
+"source": "elastic_modulus",
+"target": "length"
+},
+{
+"source": "elastic_modulus",
+"target": "modulus_profile_quadratic_coefficient"
+},
+{
+"source": "elastic_modulus",
+"target": "modulus_profile_second_derivative"
+},
+{
+"source": "elastic_modulus",
+"target": "moment"
+},
+{
+"source": "elastic_modulus",
+"target": "ratio"
+},
+{
+"source": "elastic_modulus",
+"target": "section_stiffness_matrix_determinant"
+},
+{
+"source": "elastic_modulus",
+"target": "stiffness"
+},
+{
+"source": "elastic_modulus",
+"target": "stiffness_determinant_term"
+},
+{
+"source": "elastic_modulus",
+"target": "strain"
+},
+{
+"source": "elastic_modulus",
+"target": "stress"
+},
+{
+"source": "elastic_modulus",
+"target": "stress_per_unit_curvature"
+},
+{
+"source": "electric_field",
+"target": "charge_density"
+},
+{
+"source": "electric_field",
+"target": "strain"
+},
+{
+"source": "electric_field",
+"target": "stress"
+},
+{
+"source": "electric_field",
+"target": "voltage"
+},
+{
+"source": "electrical_observations",
+"target": "angle"
+},
+{
+"source": "electrical_observations",
+"target": "current"
+},
+{
+"source": "electrical_observations",
+"target": "platform_identifier"
+},
+{
+"source": "electrical_property",
+"target": "capacitance"
+},
+{
+"source": "electrical_property",
+"target": "charge_density"
+},
+{
+"source": "electrical_property",
+"target": "current_density"
+},
+{
+"source": "electrical_property",
+"target": "determinant_of_thermal_conductance_matrix"
+},
+{
+"source": "electrical_property",
+"target": "electric_field"
+},
+{
+"source": "electrical_property",
+"target": "electrical_property"
+},
+{
+"source": "electrical_property",
+"target": "power"
+},
+{
+"source": "electrical_property",
+"target": "ratio"
+},
+{
+"source": "electrical_property",
+"target": "strain"
+},
+{
+"source": "electrical_property",
+"target": "thermal_property"
+},
+{
+"source": "electrical_property",
+"target": "voltage"
+},
+{
+"source": "energy",
+"target": "energy"
+},
+{
+"source": "energy",
+"target": "energy_per_area"
+},
+{
+"source": "energy",
+"target": "power"
+},
+{
+"source": "energy_density",
+"target": "eigenstrain_energy_per_unit_length"
+},
+{
+"source": "energy_density",
+"target": "energy_density"
+},
+{
+"source": "energy_density",
+"target": "energy_per_unit_length"
+},
+{
+"source": "energy_density_per_curvature_squared",
+"target": "stiffness"
+},
+{
+"source": "energy_per_area",
+"target": "critical_stress_intensity_factor"
+},
+{
+"source": "energy_per_area",
+"target": "energy"
+},
+{
+"source": "energy_per_area",
+"target": "energy_per_area"
+},
+{
+"source": "energy_per_area",
+"target": "force"
+},
+{
+"source": "energy_per_area",
+"target": "length"
+},
+{
+"source": "energy_per_area",
+"target": "ratio"
+},
+{
+"source": "energy_release_rate_per_load_squared",
+"target": "energy_per_area"
+},
+{
+"source": "field_context",
+"target": "angle"
+},
+{
+"source": "flow_rate",
+"target": "flow_rate"
+},
+{
+"source": "flow_rate",
+"target": "pressure"
+},
+{
+"source": "flow_rate",
+"target": "ratio"
+},
+{
+"source": "flux_rate",
+"target": "flow_rate"
+},
+{
+"source": "flux_rate",
+"target": "flux_rate"
+},
+{
+"source": "force",
+"target": "acceleration"
+},
+{
+"source": "force",
+"target": "curvature"
+},
+{
+"source": "force",
+"target": "displacement"
+},
+{
+"source": "force",
+"target": "energy"
+},
+{
+"source": "force",
+"target": "energy_per_area"
+},
+{
+"source": "force",
+"target": "force"
+},
+{
+"source": "force",
+"target": "moment"
+},
+{
+"source": "force",
+"target": "power"
+},
+{
+"source": "force",
+"target": "squared_stress_intensity_factor"
+},
+{
+"source": "force",
+"target": "strain"
+},
+{
+"source": "force",
+"target": "stress"
+},
+{
+"source": "force",
+"target": "stretch_acceleration"
+},
+{
+"source": "frequency",
+"target": "frequency"
+},
+{
+"source": "frequency",
+"target": "strain_rate"
+},
+{
+"source": "frequency",
+"target": "time"
+},
+{
+"source": "frequency",
+"target": "voltage"
+},
+{
+"source": "growth_strain_gradient",
+"target": "curvature"
+},
+{
+"source": "growth_strain_gradient",
+"target": "growth_strain_gradient"
+},
+{
+"source": "humidity",
+"target": "curvature"
+},
+{
+"source": "humidity",
+"target": "eigenstrain_energy_per_unit_length"
+},
+{
+"source": "humidity",
+"target": "elastic_modulus"
+},
+{
+"source": "humidity",
+"target": "force"
+},
+{
+"source": "humidity",
+"target": "length"
+},
+{
+"source": "humidity",
+"target": "moment"
+},
+{
+"source": "humidity",
+"target": "section_stiffness_matrix_determinant"
+},
+{
+"source": "humidity",
+"target": "stiffness"
+},
+{
+"source": "humidity",
+"target": "stiffness_determinant_term"
+},
+{
+"source": "humidity",
+"target": "strain"
+},
+{
+"source": "hydraulic_conductance",
+"target": "mass_flow_conductance"
+},
+{
+"source": "hydraulic_conductance",
+"target": "resistance"
+},
+{
+"source": "laboratory_context",
+"target": "electrical_observations"
+},
+{
+"source": "length",
+"target": "angle"
+},
+{
+"source": "length",
+"target": "area"
+},
+{
+"source": "length",
+"target": "charge_density"
+},
+{
+"source": "length",
+"target": "compliance"
+},
+{
+"source": "length",
+"target": "curvature"
+},
+{
+"source": "length",
+"target": "displacement"
+},
+{
+"source": "length",
+"target": "elastic_modulus"
+},
+{
+"source": "length",
+"target": "electric_field"
+},
+{
+"source": "length",
+"target": "energy"
+},
+{
+"source": "length",
+"target": "energy_density_per_curvature_squared"
+},
+{
+"source": "length",
+"target": "energy_per_area"
+},
+{
+"source": "length",
+"target": "energy_release_rate_per_load_squared"
+},
+{
+"source": "length",
+"target": "force"
+},
+{
+"source": "length",
+"target": "length"
+},
+{
+"source": "length",
+"target": "load_per_unit_applied_stress"
+},
+{
+"source": "length",
+"target": "material_phase"
+},
+{
+"source": "length",
+"target": "modulus_profile_quadratic_coefficient"
+},
+{
+"source": "length",
+"target": "modulus_profile_second_derivative"
+},
+{
+"source": "length",
+"target": "moment"
+},
+{
+"source": "length",
+"target": "moment_per_unit_applied_stress"
+},
+{
+"source": "length",
+"target": "power"
+},
+{
+"source": "length",
+"target": "pressure"
+},
+{
+"source": "length",
+"target": "radial_geometric_moment"
+},
+{
+"source": "length",
+"target": "ratio"
+},
+{
+"source": "length",
+"target": "second_moment_of_area"
+},
+{
+"source": "length",
+"target": "span_second_derivative"
+},
+{
+"source": "length",
+"target": "squared_length"
+},
+{
+"source": "length",
+"target": "squared_stress_intensity_factor"
+},
+{
+"source": "length",
+"target": "stiffness"
+},
+{
+"source": "length",
+"target": "strain"
+},
+{
+"source": "length",
+"target": "strain_rate"
+},
+{
+"source": "length",
+"target": "stress_per_unit_curvature"
+},
+{
+"source": "length",
+"target": "temperature"
+},
+{
+"source": "length",
+"target": "thermal_property"
+},
+{
+"source": "length",
+"target": "torsional_stiffness"
+},
+{
+"source": "length",
+"target": "voltage"
+},
+{
+"source": "length",
+"target": "wave_number"
+},
+{
+"source": "light_direction",
+"target": "auxin_gradient"
+},
+{
+"source": "light_intensity",
+"target": "angle"
+},
+{
+"source": "light_intensity",
+"target": "displacement"
+},
+{
+"source": "light_intensity",
+"target": "force"
+},
+{
+"source": "light_intensity",
+"target": "light_intensity"
+},
+{
+"source": "light_intensity",
+"target": "material_phase"
+},
+{
+"source": "light_intensity",
+"target": "power"
+},
+{
+"source": "light_intensity",
+"target": "rate_of_population_fraction"
+},
+{
+"source": "light_intensity",
+"target": "rate_of_temperature_change"
+},
+{
+"source": "light_intensity",
+"target": "temperature"
+},
+{
+"source": "load_per_unit_applied_stress",
+"target": "compliance"
+},
+{
+"source": "load_per_unit_applied_stress",
+"target": "load_per_unit_applied_stress"
+},
+{
+"source": "load_per_unit_applied_stress",
+"target": "moment_per_unit_applied_stress"
+},
+{
+"source": "local_stress_intensity_factor",
+"target": "energy_per_area"
+},
+{
+"source": "magnetic_field",
+"target": "moment"
+},
+{
+"source": "magnetic_field",
+"target": "ratio"
+},
+{
+"source": "magnetic_field",
+"target": "stress"
+},
+{
+"source": "magnetization",
+"target": "magnetization"
+},
+{
+"source": "magnetization",
+"target": "moment"
+},
+{
+"source": "mass",
+"target": "force"
+},
+{
+"source": "mass",
+"target": "mass"
+},
+{
+"source": "mass",
+"target": "stretch_acceleration"
+},
+{
+"source": "mass_flow_conductance",
+"target": "determinant_of_conductances"
+},
+{
+"source": "mass_flow_conductance",
+"target": "mass_flow_conductance"
+},
+{
+"source": "metric_derivative",
+"target": "christoffel_symbol"
+},
+{
+"source": "metric_derivative",
+"target": "christoffel_symbol_derivative"
+},
+{
+"source": "metric_determinant",
+"target": "curvature"
+},
+{
+"source": "metric_second_derivative",
+"target": "christoffel_symbol_derivative"
+},
+{
+"source": "metric_tensor_component",
+"target": "christoffel_symbol"
+},
+{
+"source": "metric_tensor_component",
+"target": "christoffel_symbol_derivative"
+},
+{
+"source": "metric_tensor_component",
+"target": "curvature"
+},
+{
+"source": "modulus_profile_quadratic_coefficient",
+"target": "stiffness"
+},
+{
+"source": "modulus_profile_second_derivative",
+"target": "stiffness"
+},
+{
+"source": "moment",
+"target": "angular_acceleration"
+},
+{
+"source": "moment",
+"target": "angular_velocity"
+},
+{
+"source": "moment",
+"target": "curvature"
+},
+{
+"source": "moment",
+"target": "force"
+},
+{
+"source": "moment",
+"target": "moment"
+},
+{
+"source": "moment",
+"target": "pressure_gradient"
+},
+{
+"source": "moment",
+"target": "strain"
+},
+{
+"source": "moment",
+"target": "velocity"
+},
+{
+"source": "order_parameter",
+"target": "ratio"
+},
+{
+"source": "phase",
+"target": "strain"
+},
+{
+"source": "phase",
+"target": "strain_rate"
+},
+{
+"source": "phase",
+"target": "time"
+},
+{
+"source": "phase",
+"target": "voltage"
+},
+{
+"source": "poiseuille_flow_kernel_per_channel_length",
+"target": "hydraulic_conductance"
+},
+{
+"source": "poisson_ratio",
+"target": "elastic_modulus"
+},
+{
+"source": "poisson_ratio",
+"target": "ratio"
+},
+{
+"source": "poisson_ratio",
+"target": "stress_intensity_factor_amplitude"
+},
+{
+"source": "population_fraction",
+"target": "count"
+},
+{
+"source": "population_fraction",
+"target": "population_fraction"
+},
+{
+"source": "population_fraction",
+"target": "rate_of_population_fraction"
+},
+{
+"source": "population_fraction",
+"target": "rate_of_temperature_change"
+},
+{
+"source": "population_fraction",
+"target": "strain"
+},
+{
+"source": "position",
+"target": "light_direction"
+},
+{
+"source": "power",
+"target": "angle"
+},
+{
+"source": "power",
+"target": "energy"
+},
+{
+"source": "power",
+"target": "normalized_heat_loss_rate"
+},
+{
+"source": "power",
+"target": "normalized_heating_rate"
+},
+{
+"source": "power",
+"target": "power"
+},
+{
+"source": "power",
+"target": "rate_of_normalized_temperature"
+},
+{
+"source": "power",
+"target": "temperature"
+},
+{
+"source": "power",
+"target": "temperature_change"
+},
+{
+"source": "power_density",
+"target": "power"
+},
+{
+"source": "pressure",
+"target": "flow_rate"
+},
+{
+"source": "pressure",
+"target": "force"
+},
+{
+"source": "pressure",
+"target": "pressure"
+},
+{
+"source": "pressure_gradient",
+"target": "current_density"
+},
+{
+"source": "pressure_gradient",
+"target": "flux_rate"
+},
+{
+"source": "pressure_gradient",
+"target": "power_density"
+},
+{
+"source": "pressure_gradient",
+"target": "pressure"
+},
+{
+"source": "radial_geometric_moment",
+"target": "ratio"
+},
+{
+"source": "rate_of_population_fraction",
+"target": "rate_of_population_fraction"
+},
+{
+"source": "rate_of_temperature_change",
+"target": "power"
+},
+{
+"source": "rate_of_temperature_change",
+"target": "rate_of_temperature_change"
+},
+{
+"source": "rate_of_temperature_change",
+"target": "strain_rate"
+},
+{
+"source": "ratio",
+"target": "angle"
+},
+{
+"source": "ratio",
+"target": "capacitance"
+},
+{
+"source": "ratio",
+"target": "compliance"
+},
+{
+"source": "ratio",
+"target": "curvature"
+},
+{
+"source": "ratio",
+"target": "displacement"
+},
+{
+"source": "ratio",
+"target": "elastic_modulus"
+},
+{
+"source": "ratio",
+"target": "electrical_property"
+},
+{
+"source": "ratio",
+"target": "energy"
+},
+{
+"source": "ratio",
+"target": "energy_per_area"
+},
+{
+"source": "ratio",
+"target": "force"
+},
+{
+"source": "ratio",
+"target": "length"
+},
+{
+"source": "ratio",
+"target": "magnetization"
+},
+{
+"source": "ratio",
+"target": "population_fraction"
+},
+{
+"source": "ratio",
+"target": "pressure"
+},
+{
+"source": "ratio",
+"target": "ratio"
+},
+{
+"source": "ratio",
+"target": "squared_length"
+},
+{
+"source": "ratio",
+"target": "squared_stress_intensity_factor"
+},
+{
+"source": "ratio",
+"target": "stiffness"
+},
+{
+"source": "ratio",
+"target": "strain"
+},
+{
+"source": "ratio",
+"target": "stress"
+},
+{
+"source": "ratio",
+"target": "stress_intensity_factor_amplitude"
+},
+{
+"source": "ratio",
+"target": "stretch_gradient"
+},
+{
+"source": "ratio",
+"target": "stretch_second_derivative"
+},
+{
+"source": "ratio",
+"target": "surface_tension"
+},
+{
+"source": "ratio",
+"target": "thermal_property"
+},
+{
+"source": "ratio",
+"target": "voltage"
+},
+{
+"source": "ratio",
+"target": "wave_number"
+},
+{
+"source": "resistance",
+"target": "flow_rate"
+},
+{
+"source": "resistance",
+"target": "power"
+},
+{
+"source": "resistance",
+"target": "pressure"
+},
+{
+"source": "resistance",
+"target": "resistance"
+},
+{
+"source": "resistance",
+"target": "voltage"
+},
+{
+"source": "second_moment_of_area",
+"target": "compliance"
+},
+{
+"source": "second_moment_of_area",
+"target": "elastic_modulus"
+},
+{
+"source": "second_moment_of_area",
+"target": "second_moment_of_area"
+},
+{
+"source": "second_moment_of_area",
+"target": "stiffness"
+},
+{
+"source": "section_stiffness_matrix_determinant",
+"target": "curvature"
+},
+{
+"source": "section_stiffness_matrix_determinant",
+"target": "force"
+},
+{
+"source": "section_stiffness_matrix_determinant",
+"target": "moment"
+},
+{
+"source": "section_stiffness_matrix_determinant",
+"target": "strain"
+},
+{
+"source": "slip_flow_kernel",
+"target": "hydraulic_conductance"
+},
+{
+"source": "squared_length",
+"target": "angle"
+},
+{
+"source": "squared_length",
+"target": "area"
+},
+{
+"source": "squared_length",
+"target": "curvature"
+},
+{
+"source": "squared_length",
+"target": "force"
+},
+{
+"source": "squared_length",
+"target": "length"
+},
+{
+"source": "squared_length",
+"target": "moment"
+},
+{
+"source": "squared_length",
+"target": "ratio"
+},
+{
+"source": "squared_length",
+"target": "span_second_derivative"
+},
+{
+"source": "squared_length",
+"target": "squared_length"
+},
+{
+"source": "squared_length",
+"target": "stiffness"
+},
+{
+"source": "squared_length",
+"target": "strain"
+},
+{
+"source": "squared_length",
+"target": "torsional_stiffness"
+},
+{
+"source": "squared_length",
+"target": "volume"
+},
+{
+"source": "stiffness",
+"target": "compliance"
+},
+{
+"source": "stiffness",
+"target": "curvature"
+},
+{
+"source": "stiffness",
+"target": "displacement"
+},
+{
+"source": "stiffness",
+"target": "elastic_modulus"
+},
+{
+"source": "stiffness",
+"target": "energy"
+},
+{
+"source": "stiffness",
+"target": "force"
+},
+{
+"source": "stiffness",
+"target": "length"
+},
+{
+"source": "stiffness",
+"target": "moment"
+},
+{
+"source": "stiffness",
+"target": "ratio"
+},
+{
+"source": "stiffness",
+"target": "squared_length"
+},
+{
+"source": "stiffness",
+"target": "stiffness"
+},
+{
+"source": "stiffness",
+"target": "strain"
+},
+{
+"source": "strain",
+"target": "area"
+},
+{
+"source": "strain",
+"target": "charge"
+},
+{
+"source": "strain",
+"target": "charge_density"
+},
+{
+"source": "strain",
+"target": "curvature"
+},
+{
+"source": "strain",
+"target": "displacement"
+},
+{
+"source": "strain",
+"target": "electric_field"
+},
+{
+"source": "strain",
+"target": "energy"
+},
+{
+"source": "strain",
+"target": "energy_density"
+},
+{
+"source": "strain",
+"target": "force"
+},
+{
+"source": "strain",
+"target": "length"
+},
+{
+"source": "strain",
+"target": "metric_derivative"
+},
+{
+"source": "strain",
+"target": "metric_determinant"
+},
+{
+"source": "strain",
+"target": "metric_second_derivative"
+},
+{
+"source": "strain",
+"target": "metric_tensor_component"
+},
+{
+"source": "strain",
+"target": "moment"
+},
+{
+"source": "strain",
+"target": "ratio"
+},
+{
+"source": "strain",
+"target": "strain"
+},
+{
+"source": "strain",
+"target": "stress"
+},
+{
+"source": "strain",
+"target": "stretch_gradient"
+},
+{
+"source": "strain",
+"target": "stretch_second_derivative"
+},
+{
+"source": "strain",
+"target": "temperature"
+},
+{
+"source": "strain",
+"target": "temperature_gradient"
+},
+{
+"source": "strain",
+"target": "temperature_second_derivative"
+},
+{
+"source": "strain",
+"target": "voltage"
+},
+{
+"source": "strain",
+"target": "volume"
+},
+{
+"source": "strain",
+"target": "work_per_unit_applied_stress"
+},
+{
+"source": "strain_rate",
+"target": "current_density"
+},
+{
+"source": "strain_rate",
+"target": "strain_rate"
+},
+{
+"source": "strain_rate",
+"target": "stress"
+},
+{
+"source": "strain_rate",
+"target": "velocity"
+},
+{
+"source": "stress",
+"target": "force"
+},
+{
+"source": "stress",
+"target": "moment"
+},
+{
+"source": "stress",
+"target": "pressure"
+},
+{
+"source": "stress",
+"target": "ratio"
+},
+{
+"source": "stress",
+"target": "stress"
+},
+{
+"source": "stress_intensity_factor_amplitude",
+"target": "local_stress_intensity_factor"
+},
+{
+"source": "stress_intensity_factor_amplitude",
+"target": "ratio"
+},
+{
+"source": "stress_intensity_factor_amplitude",
+"target": "stress_intensity_factor_amplitude"
+},
+{
+"source": "stretch_gradient",
+"target": "metric_derivative"
+},
+{
+"source": "stretch_gradient",
+"target": "metric_second_derivative"
+},
+{
+"source": "stretch_gradient",
+"target": "stretch_gradient"
+},
+{
+"source": "stretch_gradient",
+"target": "temperature_gradient"
+},
+{
+"source": "stretch_gradient",
+"target": "temperature_second_derivative"
+},
+{
+"source": "stretch_second_derivative",
+"target": "metric_second_derivative"
+},
+{
+"source": "stretch_second_derivative",
+"target": "stretch_second_derivative"
+},
+{
+"source": "stretch_second_derivative",
+"target": "temperature_second_derivative"
+},
+{
+"source": "surface_tension",
+"target": "ratio"
+},
+{
+"source": "surface_tension",
+"target": "strain"
+},
+{
+"source": "surface_tension",
+"target": "surface_tension"
+},
+{
+"source": "temperature",
+"target": "angle"
+},
+{
+"source": "temperature",
+"target": "displacement"
+},
+{
+"source": "temperature",
+"target": "force"
+},
+{
+"source": "temperature",
+"target": "material_phase"
+},
+{
+"source": "temperature",
+"target": "order_parameter"
+},
+{
+"source": "temperature",
+"target": "power"
+},
+{
+"source": "temperature",
+"target": "rate_of_temperature_change"
+},
+{
+"source": "temperature",
+"target": "strain"
+},
+{
+"source": "temperature",
+"target": "stretch_gradient"
+},
+{
+"source": "temperature",
+"target": "stretch_second_derivative"
+},
+{
+"source": "temperature",
+"target": "temperature"
+},
+{
+"source": "temperature",
+"target": "temperature_change"
+},
+{
+"source": "temperature",
+"target": "thermal_property"
+},
+{
+"source": "temperature",
+"target": "voltage"
+},
+{
+"source": "temperature_change",
+"target": "displacement"
+},
+{
+"source": "temperature_change",
+"target": "energy"
+},
+{
+"source": "temperature_change",
+"target": "force"
+},
+{
+"source": "temperature_change",
+"target": "moment"
+},
+{
+"source": "temperature_change",
+"target": "power"
+},
+{
+"source": "temperature_change",
+"target": "rate_of_temperature_change"
+},
+{
+"source": "temperature_change",
+"target": "strain"
+},
+{
+"source": "temperature_change",
+"target": "temperature"
+},
+{
+"source": "temperature_change",
+"target": "temperature_change"
+},
+{
+"source": "temperature_change",
+"target": "thermal_property"
+},
+{
+"source": "temperature_gradient",
+"target": "stretch_gradient"
+},
+{
+"source": "temperature_gradient",
+"target": "stretch_second_derivative"
+},
+{
+"source": "temperature_second_derivative",
+"target": "stretch_second_derivative"
+},
+{
+"source": "thermal_property",
+"target": "determinant_of_thermal_conductance_matrix"
+},
+{
+"source": "thermal_property",
+"target": "displacement"
+},
+{
+"source": "thermal_property",
+"target": "force"
+},
+{
+"source": "thermal_property",
+"target": "normalized_heat_loss_rate"
+},
+{
+"source": "thermal_property",
+"target": "normalized_heating_rate"
+},
+{
+"source": "thermal_property",
+"target": "power"
+},
+{
+"source": "thermal_property",
+"target": "rate_of_normalized_temperature"
+},
+{
+"source": "thermal_property",
+"target": "ratio"
+},
+{
+"source": "thermal_property",
+"target": "strain"
+},
+{
+"source": "thermal_property",
+"target": "temperature"
+},
+{
+"source": "thermal_property",
+"target": "temperature_change"
+},
+{
+"source": "thermal_property",
+"target": "thermal_property"
+},
+{
+"source": "torsional_stiffness",
+"target": "angle"
+},
+{
+"source": "torsional_stiffness",
+"target": "displacement"
+},
+{
+"source": "torsional_stiffness",
+"target": "energy"
+},
+{
+"source": "torsional_stiffness",
+"target": "force"
+},
+{
+"source": "torsional_stiffness",
+"target": "moment"
+},
+{
+"source": "torsional_stiffness",
+"target": "ratio"
+},
+{
+"source": "torsional_stiffness",
+"target": "strain"
+},
+{
+"source": "torsional_stiffness",
+"target": "torsional_stiffness"
+},
+{
+"source": "velocity",
+"target": "energy"
+},
+{
+"source": "velocity",
+"target": "force"
+},
+{
+"source": "velocity",
+"target": "integrated_strain_rate_squared"
+},
+{
+"source": "velocity",
+"target": "power"
+},
+{
+"source": "velocity",
+"target": "velocity"
+},
+{
+"source": "viscous_coefficient",
+"target": "power"
+},
+{
+"source": "viscous_coefficient",
+"target": "stiffness"
+},
+{
+"source": "voltage",
+"target": "charge"
+},
+{
+"source": "voltage",
+"target": "charge_density"
+},
+{
+"source": "voltage",
+"target": "current"
+},
+{
+"source": "voltage",
+"target": "elastic_modulus"
+},
+{
+"source": "voltage",
+"target": "electric_field"
+},
+{
+"source": "voltage",
+"target": "electrical_property"
+},
+{
+"source": "voltage",
+"target": "energy"
+},
+{
+"source": "voltage",
+"target": "energy_density"
+},
+{
+"source": "voltage",
+"target": "force"
+},
+{
+"source": "voltage",
+"target": "power"
+},
+{
+"source": "voltage",
+"target": "ratio"
+},
+{
+"source": "voltage",
+"target": "squared_voltage"
+},
+{
+"source": "voltage",
+"target": "voltage"
+},
+{
+"source": "voltage_rate",
+"target": "voltage_rate"
+},
+{
+"source": "volume",
+"target": "energy"
+},
+{
+"source": "volume",
+"target": "force"
+},
+{
+"source": "volume",
+"target": "stress"
+},
+{
+"source": "volume_fraction",
+"target": "compliance"
+},
+{
+"source": "volume_fraction",
+"target": "elastic_modulus"
+},
+{
+"source": "volume_fraction",
+"target": "energy"
+},
+{
+"source": "volume_fraction",
+"target": "length"
+},
+{
+"source": "volume_fraction",
+"target": "load_per_unit_applied_stress"
+},
+{
+"source": "volume_fraction",
+"target": "ratio"
+},
+{
+"source": "volume_fraction",
+"target": "stress"
+},
+{
+"source": "volume_fraction",
+"target": "volume_fraction"
+},
+{
+"source": "wave_number",
+"target": "ratio"
+},
+{
+"source": "wave_number",
+"target": "stretch_gradient"
+},
+{
+"source": "wave_number",
+"target": "stretch_second_derivative"
+},
+{
+"source": "wave_number",
+"target": "wave_number"
+}
+]

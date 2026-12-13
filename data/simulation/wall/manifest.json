@@ -1,0 +1,85 @@
+{
+  "record": "examples/sunflower_bamboo/reference.json",
+  "outputs": [
+    "B_g_D",
+    "B_g_A"
+  ],
+  "solver_version": "CalculiX 2.23",
+  "geometry": {
+    "r_i_mm": 20.0,
+    "r_w_mm": 30.0,
+    "r_o_mm": 40.0,
+    "length_mm": 400.0
+  },
+  "free_3d_constants": {
+    "nu_m": 0.3,
+    "nu_23": 0.3
+  },
+  "points": {
+    "flax": {
+      "E_m": 1500.0,
+      "E_L": 20000.0,
+      "E_T": 4000.0,
+      "G": 2887.87926262468,
+      "nu_12": 0.3,
+      "V_o": 0.5
+    }
+  },
+  "tip_rotation_rad": 0.01,
+  "prediction_Nmm2": {
+    "flax": {
+      "diagonal": 6049030815.019778,
+      "aligned": 14882378898.524347
+    }
+  },
+  "models": [
+    {
+      "point": "flax",
+      "state": "diagonal",
+      "mesh": "coarse",
+      "nodes": 18578,
+      "input": "flax_diagonal_coarse.inp",
+      "sha256": "48c3df531d11ed1bb1c3164d105a3b21a15c0ef1c627370dd3b6fdb45d0bd0be"
+    },
+    {
+      "point": "flax",
+      "state": "aligned",
+      "mesh": "coarse",
+      "nodes": 18578,
+      "input": "flax_aligned_coarse.inp",
+      "sha256": "c4846de4857b6ca5efa8f01977119c4d655e67072fce53fc7601ce6cc1fee240"
+    },
+    {
+      "point": "flax",
+      "state": "diagonal",
+      "mesh": "medium",
+      "nodes": 59042,
+      "input": "flax_diagonal_medium.inp",
+      "sha256": "cf92b72d76e19b50c3a0e3b8e1ab9da86fa129074f1c981697192c0808a30154"
+    },
+    {
+      "point": "flax",
+      "state": "aligned",
+      "mesh": "medium",
+      "nodes": 59042,
+      "input": "flax_aligned_medium.inp",
+      "sha256": "a6af8c4da22028ab561e428fccc5bc4a18407e3d6567a240c3e8d06e21cbaae5"
+    },
+    {
+      "point": "flax",
+      "state": "diagonal",
+      "mesh": "fine",
+      "nodes": 135650,
+      "input": "flax_diagonal_fine.inp",
+      "sha256": "4e5237bd14fcf7e78c8df43fb317da1f5ad7652a8c0a06dc696038cc999b3bcd"
+    },
+    {
+      "point": "flax",
+      "state": "aligned",
+      "mesh": "fine",
+      "nodes": 135650,
+      "input": "flax_aligned_fine.inp",
+      "sha256": "c85092f6c756c0eced01ca6c71f487470debcf8a76d03b68e533407c1de3e866"
+    }
+  ]
+}
