@@ -1,31 +1,50 @@
-# Leaner Opt-In Integration Proposal
+# Leaner Opt-In Integration
 
-**Status**: Draft specification for opt-in performance improvement.
+**Status**: Implemented (opt-in). Default behavior is unchanged.
 
 ## Problem
 
 FormalGen checks generated Lean 4 certificates (Mathlib imports) via single `lake env lean` runs. Import cost and sequential checking limit throughput on large certificates (e.g. sunflower–bamboo: 246 theorems) and iterative proof-repair / discovery loops.
 
-## Proposal
+## Proposal (implemented)
 
-Add optional [Leaner](https://github.com/Uncharted-Intelligence/leaner) backend. Leaner loads Mathlib once and checks many proofs ~100× faster on batches (see their Mathlib-10k benchmark). **This is a new opt-in feature; stock Lean remains the default.**
+Optional [Leaner](https://github.com/Uncharted-Intelligence/leaner) backend. Leaner loads Mathlib once and checks many proofs ~100× faster on batches.
 
-## Requirements
+**This is a new opt-in feature; stock Lean remains the default.**
 
-1. Upgrade `lean-toolchain` + mathlib from Lean 4.12.0 to a Leaner-supported release (≥ v4.33.0). Validate existing certificates and generators against the new mathlib.
-2. In `formalgen/verification.py` (`audit_certificate` and related paths), add an **opt-in** path that invokes Leaner (CLI or Python client) for batch theorem checking while preserving the existing `#print axioms` audit and allowed-axiom set `{propext, Classical.choice, Quot.sound}`.
-3. Default behavior is unchanged: continue to use stock Lean. Leaner is used only when explicitly enabled (e.g. via environment variable, config flag, or optional argument). Fallback to stock Lean if Leaner is unavailable or disabled.
-4. Keep full compatibility with the verification contract in `docs/verification.md`. No change to generated statements or acceptance criteria.
-5. Document the opt-in install and usage.
+## Usage
+
+Set the environment variable before running verification:
+
+```bash
+export FORMALGEN_USE_LEANER=1
+# then run notebooks, scripts/replay_certificates.py, or composition/verification as usual
+```
+
+If `leaner` is not on PATH or the env var is unset/false, the code falls back to `lake env lean`.
+
+The axiom audit (`#print axioms`) and allowed-axiom set remain identical. If Leaner's output does not contain the expected axiom print, the implementation falls back to stock Lean for the full audit.
+
+## Requirements (status)
+
+1. Upgrade `lean-toolchain` + mathlib from Lean 4.12.0 to a Leaner-supported release (≥ v4.33.0). **Pending** – validate existing certificates after upgrade.
+2. In `formalgen/verification.py` (`audit_certificate`), opt-in path that invokes Leaner when `FORMALGEN_USE_LEANER=1`. **Done**.
+3. Default behavior unchanged. Fallback if Leaner unavailable. **Done**.
+4. Full compatibility with `docs/verification.md`. No change to generated statements or acceptance criteria. **Done**.
+5. Document the opt-in install and usage. **Done** (this file + env var).
 
 ## Verification / Validation / Regression
 
 - All archived certificates under `data/`, `examples/`, and `benchmark/` must pass under both post-upgrade stock Lean (default) and Leaner (when opted in).
-- Axiom dependencies remain inside the allowed set; no new `sorryAx` or other axioms.
-- Measure wall-clock time on the sunflower–bamboo certificate and a multi-proof batch; record speedup when Leaner is enabled.
-- `scripts/replay_certificates.py` and notebook workflows continue to succeed with default (stock Lean) settings.
-- Unit / integration tests covering the opt-in backend, default path, and fallback.
+- Axiom dependencies remain inside the allowed set `{propext, Classical.choice, Quot.sound}`; no new `sorryAx`.
+- Measure wall-clock time on the sunflower–bamboo certificate; record speedup when Leaner is enabled.
+- `scripts/replay_certificates.py` and notebook workflows continue to succeed with default settings.
+- Unit tests covering the opt-in backend, default path, and fallback (mock subprocess).
 
-References: Leaner README and blog post on batch speedup.
+## Next steps for upstream PR
 
-(Forked from lamm-mit/FormalGen; issue creation forms were failing.)
+- Bump `lean/lean-toolchain` to `leanprover/lean4:v4.33.0` (or latest Leaner-supported), update `lakefile` / mathlib pin, run `lake exe cache get` + full certificate replay.
+- Add timing harness in `scripts/` or CI.
+- Open PR from this fork to `lamm-mit/FormalGen` once validation is green.
+
+References: Leaner README and [blog post on batch speedup](https://www.unchartedintelligence.ai/blog/leaner/).
